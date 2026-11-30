@@ -14,7 +14,7 @@ Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly h�
 
 Ngày đính hôn, chị sinh đôi đâm dao vào ngực Thư Ý rồi gào rằng người cứu anh ấy là chị. Mở mắt về đúng ngày bố mẹ ly hôn, cô chọn theo người mẹ kiểm soát từng phút để được đi học tử tế. Ở trường Thục Đức, cô lặng lẽ leo từ hạng hai trăm lên top mười, rồi dồn tiền mở phòng thí nghiệm chip.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

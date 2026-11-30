@@ -16,7 +16,7 @@
 
 La Chỉ Diên hai mươi tuổi, sinh viên luật năm ba, chơi thân với Quyền Hoàn Hoàn mười bốn năm. Một đêm bão, Hoàn Hoàn có thai đập cửa nhà cô cầu cứu, vì cậu út Tiết Trạm đã nhìn thấy tờ khám thai và đang đứng ngoài. Chỉ Diên nhận tội thay như mọi lần, nhưng Tiết Trạm tống cháu gái về rồi quay lại, ép cô vào tủ giày, gặng hỏi cha đứa bé là ai.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

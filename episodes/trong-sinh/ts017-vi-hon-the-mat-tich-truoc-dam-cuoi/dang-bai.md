@@ -16,7 +16,7 @@ Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ
 
 Ôn Tuyết Nguyệt, hai mươi lăm tuổi, chủ tịch Ôn thị, sắp cưới Lãnh Thế Quân sau tám năm yêu nhau. Kiếp trước cô chết trong năm thứ năm hôn nhân, vì mỗi tối uống bát canh bổ do em gái cùng cha khác mẹ Ôn Dự Việt nấu. Kiếp này cô sống lại một ngày trước lễ cưới, không đi tìm hôn phu mất tích mà lái xe sang nhà Cung Sơn Hành đưa hồ sơ liên hôn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -16,7 +16,7 @@ Trọng sinh ngày cưới, cô dâu thứ hai mặc váy y hệt tôi ôm chú 
 
 Yên Chi Dung, hai mươi bảy tuổi, luật sư ở Thượng Hải, sống lại đúng ngày cưới của mình. Kiếp trước, bố mẹ cô góp ba trăm vạn tệ cho Vĩnh Châu mở công ty, rồi hắn và mẹ chồng chuyển hết tài sản, khiến bố mẹ cô mất vì uất ức. Kiếp này, cô hủy lễ trước hai trăm khách, đòi lại vốn và bốn mươi hai món đồ, thì phát hiện mẹ chồng cũng trọng sinh.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

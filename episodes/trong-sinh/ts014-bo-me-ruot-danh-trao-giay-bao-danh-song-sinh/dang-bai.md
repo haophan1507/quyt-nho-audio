@@ -14,7 +14,7 @@ Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nh
 
 Cát Khuê lớn lên với ông Tịch bị câm ở quê, học giỏi nhất trường, một tháng trước kỳ thi mới được bố mẹ ruột đón về Ngọc Thành. Kiếp trước, mẹ ruột tráo giấy báo danh để cô thi hộ em gái song sinh Cát Lệ Châu, rồi cô chết trên bàn mổ năm hai mươi ba tuổi. Trọng sinh về đúng chuyến xe ấy, cô giấu tờ giấy thật trong túi áo và chờ ngày thi.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

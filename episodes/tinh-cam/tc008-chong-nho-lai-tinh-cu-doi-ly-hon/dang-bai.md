@@ -14,7 +14,7 @@ Chồng đòi ly hôn sau tai nạn để về với tình đầu, tôi đang ma
 
 Hùng Thanh Dao hai mươi lăm tuổi, đại tiểu thư họ Hùng ở Giang Thành, làm vợ Tiết Khải ba năm trong cuộc liên hôn. Tai nạn xe khiến anh ta nhớ lại mối tình đại học, xuất viện là nói cô làm anh ta ghê tởm rồi ký đơn ly hôn. Cô mang thai hai tháng chưa kịp nói, rồi sang Pháp kéo bừa một người lạ vào nhảy, hóa ra là chú kết nghĩa của chồng cũ.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

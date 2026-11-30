@@ -14,7 +14,7 @@ Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy
 
 Trác Nghiên, con gái độc nhất tập đoàn Trác thị ở Thiên Tân, liên hôn với Thịnh Duệ trong cuộc hôn nhân như hợp đồng trống điều khoản tình cảm. Một tối, khi cô ôm cổ chồng, trước mắt hiện hàng chữ báo cô sắp sảy thai, công ty bố phá sản và chồng sẽ ly hôn đón nữ chính. Sáng hôm sau, hai vạch đỏ trên que thử xác nhận lời báo trước là thật.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

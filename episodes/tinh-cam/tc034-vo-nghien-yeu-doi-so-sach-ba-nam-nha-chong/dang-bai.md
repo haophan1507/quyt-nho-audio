@@ -16,7 +16,7 @@ Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đ�
 
 Đỗ Thanh Hòa, hai mươi tám tuổi, cựu kế toán trưởng, bỏ việc lương ba mươi vạn một năm về nhà làm dâu. Đúng ngày kỷ niệm ba năm cưới, mẹ chồng đòi cô hai mươi tám vạn tám nghìn tám trăm tệ lo sính lễ cho em chồng, chồng bảo cô ứng trước. Đêm đó cô mở cuốn sổ bìa xanh ghi ba năm, đối chiếu sao kê và thấy một dòng chuyển khoản sai tên người nhận.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

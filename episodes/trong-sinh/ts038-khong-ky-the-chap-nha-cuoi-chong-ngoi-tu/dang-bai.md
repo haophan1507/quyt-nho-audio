@@ -16,7 +16,7 @@ Trọng sinh, 7 giờ 26 mẹ chồng bưng thuốc vào: Ký đi, bố con mớ
 
 Khuất Vân Nguyệt, ba mươi hai tuổi, làm kế toán, sống với chồng Chử Khang trong căn hộ cô mua trước khi cưới. Kiếp trước cô uống bát thuốc an thần rồi ký thế chấp, ba tháng sau công ty em chồng vỡ nợ, ngân hàng niêm phong căn hộ. Sống lại trước một phút, cô giấu tờ giấy ghi sẵn lời mẹ chồng, không uống thuốc, đòi gặp bác sĩ trước khi ký.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

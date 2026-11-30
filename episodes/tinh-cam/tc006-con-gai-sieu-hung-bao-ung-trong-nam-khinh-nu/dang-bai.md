@@ -14,7 +14,7 @@ Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại
 
 Tào Phán Đệ sinh ra ở thôn Sa Câu, bị cả nhà gọi là đồ lỗ vốn, còn anh trai Kim Bảo được nâng như trứng. Ông nội tính nuôi cô lớn rồi bán lấy tiền cưới vợ cho Kim Bảo, nên cô chọn cách khác: biến đứa cháu đích tôn thành quân cờ. Từ đôi hoa tai vàng của bà đến câu nói về căn nhà mới, cô khiến Kim Bảo tự tay đốt sạch cái tổ cả nhà dựng quanh nó.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

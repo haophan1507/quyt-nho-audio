@@ -16,7 +16,7 @@ Mẹ chồng trọng sinh về ngày cưới con trai, con gái báo: Con dâu �
 
 Tần Diệu Bích, năm mươi tám tuổi, từng là mẹ chồng cay nghiệt và chết một mình trong bệnh viện huyện. Mở mắt ra, bà đang ở ngày cưới của con trai, đúng lúc chị gái Tần Chi Loan xúi bà đòi con dâu Vi Hoài Vân nộp sính lễ. Lần này bà từ chối, vào phòng thay đồ xin lỗi cô dâu và quyết đối xử tử tế để không chết cô đơn lần nữa.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

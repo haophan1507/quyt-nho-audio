@@ -16,7 +16,7 @@ Tôi đứng cả đêm ở âm 3 độ, chồng đỡ bạch nguyệt quang ra 
 
 Ngụy Ngữ Tường, hai mươi tám tuổi, kiến trúc sư, từng bỏ suất học bổng Paris và bán đàn để giúp Lưu Diên khởi nghiệp. Năm năm sau, anh là tổng giám đốc, còn mỗi lần Ông Giai Chỉ ho một tiếng là anh biến mất khỏi nhà. Đêm sinh nhật trùng kỷ niệm cưới, cô đứng cả đêm trong tuyết trước khách sạn, tay cầm đơn ly hôn, và anh bước ra đỡ người yêu cũ.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

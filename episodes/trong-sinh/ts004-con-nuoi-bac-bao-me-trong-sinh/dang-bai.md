@@ -14,7 +14,7 @@ Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lạ
 
 Ngũ Tố Hà nhận nuôi Long Vĩ Khang từ năm nó mười hai tuổi, để rồi cuối đời bị chính nó vứt vào nhà tranh chờ chết. Sống lại đúng buổi chiều nó chìa cánh tay đầy vết roi xin ở, bà rút vạt áo, đưa con gái lên thành phố mở quán cơm hộp. Ba năm sau, Vĩ Khang xuất hiện ngay cửa nhà đối diện.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

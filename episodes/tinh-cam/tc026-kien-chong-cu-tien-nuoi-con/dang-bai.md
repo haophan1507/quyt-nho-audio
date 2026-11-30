@@ -16,7 +16,7 @@ Chồng cũ 2 năm không đưa tiền nuôi con, còn chửi tôi thần kinh: 
 
 Nhan Tịnh ba mươi bốn tuổi, quản lý đơn hàng ở xưởng in bao bì rượu Thanh Đảo, ly hôn Lôi Cẩn khi con gái chưa đầy bốn tuổi. Hai năm sau, trong bữa tiệc, gã đồng nghiệp say của anh ta nắm tay Mãn Mãn, còn anh ta đứng im để người ta chửi cô thần kinh. Cô nộp đơn đòi bảy vạn hai nghìn tệ tiền nuôi con, rồi mẹ ruột xách túi đồ chơi đến thuyết khách.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

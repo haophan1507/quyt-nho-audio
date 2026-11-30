@@ -16,7 +16,7 @@ Sinh nhật 20 tuổi, tôi nghe mẹ nuôi nói: Con nhỏ này sinh ra để l
 
 Vu Nhược Khê, hai mươi tuổi, sinh viên cao đẳng kỹ thuật ở Hàng Châu, sống như người giúp việc trong nhà bà Triển. Đêm sinh nhật, cô nghe bà nói mình sinh ra để làm bậc thang cho Ngũ Uyển Nhi, và biết mình bị đổi từ lúc mới sinh. Nguyện vọng bị sửa, tư cách dự thi bị hủy, cô mang bản ghi âm đến phòng giáo vụ đòi lại.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

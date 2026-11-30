@@ -14,7 +14,7 @@ Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: 
 
 Sư Tình hai mươi bốn tuổi, thầm yêu Đoan Khải từ nhỏ, gả cho anh trong hôn nhân hai nhà sắp đặt, chỉ có danh vợ chồng. Trước cưới, anh bắt cô ký ba điều: không can thiệp đời nhau, chỉ có danh, gặp người mình thích thì ly hôn; cô gật đầu. Ngày Sơn Hạ Vi ly hôn về nước, cô đặt đơn ly hôn lên bàn anh, dọn sang phòng phụ, nhưng anh xé đơn, không chịu.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

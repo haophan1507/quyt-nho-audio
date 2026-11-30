@@ -14,7 +14,7 @@ Bạn trai giả nghèo thử lòng tôi 3 năm, gặp lại tôi đang quỳ, a
 
 Lâm Tịch Dao, diễn viên vai phụ, tin Tăng Hạo là nhà văn nghèo suốt ba năm yêu nhau. Bảy ngày trước khi chia tay, cô mở chiếc điện thoại thứ hai, biết anh là phó tổng Hoành Đạt và cô chỉ là một ván cược. Cô chụp lại bảy mươi hai tấm ảnh, chia tay trong im lặng, nửa tháng sau gặp lại anh trên phim trường khi cô quỳ chờ quay cảnh nha hoàn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

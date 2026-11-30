@@ -16,7 +16,7 @@ Sống lại tuổi 15, em trai nằm vạ đòi cắt bánh trước, tôi ném
 
 Dịch Hân, mười lăm tuổi, sống lại đúng bữa tiệc sinh nhật mà em trai Nhan Đình Trí nằm vạ đòi cắt bánh trước. Kiếp trước, cô gánh việc cho em từ chuyện học hành đến nhà cửa, rồi nằm viện vẫn bị mẹ đòi sang tên tài sản cho em. Kiếp này, cô ném bánh, bỏ chạy sang nhà cô Triệu nhờ gọi công an và đặt ra một thỏa thuận với bố.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

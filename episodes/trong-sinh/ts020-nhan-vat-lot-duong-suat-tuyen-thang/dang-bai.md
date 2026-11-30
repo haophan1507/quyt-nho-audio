@@ -16,7 +16,7 @@ Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển th�
 
 Chiêu Tâm, mười tám tuổi, học sinh mồ côi đứng đầu khối trường Nhất Trung, sống bằng trợ cấp hai nghìn tệ mỗi tháng. Kiếp trước, cô bị chặn trong hẻm sau trường và chết trước kỳ thi, vì Kỷ Dịch Minh dọn đường cho Trúc Yên giành suất tuyển thẳng. Sống lại khi còn sáu mươi hai ngày, cô ghi âm lúc hắn bắt mình quỳ và gửi giấy tờ nhờ Hoài Viễn giữ.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

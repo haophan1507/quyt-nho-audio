@@ -16,7 +16,7 @@ Thầm thương anh 9 năm, đêm tân hôn chồng chỉ nói: Cô cứ chọn 
 
 Lâm Noãn, hai mươi sáu tuổi, biên tập sách thiếu nhi, đã thầm thương Hoàn Diên Sách từ năm mười bảy tuổi. Một cuộc liên hôn do hai nhà sắp đặt đưa cô về làm vợ anh, nhưng đêm tân hôn anh gọi cô là cô rồi dọn sang phòng đọc sách. Căn hộ anh chuẩn bị lại đúng từng thứ cô thích, còn cô thì lập một bảng bằng chứng rằng anh không hề yêu mình.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

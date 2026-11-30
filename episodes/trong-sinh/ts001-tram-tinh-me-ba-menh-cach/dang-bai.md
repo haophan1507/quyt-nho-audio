@@ -14,7 +14,7 @@ Trọng sinh 3 ngày trước lễ cầu phúc, tôi mang 500 lượng đi tìm 
 
 Doanh Vãn Ninh sinh ra đã mang ba tầng mệnh cách quý mà nàng không hề biết. Kiếp trước, thứ muội, vị hôn phu và bạn khuê phòng thuê đạo trưởng bày trận cướp mệnh rồi giết nàng. Sống lại ba ngày trước buổi cầu phúc, nàng mang năm trăm lượng đến căn miếu cuối đường, đổi phù để sát khí rót ngược vào ba kẻ kia.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -14,7 +14,7 @@ Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại t�
 
 Đàm Chiêu Đệ, hai mươi hai tuổi, học năm cuối đại học, luôn tin mình là cô công chúa nhỏ của nhà họ Đàm. Kiếp trước cô bỏ bữa làm việc, mắc ung thư dạ dày, bị bố mẹ cắt thuốc để dành tiền mua xe cho em trai Tông Bảo. Kiếp này cô sống lại đúng đêm nghe lén, tự tay đẩy cửa bước vào bữa cơm và đòi một nửa phần tài sản ngoài căn nhà.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

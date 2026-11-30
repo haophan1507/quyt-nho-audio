@@ -16,7 +16,7 @@
 
 Mục Lê Âm ở Hải Thành làm thợ giám định dưa cho những người vợ nghi chồng. Chị Thang Kiều Oanh thuê cô kiểm tra Bách Hoằng Tân, chủ chuỗi lẩu, sau khi thấy ba vạn sáu nghìn tệ trùng ngày anh tặng chị dây chuyền. Người nhận là Cổ Ngưng Tri, bạn thân cũ ba năm không liên lạc, còn căn nhà bốn trăm hai mươi vạn đứng tên cô ấy.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -14,7 +14,7 @@ Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là ch
 
 Tô Nhiên hai mươi hai tuổi, có Cố Dịch làm người yêu hai năm và Bạch Uyển Uyển làm bạn thân bảy năm. Tối sinh nhật, cô bưng bánh vào kho lấy quà thì bắt gặp hai người đang hôn nhau, còn Uyển Uyển nói cô có quá nhiều thứ. Người đứng ở góc hành lang là chú Lục Thâm, cha nuôi của Uyển Uyển, và chú đưa cô một lựa chọn thay vì lời an ủi.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

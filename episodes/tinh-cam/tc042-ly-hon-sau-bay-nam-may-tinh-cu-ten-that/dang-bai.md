@@ -16,7 +16,7 @@ Công ty chồng lên sàn 3 ngày, anh đưa đơn ly hôn kèm 3 triệu tệ,
 
 Bao Tuệ Vi, ba mươi tuổi, người viết phần lõi Quang Tâm, trong công ty chồng chỉ làm hành chính hậu cần, lương bốn nghìn tám. Ba ngày sau lễ gõ chuông, Diêm Chấn Vũ đưa đơn ly hôn, giữ hết cổ phần, chia cô ba triệu tệ, buộc cô bỏ đóng góp kỹ thuật. Cô ký, chỉ xin mấy thùng sách và chiếc laptop cũ, rồi về phòng trọ mở lại tệp mã giấu bảy năm.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

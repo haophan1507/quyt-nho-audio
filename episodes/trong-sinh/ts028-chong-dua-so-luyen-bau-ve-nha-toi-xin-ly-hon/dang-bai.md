@@ -16,7 +16,7 @@ Trọng sinh, chồng dắt tình đầu bụng bầu về, tôi nói: Ly hôn, 
 
 Tào Thúy Chi, hai mươi bốn tuổi, con gái nhà đối tác của Kiên thị, cưới Ngụy Viễn sau hơn hai mươi năm quen nhau. Kiếp trước, khi cô mang thai sáu tháng, Viễn đẩy cô xuống cầu thang để trả thù cho cái chết của Diệp Nhung. Đêm Viễn đưa Nhung bụng bầu về nhà, cô dọn cho cô ta phòng cạnh thư phòng rồi điềm nhiên đòi ly hôn, chia một nửa tài sản.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

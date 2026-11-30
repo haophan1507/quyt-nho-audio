@@ -14,7 +14,7 @@ Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm
 
 Ôn Lam hai mươi tám tuổi, luật sư ly hôn chưa thua vụ nào ở Thượng Hải, bị bà ngoại giục cưới nên ký hợp đồng với anh thợ bánh Kỷ Diễn. Anh nấu ăn, dọn nhà, nhận năm nghìn tệ mỗi tháng, cho đến đêm cô thấy vết sẹo dao trên lưng anh. Hôm bốn bánh xe bị đâm thủng, anh chở cô ra tòa bằng xe điện cũ, còn chiếc khuy kim cương cô nhặt trong túi áo anh.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

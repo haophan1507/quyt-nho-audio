@@ -14,7 +14,7 @@ Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, t
 
 Cố Tịch mười lăm tuổi, sống ở thôn Hòe Thụ, đứng đầu khối nhưng mẹ chỉ cho em trai Cố Bảo đi học. Kiếp trước, cô bị bán cho một lão ế bốn mươi tuổi lấy hai mươi vạn tệ, rồi chết sau ba đêm. Trọng sinh về đúng buổi trưa mẹ quỳ khóc, cô cắt đứt quan hệ và gõ cửa nhà họ Chương xin được cưu mang.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

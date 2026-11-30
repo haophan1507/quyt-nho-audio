@@ -16,7 +16,7 @@ Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên c
 
 Hàn Vân Chi, ba mươi ba tuổi, pha chế nước hoa ở Thượng Hải, làm vợ ngoan của tổng giám đốc Quách Tần Vũ mười hai năm. Kiếp trước cô chết ở tuổi bốn mươi lăm, sau khi chồng ngoại tình nhiều lần, còn mẹ cô chết một mình trong viện. Kiếp này cô sống lại đúng đêm ấy, lo tang lễ một mình, rồi ngồi nghe nhân tình của chồng quỳ xin thành toàn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

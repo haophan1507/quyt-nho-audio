@@ -16,7 +16,7 @@ Trọng sinh 2 tháng trước cưới, hôn phu từng đầu độc tôi, lầ
 
 Quản Thiên Tầm, hai mươi sáu tuổi, kỹ sư Quản thị ở Hải Thành, sống lại hai tháng trước đám cưới với Nhiễm Thế Hoành, thanh mai mười sáu năm. Kiếp trước hắn bỏ thuốc vào ly sữa mỗi tối, phá phanh xe ba mẹ cô rồi nuốt trọn Quản thị, còn cô chết trong căn trọ. Kiếp này cô rút vốn khỏi Nhiễm thị rồi tuyên bố hủy hôn tại tiệc kỷ niệm hai mươi năm.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

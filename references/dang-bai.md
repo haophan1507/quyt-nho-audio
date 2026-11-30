@@ -134,7 +134,7 @@ Công thức cho mọi tập (chuẩn từ 2026-11-24). Ghi vào `dang-bai.md` t
 
 <Tóm tắt 3–5 câu, tổng ~250–350 ký tự, câu ngắn: bối cảnh, nhân vật, biến cố mở đầu và 1–2 nút thắt; dừng trước cao trào, không tiết lộ kết>
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 
@@ -171,7 +171,9 @@ Nghe trọn truyện trên YouTube: <Tên kênh>
 
 ## 5. Lịch
 
-Kênh nhỏ cùng thể loại đăng gần mỗi ngày, kênh lớn 2–5 ngày một tập (2026-11-19). Khởi đầu: YouTube 2–3 tập/tuần, TikTok mỗi ngày một phần; chọn nhịp giữ được ≥ 12 tuần. Giờ đăng: hướng dẫn nước ngoài đều theo giờ Mỹ, nên lấy giờ người xem hoạt động nhiều nhất (giờ Việt Nam) từ analytics sau vài tập, trước đó thử buổi tối.
+**Lịch YouTube đang áp dụng** (từ 2026-11-30): mỗi ngày 2 tập, **11:30 và 19:30** giờ Việt Nam.
+
+Kênh nhỏ cùng thể loại đăng gần mỗi ngày, kênh lớn 2–5 ngày một tập (2026-11-19). TikTok: mỗi ngày một phần. Chọn nhịp giữ được ≥ 12 tuần. Chỉnh khung giờ theo giờ người xem hoạt động nhiều nhất (giờ Việt Nam) trong analytics.
 
 ## 6. Khai báo AI và nội dung hàng loạt (YouTube)
 

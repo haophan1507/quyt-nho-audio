@@ -16,7 +16,7 @@ Bố mẹ ruột tìm lại tôi sau 22 năm, quà gặp mặt là thẻ khám c
 
 Quách Mộ, hai mươi hai tuổi, hộ lý viện dưỡng lão, được bà ngoại nhặt dưới gầm cầu nuôi lớn. Ngân hàng tế bào gốc báo cô phù hợp với một bệnh nhân, bố mẹ ruột chỉ tìm tới chín ngày sau khi nhà cũ dán thông báo phá dỡ. Tấm thẻ khám ba nghìn tám trăm tệ toàn hạng mục của người hiến, và cô dọn về căn kho bốn mét vuông để xem họ định lấy gì.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

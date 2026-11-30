@@ -14,7 +14,7 @@ Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn
 
 Quế Chi sống lại đúng đêm tân hôn năm 1986, sau ba mươi năm chăm hai ông bà chồng liệt giường và chết đi chỉ nhận câu “không xứng”. Sáng hôm sau, cô đặt đơn ly hôn lên mâm cơm, rời nhà họ Cốc với đúng mười tệ. Từ đó, ngày bán hạt dưa trước rạp chiếu bóng, đêm ôm sách luyện thi đại học.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

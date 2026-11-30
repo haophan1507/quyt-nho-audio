@@ -16,7 +16,7 @@ Bố tôi thừa kế 800 triệu tệ, vừa dọn vào biệt thự, tôi bị
 
 Hình Mật, hai mươi tuổi, sinh viên năm hai ở Nam Kinh, nhà nghèo đến mức nồi cơm điện cũng là của hồi môn. Một buổi sáng, luật sư gọi báo bố cô thừa kế tám trăm triệu tệ, ông mắng là đồ lừa đảo rồi cúp máy, ai ngờ giấy tờ thật. Dọn vào biệt thự sát nhà nam thần Trữ Duật, cô để dây váy đứt trước mặt cậu rồi bị ghim lên diễn đàn là kẻ bám đuôi.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

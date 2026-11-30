@@ -14,7 +14,7 @@ Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạ
 
 Ngọc Tịnh sống lại đúng sáng ngày rước dâu, khi em trai chặn cửa đòi nhà chồng thêm năm mươi vạn để trả nợ cờ bạc. Kiếp trước cô gật đầu, cả đời bị nhà chồng nhìn như món hàng đã trả tiền. Lần này cô đá thẳng vào chỗ hiểm của em trai, gọi anh em xưởng máy đạp cửa, rồi nắm tay chú rể bước ra giữa ánh mắt cả làng.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

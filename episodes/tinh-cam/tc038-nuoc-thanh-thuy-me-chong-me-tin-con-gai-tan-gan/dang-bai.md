@@ -16,7 +16,7 @@ Mẹ chồng cho con gái 7 tháng của tôi uống thánh thủy, tôi bóp mi
 
 Vi Y Nhiên hai mươi tám tuổi, vừa cưới Lăng Triệt, người bạn học cấp ba mà cô biết đã chín năm. Đêm tân hôn thứ hai, mẹ chồng đập cửa lúc bốn giờ sáng vì lời đại sư, rồi Triệt kể bố anh chết vì lọ thuốc giả bà từng bán. Năm năm sau, con gái cô mới bảy tháng bị bà cho uống thánh thủy, gan tổn thương, và cô bắt đầu giăng bẫy gã đại sư.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

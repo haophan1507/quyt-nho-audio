@@ -16,7 +16,7 @@ Ngày ly hôn, tôi cười chúc vợ mới của chồng sinh con như nhỏ m
 
 Giản Ngưng hai mươi chín tuổi, biên tập viên chuyên mục hài ở Thành Đô, yêu và cưới Lục Hàng bảy năm. Một tháng trước ngày ly hôn, Lục Hàng thú nhận đã ngủ với nhân viên mới Sái Tử Duyên, cô ta mang thai tám tuần. Ngày thứ hai mươi sáu của ba mươi ngày suy nghĩ, bác sĩ báo cô chỉ còn ba tháng, vậy mà cô vẫn ra cục dân chính đúng hẹn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

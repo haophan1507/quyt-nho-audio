@@ -14,7 +14,7 @@ Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai b�
 
 Trình Hoan hai mươi lăm tuổi, làm chiến lược thương hiệu ở Thâm Quyến, yêu Uông Khải năm năm, người đặt nhà anh ta trước cô. Trận cãi nhau vì em gái anh ta ở nhờ, Uông Khải đẩy cô ngã đập gáy vào bàn, cô tỉnh dậy ở Hàng Châu ba năm sau. Bên giường là Sầm Viễn, người cô từng theo đuổi nửa năm, còn Uông Khải đã cưới vợ; cô bay vào Thâm Quyến tìm hắn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

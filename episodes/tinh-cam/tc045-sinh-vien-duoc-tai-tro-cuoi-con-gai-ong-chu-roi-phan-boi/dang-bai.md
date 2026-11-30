@@ -16,7 +16,7 @@ Ba tôi bị điều tra, chồng đi cứu mối tình đầu rồi bảo tôi:
 
 Hà Vi Lan, con gái chủ tập đoàn dược Hà thị, lấy Trương Kỳ Sinh sau khi ba cô tài trợ anh ba nghìn vạn tệ. Tối kỷ niệm ba năm cưới, anh bỏ cô chạy đi cứu mối tình đầu Tư Nhược Y; cùng đêm đó, ba cô bị đưa đi điều tra. Anh đưa Nhược Y về nhà ở nhờ, bảo cô hết chỗ dựa, còn cô đã giữ tờ đơn ly hôn anh ký sẵn một năm trước.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

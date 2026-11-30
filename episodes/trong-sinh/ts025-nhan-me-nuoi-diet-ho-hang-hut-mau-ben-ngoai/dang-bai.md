@@ -16,7 +16,7 @@ Trọng sinh trước thi đại học, bà ngoại xúi mẹ nuôi bỏ tôi, t
 
 Lăng Vân Sương, mười tám tuổi, sống với mẹ nuôi Ô Lăng trong căn hộ nhỏ, nghe bà ngoại ngày ngày xúi mẹ cắt học phí của mình. Kiếp trước bà ngoại lấy túi rác đựng phiếu dự thi, cô trượt đại học, mẹ xé giấy báo trúng tuyển, hai mẹ con lạnh nhau hai năm. Kiếp này cô mặc cho phiếu biến mất, để mẹ tự nghe cuộc gọi trưa của bà ngoại.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

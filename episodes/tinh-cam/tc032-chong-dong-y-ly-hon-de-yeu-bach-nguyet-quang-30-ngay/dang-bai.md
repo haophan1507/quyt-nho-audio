@@ -16,7 +16,7 @@ Bạch nguyệt quang hỏi: Ly hôn rồi yêu em nhé? Chồng tôi đồng ý
 
 Điền Cẩm Tú, hai mươi tám tuổi, trưởng phòng kế hoạch, ở bên Đái Triết mười năm, cưới nhau năm năm. Trong tiệc sinh nhật chồng, Lý Mộng Điệp hỏi anh ta có dám ly hôn để yêu mình một lần, anh ta đồng ý ngay trước cả phòng. Cẩm Tú ký đơn, dọn ra căn hộ riêng, vẫn diễn vai vợ si tình ba mươi ngày chờ giấy vì biết chồng sẽ hủy nếu cô buông tay.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

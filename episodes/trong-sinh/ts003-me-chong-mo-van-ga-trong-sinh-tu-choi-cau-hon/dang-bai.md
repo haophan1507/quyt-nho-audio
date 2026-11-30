@@ -14,7 +14,7 @@ Mẹ chồng mở van ga giết tôi và con gái mới sinh! | Quýt Nhỏ Audi
 
 Hạ Vy là con gái duy nhất của chủ tịch tập đoàn Hạ thị. Kiếp trước, mẹ chồng vặn van ga giết cô và con gái mới sinh, còn chồng ký giấy bãi nại rồi rước mối tình đầu về biệt thự. Sống lại đúng ngày được cầu hôn trước hàng chục ống kính, cô hét lên không cưới, rồi cùng bố còn sống bày mưu lật mặt kẻ đã hại mình.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

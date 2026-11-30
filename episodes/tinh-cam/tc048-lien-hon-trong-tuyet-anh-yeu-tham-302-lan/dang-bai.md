@@ -16,7 +16,7 @@
 
 Điền Hiểu Hàm, biên kịch, nhận liên hôn ba năm với chủ tịch Diệp thị Diệp Tuân để trả nợ xưởng gỗ, lo viện phí cho mẹ. Đăng ký giữa trận tuyết, anh nghiêng ô che cô rồi nói đừng chạm, bẩn, tặng đôi găng vừa khít cỡ tay cô. Về nhà chồng, cô thấy huy hiệu trường mất mười năm trước có tên mình bên dao cạo râu anh, rồi nhận bữa sáng năm giờ mười lăm.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

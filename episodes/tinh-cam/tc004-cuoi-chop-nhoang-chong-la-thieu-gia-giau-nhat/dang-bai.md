@@ -14,7 +14,7 @@ Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp n
 
 Diệp Khê hai mươi sáu tuổi, nhân viên bán xe ở Hải Thành, lớn lên ở cô nhi viện, yêu Mạc Tử Hàn ba năm. Mạc Tử Hàn đá cô ngay cửa quán cà phê để cưới Liễu Doanh Doanh, bạn thân cô, vì nhà cô ta giúp hắn xoay vốn. Tối đó, Nghiêm Cảnh Xuyên tự nhận là thợ sửa xe hỏi cô có kết hôn không; sáng hôm sau hai người đăng ký, cô về biệt thự ba tầng.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

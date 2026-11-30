@@ -14,7 +14,7 @@ Mẹ chồng đòi giữ sính lễ, tôi trọng sinh, nhớ chính bà đẩy 
 
 Bành Tuyết Dao hai mươi bốn tuổi, mồ côi, vừa làm dâu nhà họ Phạm ở Tế Nam được ba ngày. Kiếp trước, cô tin lời mẹ chồng, giao hết sính lễ và tiền tiết kiệm, rồi bị cả nhà đẩy xuống cầu thang khi mang thai. Trọng sinh về đúng buổi tối ấy, cô nói đã khóa tiền ba năm trong ngân hàng, và bắt đầu tính đường rời khỏi căn nhà sắp giải tỏa.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

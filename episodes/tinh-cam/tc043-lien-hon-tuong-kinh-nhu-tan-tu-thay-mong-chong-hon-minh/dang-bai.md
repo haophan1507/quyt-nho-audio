@@ -16,7 +16,7 @@
 
 Lệ Doanh, hai mươi bảy tuổi, giám đốc Lệ thị, ba năm liên hôn với Phùng Chấp Hạ, chủ tịch Tinh Hà. Đêm tiệc thọ ông ngoại, cô nhặt được tấm ảnh cũ trong vỏ điện thoại anh: cô gái buộc đuôi ngựa, mặt sau ghi Hạ ấy. Cô viết đơn ly hôn để buông anh ra, nhưng vừa đặt giấy lên bàn gỗ mun, trong đầu đã hiện cảnh anh hôn cô, rồi cảnh ấy lặp lại.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

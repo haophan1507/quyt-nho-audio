@@ -16,7 +16,7 @@ Trọng sinh, chồng quỳ xin 1 quả thận cho mẹ, tôi đáp: Được, s
 
 Trác Thanh Hòa, ba mươi tuổi, kế toán trưởng ở Thiên Tân, mở mắt đúng ngày chồng xin cô hiến thận cho mẹ. Kiếp trước cô hiến thận rồi chết vì nhiễm trùng, còn căn nhà được mẹ chồng sang tên cho em chồng. Kiếp này cô đòi sang tên hết nhà, xe, cổ phần, rồi thấy tám mươi vạn tệ đã chuyển cho một công ty môi giới mang thai hộ.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

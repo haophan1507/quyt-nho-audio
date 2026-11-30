@@ -16,7 +16,7 @@ Tiểu tam có bầu đến nhà đòi cưới, tôi tát cô ta rồi nhắn ti
 
 Trịnh Tuyết Nghi ba mươi tuổi, gả cho Liêu Chấn tám năm, vốn mở công ty của anh ta là tiền nhà vợ. Có tiền rồi, anh ta quên sinh nhật vợ, để vết son trong xe và nuôi Đoàn Bội Bội bên ngoài. Lần này Nghi không khóc suông: cô diễn vai vợ lụy, gài bút ghi âm và gom từng khoản chuyển tiền, chờ ngày thu lưới.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -16,7 +16,7 @@ Bạn thân mặc váy 12 vạn của tôi, gọi mẹ tôi là mẹ, tôi gạt
 
 Tiêu Chiêu hai mươi tuổi, con nuôi nhà họ Tiêu ở Bắc Kinh, học năm hai Bắc Đại, luôn đi tìm em gái thất lạc. Lương Nhu Nhu là một trong hàng trăm đứa trẻ mẹ cô tài trợ, bám lấy cô từ cấp ba rồi mượn váy, gọi mẹ, cướp bạn trai. Một đêm, Chiêu nghe sau rèm giường cô ta gọi mình là dã chủng và bàn cách đá mẹ ra khỏi nhà, nên cô chọn ngồi xem.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

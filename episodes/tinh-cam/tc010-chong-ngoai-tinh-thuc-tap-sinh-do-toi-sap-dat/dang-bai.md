@@ -14,7 +14,7 @@ Chồng nói tăng ca, tôi thấy anh hôn trán thực tập sinh, đưa về 
 
 Hàn Vi, ba mươi mốt tuổi, kiểm toán viên cao cấp ở Bắc Kinh, lấy Triệu Duật năm năm và tự mua căn hộ để anh ta nghỉ trưa. Một tối mưa, cô thấy chồng nói tăng ca nhưng lại che ô hôn trán thực tập sinh Đàm Yên Yên rồi đưa cô ta về đúng căn hộ ấy. Hai tháng sau, cô mở mười hai hóa đơn bảo trì và phát hiện tiền thuê nhà chảy qua thẻ mình là tiền bẩn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -14,7 +14,7 @@ Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi 
 
 Chân Ngâm sống lại ngay giữa tiệc đính hôn với Nông Khải, mười năm trước cái đêm anh ta lao xe xuống vực. Kiếp trước, cô gánh ba trăm triệu tệ nợ, chăm mẹ chồng rồi chết trong bệnh viện, còn anh ta sống êm ấm bên cô em nuôi. Lần này, khi Giáp Tĩnh mặc váy giống hệt cô trèo lan can, cô để cô ta ngã thật.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

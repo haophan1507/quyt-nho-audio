@@ -14,7 +14,7 @@ Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy tro
 
 Dương Nhược Hi lấy Giản Hoài Châu, thanh mai trúc mã, sống chung với mẹ chồng và Vân Thanh Thanh, em họ của chồng. Ba năm làm dâu, ngày nào cô cũng dậy sớm nấu bữa sáng, chồng chỉ khuyên đừng chấp nhặt, đến tiệc bên hồ bơi cô nói thẳng ly hôn. Một anh phục vụ đâm xe vào cả hai, họ rơi xuống hồ sâu, tỉnh dậy mỗi người nằm trong thân xác người kia.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

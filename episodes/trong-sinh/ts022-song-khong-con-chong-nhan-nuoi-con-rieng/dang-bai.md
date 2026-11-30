@@ -16,7 +16,7 @@ Trọng sinh, chồng bắt tôi cắt tử cung để sống không con, tôi m
 
 Nghiêm Thanh Hằng, chủ tập đoàn Nghiêm thị ở Hải Thành, kiếp trước cắt tử cung vì lời hứa sống không con của chồng. Mười tám năm sau, Tả Văn Bỉnh chuốc say cô để ký chuyển tài sản, rồi cùng Đông Phụng đẩy cô xuống lầu. Mở mắt về đêm trước hôn lễ, cô vẫn nhận lời cắt tử cung, nhưng lần này phẫu thuật là giả và cô bắt đầu gom bằng chứng.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

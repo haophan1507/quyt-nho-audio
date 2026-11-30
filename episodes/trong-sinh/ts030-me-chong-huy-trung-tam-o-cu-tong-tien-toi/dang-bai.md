@@ -16,7 +16,7 @@ Trọng sinh, trung tâm ở cữ gọi: Mẹ chồng chị ở quầy, xin hủ
 
 Ngôn Mộng Vân, hai mươi bảy tuổi, mang thai ba mươi chín tuần, sống chung với chồng Bao Hâm và mẹ chồng Bao Mẫn Yên. Kiếp trước, bà Mẫn Yên lén hủy phòng ở cữ mẹ cô đặt, ép cô sinh thường, rồi cô băng huyết mà chết. Mở mắt về đúng ngày bà đi hủy, cô đến trung tâm chặn lại và đặt cược với Bao Hâm xem mẹ anh có tham tiền không.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

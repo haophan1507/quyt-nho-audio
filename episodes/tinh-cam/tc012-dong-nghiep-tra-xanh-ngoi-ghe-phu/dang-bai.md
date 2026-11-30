@@ -14,7 +14,7 @@ Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải b
 
 Yến Nghi, hai mươi tám tuổi, quản lý dự án nội thất ở Thành Đô, yêu Vương Phong bảy năm và tự trả một vạn tệ tiền nhà. Cô bắt gặp đồng nghiệp Doãn Sở Sở ngồi ghế phụ chiếc xe cô mua, Vương Phong đứng cạnh bao che. Bảy ngày trước, cô đọc năm mươi ba tin nhắn trong điện thoại anh ta, và trong túi có tờ kết quả khám bệnh anh ta chưa từng biết.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

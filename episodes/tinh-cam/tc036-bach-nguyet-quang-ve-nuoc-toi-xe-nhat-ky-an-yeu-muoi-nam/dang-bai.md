@@ -16,7 +16,7 @@ Chồng nói hôn nhân là hợp tác thương mại, tôi xé 7 cuốn nhật 
 
 Du Miên, hai mươi sáu tuổi, cố vấn nghệ thuật, yêu thầm Cảnh Hành mười năm rồi thành vợ anh qua cuộc liên hôn. Đúng ngày kỷ niệm cưới, cô thấy tờ siêu âm mang tên Nguyên Lan trong ngăn kéo chồng, còn anh nói hôn nhân chỉ là hợp tác thương mại. Cô xé bảy cuốn nhật ký, ký đơn ly hôn rồi dọn đi, hơn ba tuần sau mới biết mình có thêm một nhịp tim.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

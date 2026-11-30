@@ -14,7 +14,7 @@ Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng 
 
 Kha Dao mở mắt giữa ngày cưới của Phù Tố Nhi, bạn thân sáu năm. Kiếp trước, cô cất hộp vàng cưới giúp bạn rồi bị vu trộm, mất việc, mất người yêu và chết dưới bánh xe tải. Lần này cô không chạm vào hộp, chỉ gọi mẹ chồng cô dâu đến đếm từng món trước mặt bao người.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

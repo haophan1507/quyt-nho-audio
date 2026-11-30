@@ -16,7 +16,7 @@ Trọng sinh ngày 20 ở cữ, tôi thấy lọ nâu trong chăn con, mẹ ch�
 
 Điền Hạnh, hai mươi bảy tuổi, kế toán ở Thành Đô, đang ở cữ với con gái hai mươi ngày tuổi dưới tay mẹ chồng Phàn Thúy Vi, bà vàng chăm sản phụ. Kiếp trước, bé Tuệ Nhi ngủ li bì rồi co giật mà chết vì nhiễm độc thuốc an thần. Mở mắt về đúng tháng ở cữ, cô thấy lọ nước màu nâu trong chăn con và lặng lẽ ghi lại từng quy tắc mẹ chồng đặt ra.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

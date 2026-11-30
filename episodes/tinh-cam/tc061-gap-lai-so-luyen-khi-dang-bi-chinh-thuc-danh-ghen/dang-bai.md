@@ -16,7 +16,7 @@ Gặp lại tình đầu lúc bị vợ cả đánh ghen, mà tôi còn chưa l�
 
 Tô Thiển Ngữ hai mươi chín tuổi, viết ngôn tình mạng bảy năm dưới bút danh Lừa Con. Bạn thân hẹn cô tới phòng 666 khách sạn Thiên Duyệt, nhưng biển phòng lắp ngược nên cô bị vợ cả nhận nhầm là tiểu tam và đánh hội đồng. Người bế cô vào viện là Tống Trường Canh, quản lý khách sạn kiêm mối tình đầu tiểu học.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

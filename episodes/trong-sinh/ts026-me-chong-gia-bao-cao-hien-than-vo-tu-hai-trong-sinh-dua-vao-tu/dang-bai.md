@@ -16,7 +16,7 @@ Mẹ chồng làm giả báo cáo ép tôi hiến thận; trọng sinh, tôi l�
 
 Cảnh Hy, hai mươi chín tuổi, kế toán ở Thượng Hải, chết trong gian trọ không cửa sổ ba năm sau ngày ly hôn. Kiếp trước mẹ chồng làm giả báo cáo hợp mô để cô hiến thận, em chồng thải ghép mà chết, rồi bà đổ tội và chiếm luôn nhà cô. Kiếp này cô mở mắt đúng sáng mười lăm tháng ba và đi lấy dữ liệu gốc trước.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

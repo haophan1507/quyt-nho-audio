@@ -14,7 +14,7 @@ Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi
 
 Khấu Vọng Tinh mở mắt trước cổng trường thi, nửa tiếng trước giờ vào phòng, khi người yêu sắp chạy về lấy giấy báo danh cho cô thanh mai — kẻ từng đâm cô bảy nhát. Kiếp trước cô kéo anh ta lại, Điềm Điềm trượt đại học rồi nhảy lầu. Lần này cô chỉ mỉm cười bảo đi đi, rồi nói chia tay ngay trước giờ thi.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

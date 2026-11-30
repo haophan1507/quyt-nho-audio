@@ -14,7 +14,7 @@ Cả nhà trọng sinh trói tôi để cướp vé số 80 triệu tệ, họ q
 
 Liên Thanh Vi mở mắt chín ngày trước kỳ quay số, khi bố mẹ và em gái cùng trọng sinh, trói tay cô để đi cướp tờ vé số tám mươi triệu tệ. Cô giả vờ sợ sệt, cọ đứt dây rồi lặng lẽ mua một tấm vé khác. Cả nhà vay nợ nóng, tiêu sáu chục nghìn tệ trong ba mươi phút, còn cô dọn ra ở trọ và tách hộ khẩu.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

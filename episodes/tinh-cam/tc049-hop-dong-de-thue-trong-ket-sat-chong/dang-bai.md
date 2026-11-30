@@ -16,7 +16,7 @@ Két sắt chồng có hợp đồng đẻ thuê 5 triệu tệ, bên A là tìn
 
 Sầm Trúc hai mươi bảy tuổi, chủ tiệm cà phê nhỏ ở phố Hoa Lài, ba năm làm vợ hợp đồng của Cốc Triều. Một chiều, cô mở két sắt lấy hộ chiếu và thấy hợp đồng đẻ thuê năm triệu tệ, bên B là tên mình. Hôm sau, Dụ Phỉ, mối tình đầu của chồng, tìm tới quán, thú nhận giấy chẩn đoán vô sinh là giả và hẹn cô bữa cơm thứ sáu.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

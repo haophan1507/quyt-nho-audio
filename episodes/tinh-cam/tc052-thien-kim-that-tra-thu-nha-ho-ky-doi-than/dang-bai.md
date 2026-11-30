@@ -16,7 +16,7 @@ Thiên kim thật về nhà, em gái giả đánh gãy chân tôi, bố mẹ ch�
 
 Thẩm Tuế Vãn hai mươi hai tuổi, học kế toán pháp y, mang họ hai vợ chồng bán tạp hóa đã nuôi cô từ năm bốn tuổi. Ba tháng trước, bố mẹ nuôi cô rơi từ sân thượng, rồi Tuân Đức Hậu lên báo tìm con gái thất lạc. Ba ngày sau, em gái giả vu cô ăn trộm dây chuyền, bố ruột tát cô rồi nhốt cô vào căn phòng không cửa sổ, camera chỉ chĩa vào giường.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

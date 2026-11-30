@@ -14,7 +14,7 @@ Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khá
 
 Diêu Mạn, ba mươi sáu tuổi, mười lăm năm làm vợ Âu Quân và gây dựng chuỗi mười một nhà hàng Kim Thực Phường. Một chiều mưa, cô bắt gặp chồng tay trong tay với Hồ Nhược Lan ở căn hộ tầng chín, tối đó anh đặt đơn ly hôn lên tủ giày. Cô xé đơn, lặng lẽ lấy kết quả khám của anh từ bệnh viện và giữ kín tờ giấy, chỉ hỏi: anh có chắc không?
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

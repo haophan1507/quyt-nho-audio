@@ -14,7 +14,7 @@ Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng
 
 Đoàn Hi Vi, hai mươi bốn tuổi, làm thiên kim nhà họ Đoàn đến ngày bệnh viện báo ôm nhầm con, phải về căn hộ cũ của ba mẹ. Cô làm thư ký cho Lương A Phúc, tổng giám đốc tập đoàn Lương thị, và được nhận sau một câu trả lời ngược đời. Ngày đầu đi làm, cô chiếm ghế da của sếp, dạy anh cách ngẩng đầu, rồi dự sinh nhật thiên kim thật Đoàn Nhu Mạn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -16,7 +16,7 @@ Chồng hoàn hảo như người giả, cưới 2 năm chưa ghen lần nào, t
 
 La Uyên hai mươi tám tuổi, quản lý dự án ở Hàng Châu, cưới Tiền Dật gần hai năm mà chưa một lần to tiếng. Đêm sinh nhật, cô buột miệng đòi ly hôn, và người chồng chưa từng cau mày bỗng túm chặt cổ tay cô, mắt đỏ ngầu. Một tuần sau anh trốn biệt, rồi đặt cả gia tài lên bàn xin đừng ly hôn, còn mẹ anh ở Tô Châu kể về cái tên Phương Cẩn Ngôn.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -14,7 +14,7 @@ Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo l�
 
 Sở Tử Hân, ba mươi tám tuổi, giữ ba mươi hai phần trăm cổ phần xưởng đèn Triều Sinh, bốn năm ở nhà chăm người ốm. Một tối, chồng đặt đơn ly hôn cạnh hồ sơ vay; nhân tình tự bấm mật mã vào nhà, thay trang xác nhận bằng tờ bảo lãnh. Cô chụp từng trang, hẹn thứ Sáu hỏi ngân hàng, rồi thấy hàng của xưởng chảy sang công ty lạ ở kho số mười bảy.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 20 giờ 30 mỗi thứ Ba, Năm, Bảy hằng tuần và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 
