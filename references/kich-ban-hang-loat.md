@@ -35,7 +35,7 @@ Thư mục gốc `/Users/haopv/Documents/my-video`. Chỉ ghi trong thư mục t
 
 **Bước 3. Viết chương** `script/chNN.tts.txt` (`ch01`, `ch02`…), lần lượt từ chương 1, theo prompt `van-phong.md` mục 6:
 - 900–1.400 chữ mỗi chương, sát số chữ trong dàn ý. Mở đúng hook chương, kết đúng cliffhanger.
-- Chương 1 mở theo `edit-yeu-cau.md` mục Đoạn mở: văn án 80–150 chữ, câu "Các bạn đang nghe truyện tại Quýt Nhỏ Audio, đừng quên đăng ký kênh nha.", rồi cảnh có hành động; lý lịch rải sau. Chương cuối kết bằng câu hỏi chia phe và nhắc đăng ký.
+- Chương 1 mở theo `edit-yeu-cau.md` mục Đoạn mở: văn án 80–150 chữ, rồi cảnh có hành động; lý lịch rải sau. Đoạn cuối của chương 1, sau câu treo, là câu "Các bạn đang nghe truyện tại Quýt Nhỏ Audio, đừng quên đăng ký kênh nha." Chương cuối kết bằng câu hỏi chia phe và nhắc đăng ký.
 - Viết từ khung và dàn ý, không dịch câu của bản gốc. Chỉ văn bản thuần: không tiêu đề, không markdown, không ngoặc, không dòng "Lưu ý".
 - Sau mỗi chương, đếm chữ (`node scripts/status.mjs <mã>` hoặc `wc -w`) và tự soát theo `van-phong.md` mục 7; ngoài khoảng 900–1.400 thì sửa trước khi viết chương sau.
 

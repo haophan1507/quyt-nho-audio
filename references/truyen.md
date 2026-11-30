@@ -48,7 +48,7 @@ Nguồn nguyên liệu khi kho hết: bảng xếp hạng truyện ngắn Trung 
 - **Hook cả truyện** (0:00–0:30, cũng là mở Phần 1): khoảnh khắc đỉnh của truyện bẻ thành một câu, rồi quay về kể từ đầu. "Ngày chồng tôi đưa nhân tình về nhà, tôi đã chuẩn bị sẵn đơn ly hôn." → "Chuyện bắt đầu từ ba năm trước…"
 - **Hook chương**: câu đầu mỗi chương đứng một mình được với người chưa nghe phần trước. Nhắc xung đột trong một câu rồi vào thẳng: "Bị mẹ chồng đuổi giữa đêm, tôi chỉ mang theo đúng một chiếc USB."
 
-**Mở bản YouTube** (2026-11-27, cấu trúc ở `edit-yeu-cau.md` mục Đoạn mở): văn án 80–150 chữ, rồi câu tên kênh, rồi một cảnh có hành động. Trong 15 giây đầu phải nói ra xung đột của tiêu đề; đến giây 30 người nghe biết truyện đi về đâu. Không đọc lý lịch nhân vật trong phút đầu.
+**Mở bản YouTube** (2026-11-27, cấu trúc ở `edit-yeu-cau.md` mục Đoạn mở): văn án 80–150 chữ, rồi một cảnh có hành động; câu tên kênh đặt ở cuối chương 1. Trong 15 giây đầu phải nói ra xung đột của tiêu đề; đến giây 30 người nghe biết truyện đi về đâu. Không đọc lý lịch nhân vật trong phút đầu.
 
 Câu đầu tránh: lời chào, giới thiệu kênh, giải thích bối cảnh, tên khó đọc.
 
@@ -57,7 +57,8 @@ Câu đầu tránh: lời chào, giới thiệu kênh, giải thích bối cản
 | Vị trí | Việc |
 |---|---|
 | 0:00–0:30 | Văn án: xung đột, quyết định của tôi, lời hứa về kết cục |
-| Ngay sau văn án | Một câu "Các bạn đang nghe truyện tại <Tên kênh>, đừng quên đăng ký kênh nha", rồi vào cảnh có hành động |
+| Ngay sau văn án | Vào cảnh có hành động |
+| Cuối chương 1 | Một câu "Các bạn đang nghe truyện tại <Tên kênh>, đừng quên đăng ký kênh nha", sau câu treo |
 | 0–40% | Bối cảnh ngắn, bất công đầu tiên, leo thang; mỗi chương thêm một uất ức hoặc bí mật |
 | 40–50% | Điểm ngoặt lớn: đảo thông tin, nhân vật chính quyết định phản công |
 | 50–85% | Phản công, vả mặt liên tục, gieo manh mối cho cú chốt |

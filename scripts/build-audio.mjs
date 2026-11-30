@@ -24,7 +24,7 @@ ff('-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', String(GAP), `${tmp}/g
 
 const epFile = E.json;
 const data = JSON.parse(fs.readFileSync(epFile, 'utf8'));
-// Mặc định không chào ở giây 0: câu tên kênh nằm trong ch01 sau đoạn văn án. intro: true để chèn câu chào cũ.
+// Mặc định không chào ở giây 0: câu tên kênh nằm ở cuối ch01. intro: true để chèn câu chào cũ.
 const INTRO = path.join(CHANNEL, 'intro.mp3');
 const list = [], starts = [];
 let t = 0;

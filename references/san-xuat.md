@@ -33,7 +33,7 @@ Mục tiêu: không còn lỗi lộ liễu làm người nghe khựng lại. Kh�
 node scripts/soat-doc.mjs tc005
 ```
 
-Script không sửa gì. Nó in danh sách tên riêng (tên chỉ có 1–2 lần, hoặc hai tên cùng chữ cuối, thường là gõ sai hoặc một người gọi hai cách), chỗ nghi ngờ (hai dấu cách, từ lặp liền, thiếu dấu cách sau dấu câu, câu trùng giữa các chương), cấu trúc mở/kết (lý lịch trong 250 chữ đầu, thiếu câu tên kênh sau văn án, thiếu lời nhắc đăng ký ở cuối), và câu đầu, câu cuối từng chương. Câu chữ thường sau dấu hai chấm trong lời thoại và từ láy lặp liền là bình thường.
+Script không sửa gì. Nó in danh sách tên riêng (tên chỉ có 1–2 lần, hoặc hai tên cùng chữ cuối, thường là gõ sai hoặc một người gọi hai cách), chỗ nghi ngờ (hai dấu cách, từ lặp liền, thiếu dấu cách sau dấu câu, câu trùng giữa các chương), cấu trúc mở/kết (lý lịch trong 250 chữ đầu, thiếu câu tên kênh ở cuối chương 1, thiếu lời nhắc đăng ký ở cuối), và câu đầu, câu cuối từng chương. Câu chữ thường sau dấu hai chấm trong lời thoại và từ láy lặp liền là bình thường.
 
 Rồi đọc lướt một lượt từ chương 1 đến chương cuối, chỉ để bắt các lỗi sau; thấy thì sửa thẳng ở `chNN.tts.txt`:
 - [ ] Tên, tuổi, số tiền, số ngày, nơi chốn khớp giữa các chương; không lẫn tên cũ.
@@ -41,7 +41,7 @@ Rồi đọc lướt một lượt từ chương 1 đến chương cuối, chỉ
 - [ ] Không câu vô nghĩa, câu cụt, từ dùng sai nghĩa; câu đọc lên vấp thì viết lại.
 - [ ] Không sai chính tả lộ liễu, không dính chữ, không thừa chữ.
 - [ ] Không còn pinyin, tên Trung nguyên bản, tiền kiểu Việt.
-- [ ] Chương 1 mở bằng văn án, ngay sau là câu tên kênh; chương cuối có câu hỏi người xem và lời nhắc đăng ký kênh.
+- [ ] Chương 1 mở bằng văn án và kết bằng câu tên kênh; chương cuối có câu hỏi người xem và lời nhắc đăng ký kênh.
 - [ ] Cảnh nặng (bạo lực, tự hại, trẻ nhỏ) đã làm nhẹ.
 
 Sau khi sửa: chạy lại `normalize-vi.mjs` và `soat-doc.mjs`; nếu đã đổi tên chương hoặc hook thì sửa theo ở `outline.md` và `episode.json`; ghi một dòng vào nhật ký `tap.md`. Lỗi mạch chuyện lớn (thiếu cả cảnh) thì quay lại bước 3, không vá bằng một câu.
@@ -64,7 +64,7 @@ node scripts/gen-voice.mjs tc005 [--only 1,3] [--force] [--dry-run]
 
 ## 3. Câu chào kênh
 
-Từ 2026-11-27 video **không chào ở giây 0**; tên kênh đọc trong `ch01` sau văn án. `channel/intro.mp3` chỉ được `build-audio.mjs` đặt trước chương 1 khi `episode.json` có `"intro": true`. Cần gen lại câu chào đó:
+Từ 2026-11-27 video **không chào ở giây 0**; tên kênh đọc ở cuối `ch01`. `channel/intro.mp3` chỉ được `build-audio.mjs` đặt trước chương 1 khi `episode.json` có `"intro": true`. Cần gen lại câu chào đó:
 
 ```bash
 # sửa name hoặc introText trong channel/channel.json rồi (tự viết intro.tts.txt, ra channel/intro.mp3; tốc độ lấy từ voice.speed trong channel.json):

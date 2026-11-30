@@ -57,7 +57,7 @@ for (const {f, text} of chapters) {
   });
 }
 
-// 3. Cấu trúc mở và kết (theo edit-yeu-cau.md mục Đoạn mở): ch01 mở bằng văn án, rồi câu tên kênh,
+// 3. Cấu trúc mở và kết (theo edit-yeu-cau.md mục Đoạn mở): ch01 mở bằng văn án, kết bằng câu tên kênh,
 // không đọc lý lịch trong 250 chữ đầu; chương cuối nhắc đăng ký/bình luận.
 if (chapters.length) {
   const first = chapters[0];
@@ -68,17 +68,12 @@ if (chapters.length) {
   if (/(tôi tên là|tên tôi là|năm nay .{0,20}tuổi|\b\d{1,2} tuổi\b|làm nghề|gia cảnh)/iu.test(opening)) {
     note(first.f, 'lý lịch (tên, tuổi, nghề, gia cảnh) trong 250 chữ đầu; rải dần theo cảnh');
   }
-  const call = (() => {
-    const lower = firstText.toLowerCase();
-    const name = channelName().toLowerCase();
-    const at = [lower.indexOf(name), lower.indexOf('đăng ký kênh')].filter((i) => i >= 0);
-    return at.length ? Math.min(...at) : -1;
-  })();
-  if (call < 0) note(first.f, 'thiếu câu tên kênh + nhắc đăng ký sau văn án');
-  else {
-    const before = firstText.slice(0, call).split(/\s+/).filter(Boolean).length;
-    if (before > 220) note(first.f, `câu tên kênh ở chữ thứ ${before}; văn án nên 80–150 chữ`);
-  }
+  const paras = first.text.split('\n').map((l) => l.trim()).filter(Boolean);
+  const name = channelName().toLowerCase();
+  const isCall = (l) => l.toLowerCase().includes(name) || l.toLowerCase().includes('đăng ký kênh');
+  const at = paras.findIndex(isCall);
+  if (at < 0) note(first.f, 'thiếu câu tên kênh + nhắc đăng ký ở cuối chương 1');
+  else if (at !== paras.length - 1) note(first.f, 'câu tên kênh + nhắc đăng ký phải là đoạn cuối của chương 1');
   const last = chapters[chapters.length - 1];
   if (!/đăng ký|bình luận/iu.test(last.text.slice(-1200))) note(last.f, 'cuối truyện thiếu lời nhắc đăng ký hoặc câu hỏi bình luận');
 }

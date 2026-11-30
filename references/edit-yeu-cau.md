@@ -49,9 +49,9 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 
 - Video vào thẳng footage từ khung đầu, không thẻ chào, không thẻ hook trên hình; chỉ có watermark logo.
 - **Không chào ở giây 0** (2026-11-27): bản YouTube mở thẳng bằng văn án của truyện. `build-audio` chỉ chèn `channel/intro.mp3` khi `episode.json` có `"intro": true`.
-- **Cấu trúc mở chương 1** (2026-11-27): (1) văn án 80–150 chữ (~20–30 giây): câu đầu là xung đột trong tiêu đề, nêu cái giá, quyết định của tôi và lời hứa về kết cục (kẻ làm hại sẽ hối hận hoặc trả giá), không lộ cách làm; (2) một câu "Các bạn đang nghe truyện tại <Tên kênh>, đừng quên đăng ký kênh nha."; (3) vào ngay một cảnh có hành động, lời thoại. Không đọc lý lịch (tuổi, nghề, gia cảnh) trong phút đầu: rải dần theo cảnh.
+- **Cấu trúc mở chương 1** (2026-11-30): (1) văn án 80–150 chữ (~20–30 giây): câu đầu là xung đột trong tiêu đề, nêu cái giá, quyết định của tôi và lời hứa về kết cục (kẻ làm hại sẽ hối hận hoặc trả giá), không lộ cách làm; (2) vào ngay một cảnh có hành động, lời thoại. Không đọc lý lịch (tuổi, nghề, gia cảnh) trong phút đầu: rải dần theo cảnh.
 - Bản TikTok bỏ câu chào, vào thẳng truyện.
-- Câu tên kênh và kêu gọi đăng ký nằm trong lời kể, ngay sau văn án.
+- **Lời mời đăng ký ở cuối chương 1** (2026-11-30): câu "Các bạn đang nghe truyện tại <Tên kênh>, đừng quên đăng ký kênh nha." là đoạn cuối cùng của `ch01`, sau câu treo của chương. Không đặt sau văn án (vị trí cũ rơi vào khoảng giây 50–60). Áp cho tập chưa gen giọng.
 
 ## Footage
 
@@ -120,3 +120,4 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 - 2026-11-27: thêm quy tắc chủ động nạp footage và phân bổ đa dạng cho các tập, ghi vào `tap.md`.
 - 2026-11-27: tải footage bằng `yt-dlp`, thay trang tải trung gian và Claude in Chrome.
 - 2026-11-27: tốc độ giọng 1,2 đạt bằng gen 1,0 rồi tăng tốc lúc ghép audio (`voice.tempo`). Áp cho tập chưa gen giọng (tc021–tc061, ts021–ts040) và tập mới.
+- 2026-11-30: chuyển lời mời đăng ký từ sau văn án xuống cuối chương 1. Áp cho tc021–tc061, ts021–ts040 và tập mới; 40 tập đã đăng giữ nguyên.
