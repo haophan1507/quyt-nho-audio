@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cái tát và cú thực tập"
+      "title": "Cái tát và cú thực tập",
+      "startSec": 0
     },
     {
-      "title": "Cuốn sổ trong chiếc camera"
+      "title": "Cuốn sổ trong chiếc camera",
+      "startSec": 182.41
     },
     {
-      "title": "Tấm phiếu khám của mẹ chồng"
+      "title": "Tấm phiếu khám của mẹ chồng",
+      "startSec": 378.58
     },
     {
-      "title": "Tờ sao kê và cuộc gọi công an"
+      "title": "Tờ sao kê và cuộc gọi công an",
+      "startSec": 568.46
     },
     {
-      "title": "Mười ngày cho mẹ chồng thở"
+      "title": "Mười ngày cho mẹ chồng thở",
+      "startSec": 757.2
     },
     {
-      "title": "Bàn của luật sư Hương Viện"
+      "title": "Bàn của luật sư Hương Viện",
+      "startSec": 944.6
     },
     {
-      "title": "Bà Duy tìm đến"
+      "title": "Bà Duy tìm đến",
+      "startSec": 1123.06
     },
     {
-      "title": "Nồi canh sườn mới"
+      "title": "Nồi canh sườn mới",
+      "startSec": 1302.47
     }
   ],
   "parts": [
@@ -62,6 +70,7 @@
   "thumbText": "Trọng sinh lúc bố chồng tát mẹ chồng, bắt chồng tôi tập đánh vợ; *tôi ghi âm*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts032/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "ts032/audio.mp3"
 }

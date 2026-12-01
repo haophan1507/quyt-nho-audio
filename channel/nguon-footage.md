@@ -1,8 +1,56 @@
 # Nguồn footage
 
-Danh sách nguồn để chọn video khi nạp footage (quy trình: `references/san-xuat.md` mục 4). Đây là dữ liệu nguồn, dùng chung mọi máy. Thêm nguồn mới vào đúng mục.
+Danh sách nguồn để chọn video khi nạp footage (quy trình: `references/san-xuat.md` mục 4). Đây là dữ liệu nguồn, dùng chung mọi máy. Thêm nguồn mới vào đúng mục. Tải mới chỉ lấy từ Bilibili (2026-12-01); phần YouTube giữ để tra nguồn của tag đã cắt.
 
 Cột "Tag đã nạp": tag đã cắt từ nguồn này; lần sau lấy video khác. Ghi chú dựa trên tối đa một khung mỗi kênh (2026-11-27): soát lại logo, mặt người, phụ đề trên từng video trước khi cắt.
+
+## Bilibili: nguồn tải mới
+
+Lưu theo **kênh**; video chọn lúc cần nạp. Khi nạp: mở kênh, chọn video dài ≥ độ dài tập và chưa có ở cột "Đã nạp", soát logo, phụ đề, mặt người, tự làm hay đăng lại trên đúng video đó, rồi ghi BV và tag vào cột này. Kênh mới thì thêm một dòng.
+
+"Số video" là tổng video của kênh, gồm cả video ngắn (xem ngày 2026-12-01). Ghi chú dựa trên khung trích từ thanh tua của video mẫu (chưa tải, chưa xem phát).
+
+### Cùng kiểu footage đang dùng (ưu tiên)
+
+| Nội dung (giống tag) | Kênh | Số video | Mẫu để xem kiểu | Đã nạp (BV → tag) | Ghi chú |
+|---|---|---|---|---|---|
+| Sticker tạo cảnh (`scene`, `puzzle`) | [无敌喵喵酱](https://space.bilibili.com/284495295) | 395 | [30 phút](https://www.bilibili.com/video/BV1tm396FEy1) | | 1080p, nhíp; khung sạch |
+| Tô marker (`paint`) | [Dragon-art](https://space.bilibili.com/2134804169) | 125 | [72 phút](https://www.bilibili.com/video/BV1YcAQzsExd), [31 phút](https://www.bilibili.com/video/BV1edQcBsECM) | BV1edQcBsECM → `paint` | 720p–1080p; chữ tên kênh góc trái trên (crop) |
+| Sổ tay, sticker (`craft`) | [恰恰DIY](https://space.bilibili.com/1548909006) | 1853 | [84 phút](https://www.bilibili.com/video/BV1GP411474T) | | 1080p; tên kênh góc trái trên (crop) |
+| Nấu ăn, làm bánh (`cook`, `bento`, `cake`) | [话少的DeeDee](https://space.bilibili.com/259197009) | 187 | [41 phút](https://www.bilibili.com/video/BV1QzUfB6EPM) | | 1080p; phụ đề rời giữa và đáy, biểu tượng ở góc |
+| Vẽ bút acrylic (`paint`) | [画画的饶有趣](https://space.bilibili.com/3493138157013364) | 29 | [27 phút](https://www.bilibili.com/video/BV1uj411U7F1) | | Chữ mã màu ở một số đoạn; kênh ít video |
+
+Chưa thấy nguồn tự làm đạt cho `acrylic`, `anime`, `night`.
+
+### Hút mắt, ASMR
+
+Chỉ dùng loại hút mắt; kênh slime, xà phòng, đất nặn (ăn theo âm thanh) không dùng (2026-12-01).
+
+| Nội dung (giống tag) | Kênh | Số video | Mẫu để xem kiểu | Đã nạp (BV → tag) | Ghi chú |
+|---|---|---|---|---|---|
+| Xà phòng, đất nặn nhiều màu | [压力太大喝瓶可乐](https://space.bilibili.com/16440704) | 2451 | [52 phút](https://www.bilibili.com/video/BV1b4xm6nEqQ) | | Không dùng: ăn theo âm thanh |
+| Gói hàng, sắp đồ pastel | [kikki的早晨](https://space.bilibili.com/1561660752) | 166 | [28 phút](https://www.bilibili.com/video/BV1Ap4y137rg) | | Ưu tiên 2: phụ đề nhỏ ở đáy, chữ chìm |
+| Giặt thảm | [地毯式清洁](https://space.bilibili.com/1578259892) | 133 | [31 phút](https://www.bilibili.com/video/BV1cE421A7VV) | | 4K; logo góc phải trên; thấy thân và chân; tài khoản chính thức của một kênh nước ngoài |
+| Bi lăn đường gỗ | [白夜千明](https://space.bilibili.com/8592028) | 290 | [50 phút](https://www.bilibili.com/video/BV1tmypBRE38) | | 1440p; chưa rõ tự làm hay đăng lại; video dài trên 90 phút của kênh là hoạt hình |
+| Bóp slime | [梨哩子](https://space.bilibili.com/1262924502) | 243 | [18 phút](https://www.bilibili.com/video/BV1ig6uYbESU) | | Không dùng: ăn theo âm thanh |
+| Đồ chơi, slime, giặt thảm bùn | [超解压纯享](https://space.bilibili.com/603275892) | 4898 | [26 phút](https://www.bilibili.com/video/BV1NpjKzSE5o), [20 phút](https://www.bilibili.com/video/BV1o4V1zBEaS) | | Màu gắt; video đã xem ngắn |
+
+### Khác kiểu đang dùng (dự phòng)
+
+| Nội dung (giống tag) | Kênh | Số video | Mẫu để xem kiểu | Đã nạp (BV → tag) | Ghi chú |
+|---|---|---|---|---|---|
+| Xây nhà tí hon | [小小食界](https://space.bilibili.com/442796143) | 891 | [42 phút](https://www.bilibili.com/video/BV1f7Z5BJEWn) | | Phụ đề cứng ở đáy; vài khung có người |
+| Nấu ăn tí hon, Lego stop motion | [与君下厨房](https://space.bilibili.com/409234611) | 1217 | [60 phút](https://www.bilibili.com/video/BV1zQNoeAECH), [52 phút](https://www.bilibili.com/video/BV1CErKBfEXy) | | Logo góc trái dưới |
+| Pha đồ uống | [任意门WorldView](https://space.bilibili.com/21048260) | 778 | [33 phút](https://www.bilibili.com/video/BV19xtFzkEfM) | | Có 4K; bảng công thức góc phải trên |
+
+### Đã xem, không dùng
+
+- [食愈食刻](https://space.bilibili.com/432802493): nấu thịt ngoài rừng; khác kiểu, người phương Tây, nhiều khả năng đăng lại.
+- Bản đăng lại: Margarita绘, 悠玉君, 蓝星百家饭, cắt trái cây thủy tinh, cắt xà phòng xanh.
+- Trùng nguồn YouTube đã có: `Find_Funny` (sticker), `cooking_tree` (bánh).
+- Khác: đua bi dựng 3D, 兔薇薇安 (720p), chế biến hải sản, tô màu khung dọc, đính đá (tối, có điện thoại trong khung), 曼食慢语 (quay mặt).
+
+## YouTube: đã ngừng tải mới
 
 | Chủ đề | Link | Tag đã nạp | Ghi chú |
 |---|---|---|---|
@@ -23,7 +71,7 @@ Cột "Tag đã nạp": tag đã cắt từ nguồn này; lần sau lấy video 
 | Gốm | https://www.youtube.com/@ayaogawaceramics/videos | | Khung sạch |
 | Mix | https://www.youtube.com/@PearFleur/videos | | Mỗi video một kiểu: mỗi video một tag |
 
-## Ứng viên mới: hút mắt, ASMR (chưa dùng)
+### Ứng viên YouTube chưa dùng
 
 Tìm ngày 2026-11-27, xem một khung của một video mỗi kênh. "Video dài" là số video ≥ 15 phút trong 30 video mới nhất.
 

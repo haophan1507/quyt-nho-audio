@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cuộc gọi từ trung tâm ở cữ"
+      "title": "Cuộc gọi từ trung tâm ở cữ",
+      "startSec": 0
     },
     {
-      "title": "Ván cược: mẹ có tham tiền không"
+      "title": "Ván cược: mẹ có tham tiền không",
+      "startSec": 174.14
     },
     {
-      "title": "Thẻ thưởng trống rỗng"
+      "title": "Thẻ thưởng trống rỗng",
+      "startSec": 370.38
     },
     {
-      "title": "Tiệm xe của em rể"
+      "title": "Tiệm xe của em rể",
+      "startSec": 567.85
     },
     {
-      "title": "Phòng khám và tiếng khóc của bà"
+      "title": "Phòng khám và tiếng khóc của bà",
+      "startSec": 769.31
     },
     {
-      "title": "Luật sư Tống Nhược"
+      "title": "Luật sư Tống Nhược",
+      "startSec": 961.58
     },
     {
-      "title": "Cuộc xin lỗi muộn"
+      "title": "Cuộc xin lỗi muộn",
+      "startSec": 1149.93
     },
     {
-      "title": "Tiếng khóc đầu tiên"
+      "title": "Tiếng khóc đầu tiên",
+      "startSec": 1344.88
     }
   ],
   "parts": [
@@ -62,6 +70,7 @@
   "thumbText": "Trọng sinh, trung tâm ở cữ gọi: Mẹ chồng chị ở quầy, *xin hủy phòng* 8 vạn 8!",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts030/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "ts030/audio.mp3"
 }

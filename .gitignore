@@ -19,3 +19,6 @@ episodes/*/*/out/*.mp4
 # Footage thô và log tạm
 raw_*/
 scratch_logs/
+
+# Video chờ tải lên YouTube (hardlink tới out/)
+upload/

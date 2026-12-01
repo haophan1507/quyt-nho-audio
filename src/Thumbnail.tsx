@@ -4,6 +4,7 @@
 import {AbsoluteFill, Img, random, staticFile} from 'remotion';
 import {loadFont} from '@remotion/google-fonts/PaytoneOne';
 import {brand} from './brand';
+import {videoBox} from './footagePlan';
 import type {EpisodeProps} from './types';
 
 const {fontFamily: titleFont} = loadFont('normal', {weights: ['400'], subsets: ['vietnamese', 'latin']});
@@ -282,17 +283,29 @@ const Tag = ({text, left, width, top, size}: {text?: string; left: number; width
       letterSpacing: 2, color: brand.accent}}>{text.toUpperCase()}</div>
   ) : null;
 
-// Nền sau footage khi clip không phủ kín khung (clip dọc trên khung ngang YouTube, clip vuông/ngang trên khung dọc TikTok):
-// nền kem + hình vẽ mờ cùng mẫu ảnh bìa, thay cho viền đen. Hình vẽ chỉ nằm ngoài vùng giữa khung (nơi footage hiện).
+// Nền kem + hình vẽ mờ cùng mẫu ảnh bìa. Khung ngang YouTube: viền quanh clip ngang, hai dải bên clip dọc,
+// vuông. Khung dọc TikTok: nền sau clip không phủ kín khung (thay viền đen). Hình vẽ tránh chỗ footage
+// hiện và logo.
 export const Backdrop = ({portrait}: {portrait: boolean}) => {
   const W = portrait ? 1080 : 1920, H = portrait ? 1920 : 1080;
-  const avoid = (x: number, y: number) => portrait
-    ? (y > 380 && y < 1540) || (x < 520 && y < 420)
-    : Math.abs(x - W / 2) < 340 || (x < 330 && y < 260);
+  const box = videoBox(W, H), M = 30; // M: nửa cỡ một hình vẽ, để hình không bị mép ô video cắt
+  const logoArea = (x: number, y: number) => x < 180 && y < 160;
+  const right = box.left + box.width, bottom = box.top + box.height;
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', inset: 0, background: CREAM}} />
-      <Doodles W={W} H={H} n={portrait ? 20 : 26} seed={portrait ? 'bdt' : 'bdy'} avoid={avoid} />
+      {portrait ? (
+        <Doodles W={W} H={H} n={20} seed="bdt" avoid={(x, y) => (y > 380 && y < 1540) || (x < 520 && y < 420)} />
+      ) : (
+        <>
+          {/* viền quanh ô video */}
+          <Doodles W={W} H={H} n={22} seed="bdy"
+            avoid={(x, y) => (x > box.left - M && x < right + M && y > box.top - M && y < bottom + M) || logoArea(x, y)} />
+          {/* phần trong ô video, chỉ thấy khi clip không phủ kín ô: hai bên clip dọc, vuông */}
+          <Doodles W={W} H={H} n={14} seed="bdv"
+            avoid={(x, y) => x < box.left + M || x > right - M || y < box.top + M || y > bottom - M || Math.abs(x - W / 2) < 340} />
+        </>
+      )}
     </AbsoluteFill>
   );
 };

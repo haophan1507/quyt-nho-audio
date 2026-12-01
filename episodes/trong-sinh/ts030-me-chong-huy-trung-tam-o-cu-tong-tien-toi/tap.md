@@ -27,7 +27,7 @@
 - [x] 2. Dàn ý: `outline.md`
 - [x] 3. Viết chương: `script/chNN.tts.txt`
 - [x] 4. Soát TTS: báo cáo `normalize-vi.mjs` sạch
-- [ ] 5. Giọng: `audio/chNN.mp3`
+- [x] 5. Giọng: `audio/chNN.mp3`
 - [ ] 6. Footage: `public/footage/<tag>/`
 - [ ] 7. Render: `out/`
 
@@ -39,3 +39,7 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
+- 2026-11-30: 4B `soat-doc` + đọc lướt hết các chương, sửa: ch01 "sinh ở nhà" mâu thuẫn phòng sinh; ch03 dời đoạn chèn sai cảnh (nhân viên trung tâm ở nhà), mẹ chồng đi theo; ch05 mẹ chồng đã đi khám cùng; ch06 luật sư Tống đổi giới, bỏ đoạn hỏi vay bố; ch07 bỏ lần Trinh Nguyệt đến thứ hai; ch08 cân nặng bé, sắp lại thứ tự ngày sinh và xuất viện. Đã gen ch01–06 trước khi soát, cả sáu chương gen lại. 4A sạch. Độ dài chưa xử lý.
+- 2026-11-30: tốc độ thật đo trên mp3 ~320 chữ/phút ở 1,2, nên viết thêm cho đủ ~25 phút: viết thêm cảnh thật vào các chương, lên 7.958 chữ; đổi "sofa" thành "sô pha"; tách một câu dài ở ch06. 4A sạch.
+- 2026-11-30: gen giọng đủ mọi chương (minimax speech-2.8-hd, speed 1, tempo 1,2), dry-run khớp chữ hiện tại; chưa nghe thử chương 1.
+- 2026-11-30: đã nghe thử chương 1, duyệt giọng.

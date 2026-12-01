@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ: Có hứng liên hôn? | Quýt Nhỏ Audio XXXX
+Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ: Có hứng liên hôn? | Quýt Nhỏ Audio 0035
 ```
 
 ## Mô tả YouTube

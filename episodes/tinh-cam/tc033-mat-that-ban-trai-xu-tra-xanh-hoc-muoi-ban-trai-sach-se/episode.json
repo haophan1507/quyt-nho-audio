@@ -8,39 +8,49 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Học muội níu tay áo"
+      "title": "Học muội níu tay áo",
+      "startSec": 0
     },
     {
-      "title": "Bộ tóc giả và cú xô sau lưng"
+      "title": "Bộ tóc giả và cú xô sau lưng",
+      "startSec": 157.5
     },
     {
-      "title": "Buổi phát trực tiếp hai mươi vạn người"
+      "title": "Buổi phát trực tiếp hai mươi vạn người",
+      "startSec": 331.25
     },
     {
-      "title": "Ly nước ở quán nướng"
+      "title": "Ly nước ở quán nướng",
+      "startSec": 518.47
     },
     {
-      "title": "Mối tình đầu thành mẹ kế"
+      "title": "Mối tình đầu thành mẹ kế",
+      "startSec": 707.28
     },
     {
-      "title": "Bà Trần xách tai"
+      "title": "Bà Trần xách tai",
+      "startSec": 856.85
     },
     {
-      "title": "Ván cờ bốn năm"
+      "title": "Ván cờ bốn năm",
+      "startSec": 1014.18
     },
     {
-      "title": "Nốt ruồi và lời đe dọa"
+      "title": "Nốt ruồi và lời đe dọa",
+      "startSec": 1140.8
     },
     {
-      "title": "Bão mạng"
+      "title": "Bão mạng",
+      "startSec": 1293.65
     },
     {
-      "title": "Khách sạn nhà tôi"
+      "title": "Khách sạn nhà tôi",
+      "startSec": 1451.7
     }
   ],
   "parts": [
@@ -68,6 +78,7 @@
   "thumbText": "Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, *có trà xanh*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc033/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "tc033/audio.mp3"
 }

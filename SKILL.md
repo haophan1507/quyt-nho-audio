@@ -11,10 +11,10 @@ Mỗi truyện thành **một video dài khung ngang** cho YouTube và **nhiều
 
 | | YouTube (bản dài) | TikTok (theo chương) |
 |---|---|---|
-| Khung | Ngang 1920×1080, 30 fps, H.264; footage lệch tỉ lệ thì hiện trọn trên nền kem họa tiết | Dọc 1080×1920, 30 fps, H.264 |
+| Khung | Ngang 1920×1080, 30 fps, H.264; clip ngang trong ô 1600×900 chính giữa, viền nền kem (hai bên 160 px, trên dưới 90 px); clip dọc, vuông cao đủ khung, nằm giữa, nền kem hai bên | Dọc 1080×1920, 30 fps, H.264 |
 | Độ dài | 25–60 phút ≈ 7.300–17.400 chữ (~290 chữ/phút ở tốc độ 1,2), lệch nhẹ hai đầu được; độ dài theo truyện, không phải chỉ tiêu (2026-11-21); truyện nguồn có base ≥ 15 phút | Chỉ đăng 50–60% truyện, mặc định **3 phần** (mỗi phần 1–2 chương, ~5–9 phút), dừng ở chỗ treo trước cao trào (2026-11-21) |
 | Cấu trúc | 8–12 chương, mỗi chương 900–1.400 chữ | Mở bằng hook chương, kết bằng cliffhanger; phần cuối kết bằng cú treo mạnh, dẫn về YouTube |
-| Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), watermark logo; không thẻ chữ | Watermark logo, nhãn "Phần n/N"; không thẻ chữ |
+| Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), logo ở góc trái trên khung nền; không thẻ chữ | Watermark logo, nhãn "Phần n/N"; không thẻ chữ |
 | Ảnh bìa | 1280×720 render từ Remotion: nền kem, logo + hook + nút Subscribe bên trái, ảnh nhân vật khung tròn bên phải (`dang-bai.md` mục 2) | 1080×1920 mỗi phần, cùng mẫu: logo, nút "PHẦN n/N", hook phần ở trên, ảnh tròn ở dưới (`dang-bai.md` mục 5) |
 
 Bảng này tóm tắt định dạng; thông số hình, độ tối, footage, giọng lấy theo `references/edit-yeu-cau.md`; độ dài, nhịp và cấu trúc chương lấy theo `references/truyen.md` và `references/van-phong.md`.
@@ -37,7 +37,7 @@ Khi người dùng nói "làm truyện số N", "tiếp tục tập X", "tập n
 | 3 | Viết chương | `chNN.tts.txt` (một file mỗi chương, viết sẵn dạng máy đọc được: số, tiền, viết tắt thành chữ) | Đủ chương, mỗi chương 900–1.400 chữ, qua bảng soát | Duyệt chương 1 trước khi viết tiếp | `van-phong.md` |
 | 4 | Soát TTS và đọc lướt | 4A báo cáo `normalize-vi.mjs` sạch; 4B báo cáo `soat-doc.mjs` và một lượt đọc lướt bắt lỗi ngớ ngẩn (sửa trực tiếp `chNN.tts.txt`) | Hết chữ số, ngoặc, câu dài; đã đọc lướt hết các chương, không còn lỗi ngớ ngẩn (lẫn tên, sai số, mâu thuẫn rõ, chính tả), `tap.md` ghi nhật ký | — | `san-xuat.md` 1 |
 | 5 | Giọng đọc | `episodes/<thể-loại>/<mã>-*/audio/chNN.mp3` | Mỗi chương một file, cùng giọng và tốc độ; đã nghe thử chương 1 | Dịch vụ, giọng, tốc độ | `san-xuat.md` 2 |
-| 6 | Footage | `public/footage/<tag>/<tag>-NN.mp4`, `sources.txt`, `manifest.json` (kho riêng từng máy, ngoài git) | Tag có trên máy, tổng thời lượng sau tốc độ ≥ độ dài tập, đã chuẩn hóa; clip YouTube/TikTok/nền tảng khác tải bằng `yt-dlp` | Chủ đề, duyệt danh sách clip trước khi tải | `edit-yeu-cau.md`, `san-xuat.md` 4 |
+| 6 | Footage | `public/footage/<tag>/<tag>-NN.mp4`, `sources.txt`, `manifest.json` (kho riêng từng máy, ngoài git) | Tag có trên máy, tổng thời lượng sau tốc độ ≥ độ dài tập, đã chuẩn hóa; clip tải mới lấy từ Bilibili bằng `yt-dlp` | Chủ đề, duyệt danh sách clip trước khi tải | `edit-yeu-cau.md`, `san-xuat.md` 4 |
 | 7 | Dựng, render | `episode.json`; `out/` trong thư mục tập | `status` sạch (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720 và chữ bìa trùng hook tiêu đề), đã xem lướt đầu và cuối | Ảnh nhân vật và chữ ảnh bìa (duyệt danh sách ảnh trước khi tải), có teaser không | `edit-yeu-cau.md`, `san-xuat.md` 5 |
 
 - Bước 6 làm song song với 3–5 được.
@@ -53,7 +53,7 @@ node scripts/names.mjs [--surnames]                  # 2: tên nhân vật đã 
 node scripts/normalize-vi.mjs tc005 [--fix]           # 4A: báo cáo chNN.tts.txt; --fix tự đổi số, tiền, viết tắt tại chỗ
 node scripts/soat-doc.mjs tc005                      # 4B: hỗ trợ đọc lướt: tên riêng, lỗi hình thức, câu trùng, câu đầu/cuối chương
 node scripts/gen-voice.mjs tc005 [--dry-run]          # 5: GenMax; khóa trong .env, cài đặt giọng ở voice trong episode.json; chỉ gen chương đã đổi
-yt-dlp -f "bv*[height<=1080]" -S "res,vcodec:h264" -o "raw/craft-01.%(ext)s" <link>   # 6: tải video từ link nền tảng vào raw/
+yt-dlp -f "bv*[height<=1080]" -S "res,vcodec:h264" -o "raw/craft-01.%(ext)s" <link>   # 6: tải video Bilibili vào raw/
 node scripts/prep-footage.mjs raw cook [--start=giây] [--max=giây] [--crop=top|square]   # 6: chuẩn hóa clip vào public/footage/cook/ + manifest
 node scripts/split-footage.mjs <file> <tag> [--crop=x:y:w:h] [--start=s --end=s]   # 6: cắt video dài thành các đoạn ~15 phút, crop bỏ logo, vào public/footage/<tag>/
 node scripts/footage-scan.mjs [thư-mục]               # 6: quét video mới người dùng tải (mặc định ~/Downloads), tạo ảnh xem trước

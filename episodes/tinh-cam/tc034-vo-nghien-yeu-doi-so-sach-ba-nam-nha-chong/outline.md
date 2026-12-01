@@ -1,6 +1,6 @@
 # tc034: Dàn ý
 
-**Tổng**: 7 chương, ~5.650 chữ ≈ 31 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tỉnh táo, mỏ hỗn, bối cảnh Hải Thành hiện đại, tiền là tệ.
+**Tổng**: 8 chương (2026-11-30 tách chương 6 cũ thành 6 và 7, viết thêm cho đủ ~8.000 chữ), ~5.650 chữ ≈ 31 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tỉnh táo, mỏ hỗn, bối cảnh Hải Thành hiện đại, tiền là tệ.
 **Cách đủ độ dài**: nguồn ~5.900 chữ Hán (~36 phút) nhưng một nửa là hệ thống thưởng tiền, không hợp hiện thực. Bỏ hệ thống; thay bằng cuốn sổ sách chính tay tôi ghi (nghề kế toán) làm "vũ khí" xuyên truyện. Thêm hai vòng mới: (1) tôi đối chiếu sổ và phát hiện công ty khởi nghiệp của chồng đã bị hủy đăng ký từ hai năm trước, hai mươi vạn tệ tôi đưa thật ra thành tiền đặt cọc nhà của em chồng (ch.3, ch.5); (2) bà thông gia tương lai của em chồng bị mẹ chồng mời đến họp họ để ép tôi, thành người nghe số liệu nặng nhất (ch.4–5). Kết giữ tinh thần nguồn: ly hôn êm, chồng sau quen cô mới ngoan ngoãn giao lương, tôi chỉ nói "chúc họ hạnh phúc"; giữ kết đóng, lạnh. Lý do: truyện hiện thực, ít lật, nên cho cao trào ở cảnh đọc sổ và một cú lật vừa phải ở ch.3 và ch.5.
 **Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Mẹ chồng bảo tôi chuyển hai mươi tám vạn tám nghìn tám trăm tệ cho em chồng lấy chồng. Tôi cầm dao thái dưa hấu, suýt đứt tay. Ba năm qua tôi gánh cả nhà họ, hôm đó tôi mới đọc lại sổ sách."
 

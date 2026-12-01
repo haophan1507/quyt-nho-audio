@@ -1,6 +1,6 @@
 {
   "title": "Thiên kim giả bị đuổi khỏi hào môn, ngày đầu đi làm tôi đã ngồi lên ghế tổng giám đốc xoay vòng",
-  "footageTag": "scene",
+  "footageTag": "bep",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -70,7 +70,7 @@
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc020/thumb-bg.jpg",
   "introSec": 3.99,
-  "footageOffset": 2,
+  "footageOffset": 4,
   "thumbFace": "49% 24%",
   "thumbZoom": 0.93,
   "audioSrc": "tc020/audio.mp3"

@@ -2,10 +2,11 @@
 // Cho cùng kết quả với composition Episode/Clip khi phụ đề tắt (src/Story.tsx, src/FootageTrack.tsx):
 // kế hoạch footage lấy từ src/footagePlan.ts (cùng file với FootageTrack) nên hai đường không lệch nhau.
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import {spawn, spawnSync} from 'node:child_process';
 import {ROOT, FOOTAGE} from './paths.mjs';
-import {FADE_SEC, FPS, planFootage} from '../../src/footagePlan.ts';
+import {FADE_SEC, FPS, VIDEO_RADIUS, planFootage, videoBox} from '../../src/footagePlan.ts';
 
 export {FPS};
 
@@ -34,8 +35,8 @@ export function loadFootage(props) {
 }
 
 // Kế hoạch footage cả tập theo khung hình: lấy từ src/footagePlan.ts (dùng chung với FootageTrack)
-const fullPlan = (footage, totalFrames, frameRatio, offset = 0) =>
-  planFootage({footage, totalFrames, frameRatio, fps: FPS, offset});
+const fullPlan = (footage, totalFrames, width, height, offset = 0) =>
+  planFootage({footage, totalFrames, width, height, fps: FPS, offset});
 
 // Cắt kế hoạch theo cửa sổ [f0, f1) khung (bản TikTok bắt đầu giữa tập). Bỏ đoạn chỉ còn dính phần mờ chéo
 // ở hai mép cửa sổ để xfade luôn đủ 1 giây.
@@ -86,35 +87,64 @@ export async function renderFfmpeg({props, startSec, endSec, overlayPng, backdro
   const outFrames = Math.ceil((endSec - startSec) * FPS) + tail; // = durationInFrames của composition
   const storyFrames = Math.ceil(props.audioSec * FPS) + FPS;     // = totalFrames của Story
   const f0 = Math.round(startSec * FPS);
-  const segs = windowPlan(fullPlan(props.footage, storyFrames, W / H, props.footageOffset), f0, f0 + outFrames);
+  const segs = windowPlan(fullPlan(props.footage, storyFrames, W, H, props.footageOffset), f0, f0 + outFrames);
   const outSec = outFrames / FPS;
 
-  const args = ['-v', 'error', '-stats_period', '1', '-progress', 'pipe:1', '-y', '-filter_complex_threads', '1']; // 1 luồng lọc: máy 8 GB RAM hết bộ nhớ (ENOMEM) khi nhiều luồng
+  // Luồng lọc: máy 8 GB RAM hết bộ nhớ (ENOMEM) khi nhiều luồng nên giữ 1; từ 12 GB dùng 4 (đặt FILTER_THREADS để ép)
+  const threads = Number(process.env.FILTER_THREADS) || (os.totalmem() >= 12 * 2 ** 30 ? 4 : 1);
+  const args = ['-v', 'error', '-stats_period', '1', '-progress', 'pipe:1', '-y', '-filter_complex_threads', String(threads)];
   // seek, len tính theo thời gian ra; nhân speed để ra thời gian trong clip nguồn
   for (const s of segs) args.push('-ss', (s.skip + s.seek * s.speed).toFixed(3), '-t', (s.len * s.speed).toFixed(3), '-i', path.join(ROOT, 'public', s.src));
-  args.push('-loop', '1', '-i', overlayPng);
+  // Clip không lấp đầy cả khung (nằm trong ô giữa, hoặc contain) cần nền kem phía sau
+  const needsBackdrop = (s) => s.fit !== 'cover' || s.area.width !== W || s.area.height !== H;
+  // Khung ngang: logo nằm trọn trên nền kem, ngoài mọi ô footage (videoBox, placeFor, LANDSCAPE trong src/ui.tsx), nên vẽ
+  // sẵn vào ảnh nền một lần thay vì chồng lên từng khung: đoạn có hai clip render từ 3,7 lên 6,6 lần thời gian thực
+  // (2026-12-01). Lớp phủ nào đè lên footage thì phải chồng theo từng khung như khung dọc.
+  const bake = !portrait && segs.every(needsBackdrop);
+  fs.mkdirSync(tmpDir, {recursive: true});
+  let backdrop = backdropPng;
+  if (bake) {
+    backdrop = path.join(tmpDir, `${path.basename(output)}.backdrop.png`);
+    const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', backdropPng, '-i', overlayPng,
+      '-filter_complex', 'overlay=0:0:format=auto', '-frames:v', '1', '-update', '1', backdrop], {encoding: 'utf8'});
+    if (r.status !== 0) throw new Error(`ffmpeg không ghép được logo vào nền:\n${r.stderr}`);
+  } else args.push('-loop', '1', '-i', overlayPng);
   args.push('-ss', startSec.toFixed(3), '-i', path.join(ROOT, 'public', props.audioSrc));
-  const ov = segs.length, au = segs.length + 1, bdBase = segs.length + 2;
-  // Mỗi clip contain một đầu vào nền riêng (-t = độ dài clip). Không dùng một đầu vào + split: các nhánh của clip chưa tới lượt
+  const ov = segs.length, au = bake ? segs.length : segs.length + 1, bdBase = au + 1;
+  // Mỗi clip cần nền có một đầu vào nền riêng, dài bằng clip. Không dùng một đầu vào + split: các nhánh của clip chưa tới lượt
   // chất khung nền vào bộ nhớ (~90 MB/giây ở 1920×1080), render tràn RAM ở ~100 giây (tc002, tc004, tc008, 2026-11-23).
-  for (const s of segs) if (s.fit !== 'cover') args.push('-loop', '1', '-framerate', String(FPS), '-t', (s.len + 1).toFixed(3), '-i', backdropPng);
+  for (const s of segs) if (needsBackdrop(s)) args.push('-framerate', String(FPS), '-i', backdrop);
+
+  // Bo góc ô video (khung ngang): dán lại 4 mảnh góc cắt từ chính ảnh nền lên trên footage. Mảnh nhỏ, giải mã một lần,
+  // rẻ hơn nhiều so với mặt nạ toàn khung. Chỗ không có footage thì mảnh trùng khít nền nên không thấy.
+  const corners = bake;
+  const cornerIn = bdBase + segs.filter(needsBackdrop).length;
+  if (corners) args.push('-i', backdrop);
 
   // Lớp tối chỉ phủ footage (không phủ nền kem): nhân RGB với k = 1 - dim; trong YUV là co Y về 16 và U, V về 128 cùng hệ số.
   // (drawbox có alpha làm mất màu gần hết, không dùng.)
   const k = (1 - props.dim).toFixed(4);
   const dim = props.dim > 0 ? `,lutyuv=y=16+(val-16)*${k}:u=128+(val-128)*${k}:v=128+(val-128)*${k}` : '';
-  // Clip không phủ kín khung (fit contain) đặt giữa nền kem họa tiết (src/Thumbnail.tsx Backdrop), không còn viền đen.
-  const nContain = segs.filter((s) => s.fit !== 'cover').length;
+  // Clip không lấp đầy khung đặt lên nền kem họa tiết (src/Thumbnail.tsx Backdrop) đúng vùng s.area, không còn viền đen.
+  // Mỗi đoạn thành khung trọn trước khi xfade, nên chuyển giữa clip ngang và clip dọc vẫn mờ chéo đúng.
   const f = [];
-  for (let c = 0; c < nContain; c++) f.push(`[${bdBase + c}:v]format=yuv420p[bd${c}]`);
+  // PNG nền giải mã và đổi màu một lần rồi lặp lại khung đó. Dùng -loop 1 ở đầu vào thì giải mã lại mỗi khung:
+  // 60 giây clip ngang render mất 23,7 giây thay vì ~16 (2026-12-01).
+  segs.filter(needsBackdrop).forEach((s, c) => f.push(
+    `[${bdBase + c}:v]format=yuv420p,loop=loop=${Math.ceil((s.len + 1) * FPS)}:size=1,setpts=N/(${FPS}*TB)[bd${c}]`));
   let ci = 0;
   segs.forEach((s, i) => {
     const pre = `[${i}:v]setpts=(PTS-STARTPTS)/${s.speed},fps=${FPS}`;
     // flags=lanczos: footage 720p phóng lên 1080p, lấy mẫu lanczos giữ cạnh nét hơn mặc định bicubic
-    if (s.fit === 'cover') f.push(`${pre},scale=${W}:${H}:force_original_aspect_ratio=increase:flags=lanczos,crop=${W}:${H},setsar=1,format=yuv420p${dim},settb=AVTB[s${i}]`);
+    const {left, top, width, height} = s.area;
+    // Khung ngang, clip contain: ép cạnh chia hết cho 4 để lề hai bên là số chẵn bằng nhau (yuv420p làm tròn vị trí lẻ)
+    const even = !portrait && s.fit !== 'cover' ? ':force_divisible_by=4' : '';
+    const scaled = `${pre},scale=${width}:${height}:force_original_aspect_ratio=${s.fit === 'cover' ? 'increase' : 'decrease'}${even}:flags=lanczos`
+      + `${s.fit === 'cover' ? `,crop=${width}:${height}` : ''},setsar=1,format=yuv420p${dim}`;
+    if (!needsBackdrop(s)) f.push(`${scaled},settb=AVTB[s${i}]`);
     else {
-      f.push(`${pre},scale=${W}:${H}:force_original_aspect_ratio=decrease:flags=lanczos,setsar=1,format=yuv420p${dim}[c${i}]`);
-      f.push(`[bd${ci++}][c${i}]overlay=(main_w-overlay_w)/2:(main_h-overlay_h)/2:shortest=1,format=yuv420p,settb=AVTB[s${i}]`);
+      f.push(`${scaled}[c${i}]`);
+      f.push(`[bd${ci++}][c${i}]overlay=${left}+(${width}-overlay_w)/2:${top}+(${height}-overlay_h)/2:shortest=1,format=yuv420p,settb=AVTB[s${i}]`);
     }
   });
   let last = 's0';
@@ -122,10 +152,24 @@ export async function renderFfmpeg({props, startSec, endSec, overlayPng, backdro
     f.push(`[${last}][s${i}]xfade=transition=fade:duration=${FADE_SEC}:offset=${segs[i].at.toFixed(3)}[x${i}]`);
     last = `x${i}`;
   }
-  f.push(`[${last}]trim=duration=${outSec.toFixed(3)}[bg]`);
-  f.push(`[bg][${ov}:v]overlay=0:0:shortest=1:format=auto,format=yuv420p[v]`);
+  f.push(`[${last}]trim=duration=${outSec.toFixed(3)}[${corners ? 'sq' : 'bg'}]`);
+  if (corners) {
+    const R = VIDEO_RADIUS, b = videoBox(W, H);
+    // [x, y của mảnh trong khung, tâm cung tròn trong mảnh]
+    const spots = [[b.left, b.top, R, R], [b.left + b.width - R, b.top, 0, R],
+      [b.left, b.top + b.height - R, R, 0], [b.left + b.width - R, b.top + b.height - R, 0, 0]];
+    f.push(`[${cornerIn}:v]format=rgba,split=4${spots.map((_, i) => `[q${i}]`).join('')}`);
+    spots.forEach(([x, y, cx, cy], i) => f.push(`[q${i}]crop=${R}:${R}:${x}:${y},geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)'`
+      + `:a='255*clip(hypot(X+0.5-${cx},Y+0.5-${cy})-${R}+0.5,0,1)',format=yuva420p,loop=loop=-1:size=1,setpts=N/(${FPS}*TB)[k${i}]`));
+    let cur = 'sq';
+    spots.forEach(([x, y], i) => {
+      const next = i === spots.length - 1 ? 'bg' : `r${i}`;
+      f.push(`[${cur}][k${i}]overlay=${x}:${y}:shortest=1:format=yuv420[${next}]`);
+      cur = next;
+    });
+  }
+  f.push(bake ? `[bg]format=yuv420p[v]` : `[bg][${ov}:v]overlay=0:0:shortest=1:format=auto,format=yuv420p[v]`);
   f.push(`[${au}:a]atrim=duration=${(endSec - startSec).toFixed(3)},apad=whole_dur=${outSec.toFixed(3)}[a]`);
-  fs.mkdirSync(tmpDir, {recursive: true});
   const script = path.join(tmpDir, `${path.basename(output)}.filter.txt`); // tránh giới hạn độ dài dòng lệnh Windows
   fs.writeFileSync(script, f.join(';\n'));
 

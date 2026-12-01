@@ -30,7 +30,7 @@
 - [x] 2. Dàn ý: `outline.md`
 - [x] 3. Viết chương: `script/chNN.tts.txt`
 - [x] 4. Soát TTS: báo cáo `normalize-vi.mjs` sạch
-- [ ] 5. Giọng: `audio/chNN.mp3`
+- [x] 5. Giọng: `audio/chNN.mp3`
 - [ ] 6. Footage: `public/footage/<tag>/`
 - [ ] 7. Render: `out/`
 
@@ -43,3 +43,7 @@
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-11-27: viết thêm hai cảnh bù độ dài (ch.6: về nhà mẹ đẻ sau ly hôn; ch.7: cô nhân viên mới hỏi chuyện chuyển tiền); chưa duyệt, chưa nghe thử.
+- 2026-11-30: 4B `soat-doc` + đọc lướt hết các chương, sửa: bỏ đoạn chèn sai chỗ: ch02 (chồng đứng sau lưng rồi lại bước vào), ch03 (Vạn Tình có mặt dù đang gọi điện), ch05 (bà thông gia đã về vẫn ngồi lại); sửa số năm nghề, xưng hô, nhà riêng ở ch06. 4A sạch. Độ dài chưa xử lý.
+- 2026-11-30: tốc độ thật đo trên mp3 ~320 chữ/phút ở 1,2, nên viết thêm cho đủ ~25 phút: tách chương 6 cũ thành chương 6 "Lần quỳ thứ ba" và chương 7 "Bữa cơm cuối, bát mì nhà mẹ", chương 7 cũ thành chương 8; viết thêm, lên 8 chương, 7.965 chữ; cập nhật episode.json, outline.md. 4A sạch.
+- 2026-11-30: gen giọng đủ mọi chương (minimax speech-2.8-hd, speed 1, tempo 1,2), dry-run khớp chữ hiện tại; chưa nghe thử chương 1.
+- 2026-11-30: đã nghe thử chương 1, duyệt giọng.

@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu | Quýt Nhỏ Audio XXXX
+Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu | Quýt Nhỏ Audio 0037
 ```
 
 ## Mô tả YouTube

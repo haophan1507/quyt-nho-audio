@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Tăng ca, đừng chờ"
+      "title": "Tăng ca, đừng chờ",
+      "startSec": 0
     },
     {
-      "title": "Liên minh nạn nhân"
+      "title": "Liên minh nạn nhân",
+      "startSec": 188.4
     },
     {
-      "title": "Quán rượu có cậu trai ấm áp"
+      "title": "Quán rượu có cậu trai ấm áp",
+      "startSec": 369.23
     },
     {
-      "title": "Lịch trình của một bạch nguyệt quang"
+      "title": "Lịch trình của một bạch nguyệt quang",
+      "startSec": 556.19
     },
     {
-      "title": "Bốn người đàn ông, một cô gái bị thương"
+      "title": "Bốn người đàn ông, một cô gái bị thương",
+      "startSec": 733.33
     },
     {
-      "title": "Đơn ly hôn và cả nhà tôi"
+      "title": "Đơn ly hôn và cả nhà tôi",
+      "startSec": 918.7
     },
     {
-      "title": "Tấm ảnh của chồng cũ"
+      "title": "Tấm ảnh của chồng cũ",
+      "startSec": 1109.34
     },
     {
-      "title": "Rèm kéo, ly nâng"
+      "title": "Rèm kéo, ly nâng",
+      "startSec": 1288.79
     }
   ],
   "parts": [
@@ -62,6 +70,7 @@
   "thumbText": "Chồng giả nghèo nhắn tăng ca, bạch nguyệt quang của anh cũng là của *3 bạn thân*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc031/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "tc031/audio.mp3"
 }

@@ -30,7 +30,7 @@
 - [x] 2. Dàn ý: `outline.md`
 - [x] 3. Viết chương: `script/chNN.tts.txt`
 - [x] 4. Soát TTS: báo cáo `normalize-vi.mjs` sạch
-- [ ] 5. Giọng: `audio/chNN.mp3`
+- [x] 5. Giọng: `audio/chNN.mp3`
 - [ ] 6. Footage: `public/footage/<tag>/`
 - [ ] 7. Render: `out/`
 
@@ -42,3 +42,7 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
+- 2026-11-30: 4B `soat-doc` + đọc lướt hết các chương, sửa: ch03 câu rối nghĩa; ch05 đoạn cuối mâu thuẫn ch04 (đã biết người chuyển tiền); ch07 "trên bàn" thành "trong văn phòng". Đã gen ch01–06 trước khi soát, ch03 và ch05 gen lại. 4A sạch. Độ dài chưa xử lý.
+- 2026-11-30: tốc độ thật đo trên mp3 ~320 chữ/phút ở 1,2, nên viết thêm cho đủ ~25 phút: viết thêm cảnh thật vào cả 8 chương, lên 8.001 chữ, mọi chương 925 chữ trở lên. 4A sạch.
+- 2026-11-30: gen giọng đủ mọi chương (minimax speech-2.8-hd, speed 1, tempo 1,2), dry-run khớp chữ hiện tại; chưa nghe thử chương 1.
+- 2026-11-30: đã nghe thử chương 1, duyệt giọng.

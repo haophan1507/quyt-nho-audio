@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Chiếc Maserati ngày lễ tình nhân"
+      "title": "Chiếc Maserati ngày lễ tình nhân",
+      "startSec": 0
     },
     {
-      "title": "Chiêu cũ của Thái Mịch"
+      "title": "Chiêu cũ của Thái Mịch",
+      "startSec": 184.12
     },
     {
-      "title": "Ba lần bị cướp, ba khoản tiền"
+      "title": "Ba lần bị cướp, ba khoản tiền",
+      "startSec": 372.85
     },
     {
-      "title": "Quỹ Thanh Tâm của ông nội"
+      "title": "Quỹ Thanh Tâm của ông nội",
+      "startSec": 548.92
     },
     {
-      "title": "Bữa pháp một nghìn tệ"
+      "title": "Bữa pháp một nghìn tệ",
+      "startSec": 727.52
     },
     {
-      "title": "Chín giờ, phòng họp Hạng thị"
+      "title": "Chín giờ, phòng họp Hạng thị",
+      "startSec": 913.02
     },
     {
-      "title": "Điều kiện của Cung tổng"
+      "title": "Điều kiện của Cung tổng",
+      "startSec": 1100.59
     },
     {
-      "title": "Người ở lại khi tôi chẳng có gì"
+      "title": "Người ở lại khi tôi chẳng có gì",
+      "startSec": 1285.91
     }
   ],
   "parts": [
@@ -62,6 +70,7 @@
   "thumbText": "Mỗi lần bạn thân cướp bạn trai, tôi lại nhận *10 triệu tệ*, lần này tôi nhường",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc030/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "tc030/audio.mp3"
 }

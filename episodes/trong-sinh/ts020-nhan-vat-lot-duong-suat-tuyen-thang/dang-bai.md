@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm | Quýt Nhỏ Audio XXXX
+Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm | Quýt Nhỏ Audio 0041
 ```
 
 ## Mô tả YouTube

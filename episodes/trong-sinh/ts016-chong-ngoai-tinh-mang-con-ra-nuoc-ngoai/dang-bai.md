@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được | Quýt Nhỏ Audio XXXX
+Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được | Quýt Nhỏ Audio 0033
 ```
 
 ## Mô tả YouTube

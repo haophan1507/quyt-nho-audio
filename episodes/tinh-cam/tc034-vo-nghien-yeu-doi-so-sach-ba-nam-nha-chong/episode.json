@@ -8,30 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Hai mươi tám vạn tám nghìn tám trăm tệ"
+      "title": "Hai mươi tám vạn tám nghìn tám trăm tệ",
+      "startSec": 0
     },
     {
-      "title": "Cuốn sổ bìa xanh"
+      "title": "Cuốn sổ bìa xanh",
+      "startSec": 178.39
     },
     {
-      "title": "Công ty không còn tồn tại"
+      "title": "Công ty không còn tồn tại",
+      "startSec": 359.58
     },
     {
-      "title": "Họp họ, tôi chỉ đọc số"
+      "title": "Họp họ, tôi chỉ đọc số",
+      "startSec": 543.22
     },
     {
-      "title": "Hai mươi vạn đi đâu"
+      "title": "Hai mươi vạn đi đâu",
+      "startSec": 745.63
     },
     {
-      "title": "Đơn ly hôn và bữa cơm cuối"
+      "title": "Lần quỳ thứ ba",
+      "startSec": 921.97
     },
     {
-      "title": "Chúc họ hạnh phúc"
+      "title": "Bữa cơm cuối, bát mì nhà mẹ",
+      "startSec": 1099.4
+    },
+    {
+      "title": "Chúc họ hạnh phúc",
+      "startSec": 1274.83
     }
   ],
   "parts": [
@@ -58,6 +69,7 @@
   "thumbText": "Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đáp: *Cho con một đêm*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc034/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "tc034/audio.mp3"
 }

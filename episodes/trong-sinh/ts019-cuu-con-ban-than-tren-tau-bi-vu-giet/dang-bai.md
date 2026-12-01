@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Cứu con bạn thân xong tôi bị vu giết bé, trọng sinh, cô ta quỳ, tôi đứng im | Quýt Nhỏ Audio XXXX
+Cứu con bạn thân xong tôi bị vu giết bé, trọng sinh, cô ta quỳ, tôi đứng im | Quýt Nhỏ Audio 0039
 ```
 
 ## Mô tả YouTube

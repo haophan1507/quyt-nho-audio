@@ -77,7 +77,7 @@ Mọi chữ và màu cố định của kênh nằm ở `channel/channel.json`, 
 
 **Kho footage riêng từng máy** (2026-11-22): `public/footage/` nằm ngoài git; mỗi người tự tải video rồi nạp bằng skill `.claude/skills/footage-intake/SKILL.md`, nên tag và số clip khác nhau giữa các máy. Danh sách 10 chủ đề dưới đây chỉ là **gợi ý khi tìm và đặt tên**, không bắt buộc: tag mới tùy ý (`[a-z0-9-]`), mô tả ở `public/footage/tags.json`. Chọn tag cho tập từ kho của máy này (`node scripts/footage-pick.mjs <mã>`), lưu cục bộ ở `public/footage/choices.json`.
 
-**Chọn chủ đề** theo `edit-yeu-cau.md` (kiểu hình dùng và không dùng) và chỉ dùng **một tag cho cả tập**. Tag là tên thư mục, tiền tố tên file và `footageTag` trong `episode.json`; clip khác nguồn/kiểu hình không đưa vào tag đó.
+**Chọn chủ đề** theo `edit-yeu-cau.md` (kiểu hình dùng và không dùng) và chỉ dùng **một tag cho cả tập**. Tag là tên thư mục, tiền tố tên file và `footageTag` trong `episode.json`; clip khác loại hình không đưa vào tag đó. Ghép nhiều video cùng loại (2026-12-01): `split-footage --seg=600` cho từng video vào tag tạm, rồi dời sang tag chung và đánh số xen kẽ các nguồn, chạy lại `footage-manifest.mjs`.
 
 **Cấu trúc thư mục** (dùng chung mọi tập, không nằm trong thư mục tập):
 
@@ -111,27 +111,19 @@ Tag mới đặt tùy ý (`[a-z0-9-]`), mô tả ở `public/footage/tags.json`;
 
 Quan sát 2026-11-19: nhiều kênh hiệu suất cao ghi kiểu footage ngay trong tiêu đề, phổ biến nhất là **tô màu, vẽ tranh, nấu ăn**: cận cảnh tay làm việc chậm, đều, không lộ mặt, quay được hàng giờ. Giữ một chủ đề cho nhiều tập liền để kênh có nhận diện.
 
-**Độ dài và lượng**: mỗi clip nguồn **từ 5 phút trở lên** (ưu tiên 30 phút–1 giờ), và tổng thời lượng tag **sau tốc độ** nên dài ≥ độ dài tập để footage không lặp. Không đặt chỉ tiêu số clip: một nguồn dài cắt thành vài đoạn liền mạch tốt hơn nhiều clip ngắn khác kiểu. **Hướng clip**: `prep-footage` giữ tỉ lệ gốc; Remotion khớp clip vào từng khung (phủ kín nếu cắt ≤ 20% diện tích, ngược lại hiện trọn trên nền kem họa tiết). Clip ngang 16:9 phủ kín bản YouTube; ở bản TikTok dọc nó hiện thành dải ngang giữa khung. Clip dọc phủ kín bản TikTok; ở bản YouTube hiện trọn trên nền kem. Tag dùng cho cả hai bản nên có cả hai hướng; chọn cảnh có tay hoặc vật chính nằm giữa khung.
+**Độ dài và lượng**: mỗi clip nguồn **từ 5 phút trở lên** (ưu tiên 30 phút–1 giờ), và tổng thời lượng tag **sau tốc độ** nên dài ≥ độ dài tập để footage không lặp. Không đặt chỉ tiêu số clip: một nguồn dài cắt thành vài đoạn liền mạch tốt hơn nhiều clip ngắn khác kiểu. **Hướng clip**: `prep-footage` giữ tỉ lệ gốc; Remotion khớp clip vào từng khung (phủ kín nếu cắt ≤ 20% diện tích, ngược lại hiện trọn trên nền kem họa tiết). Clip ngang 16:9 phủ kín ô video 1600×900 của bản YouTube; ở bản TikTok dọc nó hiện thành dải ngang giữa khung. Clip dọc phủ kín bản TikTok; ở bản YouTube cao đủ khung, nằm giữa, nền kem hai bên. Tag dùng cho cả hai bản nên có cả hai hướng; chọn cảnh có tay hoặc vật chính nằm giữa khung.
 
-**Tìm clip dài, đa dạng nguồn**: không dựa vào một hai kho. Tiêu chí chung: giấy phép cho phép dùng thương mại và đăng lại mà không cần xin phép từng clip, không dán logo hay chữ lên hình, không có người nổi tiếng hay tác phẩm của người khác lồng trong hình. Ghi nguồn và giấy phép từng clip vào `public/footage/<tag>/sources.txt`.
+**Tìm clip dài** (2026-12-01): chỉ tìm trên Bilibili, bằng trình duyệt. Xem kênh ở `channel/nguon-footage.md` trước. Từ khóa: tên chủ đề tiếng Trung ghép với `沉浸式`, `无人声`, `合集`, `解压`; lọc thời lượng trên 10 phút. Chỉ lấy video ghi tự làm (自制), không người nổi tiếng, không tác phẩm của người khác lồng trong hình. Ghi nguồn và tình trạng giấy phép từng clip vào `public/footage/<tag>/sources.txt`.
 
-| Nhóm nguồn | Ví dụ (ứng viên, chưa kiểm giấy phép hiện hành: đọc lại điều khoản trước khi tải) | Ghi chú |
-|---|---|---|
-| Kho clip miễn phí | Pexels, Pixabay, Mixkit, Coverr, Videvo, Vecteezy, Videezy | Phần lớn clip ngắn; chỉ lấy những clip đủ 5 phút. Mỗi kho có điều khoản riêng (một số cần ghi nguồn hoặc đăng nhập, một số chặn tải tự động) |
-| Kho lưu trữ công khai | Internet Archive, Wikimedia Commons | Có video dài; giấy phép khác nhau theo từng mục (công cộng, CC0, CC-BY...), đọc kỹ từng mục |
-| Kho trả phí (theo gói) | Storyblocks, Envato Elements, Artgrid và tương tự | Có clip dài, chất lượng cao; giấy phép theo gói đăng ký |
-| Tự quay | Quay tay làm gốm, tô màu, làm nail, ghép hình... bằng điện thoại, giá đỡ | Bản quyền của chính mình, chủ đề và độ dài tùy ý |
-| Do AI tạo | Clip tạo bằng công cụ video AI, nối lại thành đoạn dài | Kiểm điều khoản thương mại của công cụ; thường ngắn nên phải ghép |
-| Đặt làm | Thuê người làm thủ công quay theo kịch bản | Thỏa thuận quyền sử dụng bằng văn bản |
-
-**Từ khóa tìm clip dài**: ghép chủ đề với `asmr`, `long`, `1 hour` (ví dụ: `pottery asmr 1 hour`, `cake decorating long`, `nail art asmr long`, `paint by number asmr long`, `night ambience 1 hour`), và biến thể `relaxing`, `no talking`, `no music`, `satisfying`, `full process`, `timelapse`. Danh sách từ khóa theo chủ đề ở `edit-yeu-cau.md`.
-
-**Tải clip bằng `yt-dlp`** (2026-11-27): dùng cho YouTube, TikTok và nền tảng video khác; cần có trong PATH (`brew install yt-dlp`; đã thử bản 2026.11.23 với YouTube). Lấy luồng hình tối đa 1080p, ưu tiên H.264; không cần tiếng vì footage được chuẩn hóa không tiếng. Quan sát 2026-11-27: video 15,6 phút ở 1080p khoảng 300 MB, kiểm đĩa trống (`df -h .`) trước lô lớn.
+**Tải clip bằng `yt-dlp`** (2026-11-27): nguồn tải mới là Bilibili (2026-12-01); cần có trong PATH (`brew install yt-dlp`). Lấy luồng hình tối đa 1080p, ưu tiên H.264; không cần tiếng vì footage được chuẩn hóa không tiếng. Quan sát 2026-11-27: video 15,6 phút ở 1080p khoảng 300 MB, kiểm đĩa trống (`df -h .`) trước lô lớn.
 
 ```bash
-yt-dlp --flat-playlist --playlist-end 30 --print "%(id)s | %(duration)s s | %(title)s" "<link kênh>/videos"   # liệt kê video
-yt-dlp -f "bv*[height<=1080]" -S "res,vcodec:h264" -o "raw/craft-01.%(ext)s" "<link video>"                 # tải một video
+yt-dlp --flat-playlist --playlist-end 30 --print "%(id)s" "https://space.bilibili.com/<mid>/video"                    # liệt kê mã video của kênh
+yt-dlp --skip-download --print "%(id)s | %(duration)s s | %(width)sx%(height)s | %(title)s" "<link video>"         # thời lượng, khung, tiêu đề
+yt-dlp -f "bv*[height<=1080]" -S "res,vcodec:h264" -o "raw/craft-01.%(ext)s" "https://www.bilibili.com/video/<BV>"   # tải một video
 ```
+
+Quan sát 2026-12-01 (không đăng nhập): liệt kê kênh chỉ ra mã BV; tìm bằng `bilisearch` trả lỗi 412, tìm trên trang Bilibili bằng trình duyệt; BV1pvgA6GE3y có bản 1080p.
 
 Tải lỗi thì cập nhật `yt-dlp` rồi thử lại. Vẫn lỗi (đăng nhập, CAPTCHA, chặn tải) thì báo và đổi video khác. `scripts/dl-video.mjs` chỉ dự phòng cho clip ngắn: cắt video dài còn 1–8 phút (thử 2026-11-20).
 
@@ -148,7 +140,7 @@ node scripts/split-footage.mjs ~/Downloads/clip.mp4 bake --start=5 --end=20 --cr
 Vùng crop: bỏ góc logo, chữ chìm, phụ đề; clip có chữ nằm giữa khung (phụ đề cứng giữa hình) thì loại hẳn, không crop. Nguồn có clip dọc đặt giữa khung ngang với nền mờ hai bên (ví dụ tag `satisfying`): crop đúng dải dọc để ra clip dọc thật.
 
 **Lấy và chuẩn hóa**:
-1. Tìm theo từ khóa trên ở nhiều nguồn; lọc độ dài từ 5 phút (Pexels có `min_duration=300`, các kho khác lọc theo thời lượng nếu có). Tải theo cách mà từng kho cho phép (nút tải, hoặc `curl` nếu kho không chặn); clip trên YouTube, TikTok và nền tảng video khác tải bằng `yt-dlp` như mục trên.
+1. Tìm và tải như các mục trên; chỉ lấy video từ 5 phút.
 2. Ghép ảnh thu nhỏ từng clip bằng ffmpeg, xem trước khi chọn.
 3. Bỏ clip đã chọn vào một thư mục tạm (ví dụ `raw/`; nhận `.mp4 .mov .mkv .webm .m4v`), rồi chuẩn hóa: giữ tỉ lệ gốc, cạnh ngắn 1080 px (dọc 1080×1920, ngang 1920×1080), 30 fps, H.264, không tiếng. Script ghi `public/footage/<tag>/<tag>-NN.mp4` (số tiếp theo của tag) và cập nhật manifest. Clip dài tốn thời gian mã hóa:
    ```bash
@@ -188,7 +180,7 @@ node scripts/render-episode.mjs tc005     # youtube.mp4, tiktok-NN.mp4, thumb.pn
 
 | Đầu ra | Composition | Khung |
 |---|---|---|
-| `out/youtube.mp4` | `Episode` | Ngang 1920×1080; watermark logo |
+| `out/youtube.mp4` | `Episode` | Ngang 1920×1080; clip ngang trong ô 1600×900 chính giữa, viền nền kem, clip dọc giữa khung cao đủ 1080; logo góc trái trên |
 | `out/tiktok-NN.mp4` | `Clip` | Dọc 1080×1920; watermark logo + nhãn "Phần n/N"; không câu chào |
 | `out/tiktok-NN-cover.png` | `TikTokCover` | 1080×1920; bìa phần (`--only=cover` để render riêng) |
 | `out/thumb.png` | `Thumbnail` | 1280×720 |
@@ -197,10 +189,11 @@ node scripts/render-episode.mjs tc005     # youtube.mp4, tiktok-NN.mp4, thumb.pn
 
 Thử nhanh một đoạn: `npx remotion render src/index.ts Episode .tmp/test.mp4 --props=episodes/<thể-loại>/<mã>-<slug>/episode.json --frames=0-300 --scale=0.5`.
 
-**Kiểm tra trước khi báo xong**: chạy `node scripts/status.mjs <mã>` (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720, chữ bìa trùng hook tiêu đề); xem lướt đầu (vào thẳng footage, watermark), một chỗ chuyển chương, đoạn cuối; thời lượng khớp tổng audio (dưới 25 phút là dưới chuẩn, trừ tập cũ đã đăng); mỗi `tiktok-NN.mp4` bắt đầu đúng đầu chương. Xem một khung bất kỳ không cần mở video: `ffmpeg -ss 00:00:05 -i out/youtube.mp4 -frames:v 1 .tmp/khung.png` (hoặc `npx remotion still src/index.ts Episode .tmp/khung.png --frame=150 --props=...`). Ghi `--overwrite` nếu file đã có, để không xem nhầm ảnh cũ.
+**Kiểm tra trước khi báo xong**: chạy `node scripts/status.mjs <mã>` (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720, chữ bìa trùng hook tiêu đề); xem lướt đầu (vào thẳng footage, logo; bản YouTube đúng khung theo hướng clip), một chỗ chuyển chương, đoạn cuối; thời lượng khớp tổng audio (dưới 25 phút là dưới chuẩn, trừ tập cũ đã đăng); mỗi `tiktok-NN.mp4` bắt đầu đúng đầu chương. Xem một khung bất kỳ không cần mở video: `ffmpeg -ss 00:00:05 -i out/youtube.mp4 -frames:v 1 .tmp/khung.png` (hoặc `npx remotion still src/index.ts Episode .tmp/khung.png --frame=150 --props=...`). Ghi `--overwrite` nếu file đã có, để không xem nhầm ảnh cũ.
 
 **Hai đường render** (2026-11-22): `--engine=ffmpeg` (mặc định) và `--engine=remotion`.
-- **ffmpeg** (`scripts/lib/ffmpeg-render.mjs`): Remotion chỉ vẽ một ảnh PNG trong suốt (composition `OverlayYoutube` / `OverlayTiktok`: logo, nhãn "Phần n/N"); ffmpeg ghép footage theo đúng quy tắc của `FootageTrack` (clip liền theo tên file, mờ chéo 1 giây, phủ kín hoặc hiện trọn trên nền kem họa tiết), làm tối nền theo `dim`, chồng ảnh phủ, ghép audio. Kế hoạch footage dùng chung ở `src/footagePlan.ts`; sửa `Story.tsx`/`FootageTrack.tsx` (dim, lớp phủ, nhịp) thì sửa `ffmpeg-render.mjs` cho khớp. Đã đo (2026-11-22, Apple M2 8 nhân, 16 GB, VideoToolbox): ts001 bản YouTube 24 phút render 4,8 phút (~5 lần thời gian thực), phần TikTok 2,5 phút render 0,4 phút; so với bản Remotion cùng tập: SSIM 0,99, khớp ở đầu, chỗ mờ chéo phút 15, cuối.
+- **ffmpeg** (`scripts/lib/ffmpeg-render.mjs`): Remotion chỉ vẽ ảnh PNG tĩnh: lớp phủ (composition `OverlayYoutube`: trong suốt, logo; `OverlayTiktok`: trong suốt, logo + nhãn "Phần n/N") và nền kem (`BackdropYoutube` / `BackdropTiktok`); ffmpeg ghép footage theo đúng quy tắc của `FootageTrack` (clip liền theo tên file, mờ chéo 1 giây, phủ kín hoặc hiện trọn trên nền kem họa tiết), làm tối nền theo `dim`, đặt từng clip lên nền kem đúng vị trí (`placeFor`, mỗi clip thành khung trọn rồi mới mờ chéo), chồng ảnh phủ, ghép audio. Kế hoạch footage và vị trí từng clip (`videoBox`, `placeFor`) dùng chung ở `src/footagePlan.ts`; bo góc ô video theo `VIDEO_RADIUS` (đường ffmpeg dán lại 4 mảnh góc cắt từ ảnh nền); đổi cỡ khung viền thì sửa `videoBox`, vị trí logo (`LANDSCAPE` trong `src/ui.tsx`) và vùng hình vẽ (`Backdrop`); sửa `Story.tsx`/`FootageTrack.tsx` (dim, lớp phủ, nhịp) thì sửa `ffmpeg-render.mjs` cho khớp. Đã đo (2026-11-22, Apple M2 8 nhân, 16 GB, VideoToolbox): ts001 bản YouTube 24 phút render 4,8 phút (~5 lần thời gian thực), phần TikTok 2,5 phút render 0,4 phút; so với bản Remotion cùng tập: SSIM 0,99, khớp ở đầu, chỗ mờ chéo phút 15, cuối.
+- **Tốc độ đường ffmpeg** (đo 2026-12-01, Apple M2 8 nhân, 16 GB, ts009, đoạn 120 giây có chỗ chuyển clip, footage 648p): khung ngang VideoToolbox 6,4 lần thời gian thực (trước khi sửa 1,6), libx264 3,7 lần (trước 1,5), khung dọc 3,6 lần (trước 1,7). Hai cách làm: (1) khung ngang vẽ sẵn logo vào nền kem một lần, vì logo không đè lên footage; đưa lớp phủ lên trên footage thì bỏ bước này (`bake` trong `ffmpeg-render.mjs`); (2) 4 luồng lọc khi RAM từ 12 GB, máy ít RAM hơn giữ 1 (`FILTER_THREADS=<số>` để ép). Máy 8 GB mã hóa libx264 (mô phỏng bằng 1 luồng lọc): 3,0 lần. Chưa đo trên Windows. Ở 6,5 lần thì bộ mã hóa phần cứng là giới hạn. Cả tập ts009 (28:26): 17,4 phút xuống 4,5 phút.
 - **remotion**: Chrome vẽ từng khung. Tự dùng khi tập bật phụ đề (`captionsSrc`), vì đường ffmpeg chưa vẽ phụ đề. Đã đo (2026-11-22, cùng máy, 4 luồng): bản YouTube 31 phút render ~38 phút (~0,8 lần thời gian thực). Bộ đệm khung hình của `@remotion/media` mặc định 50% RAM cho mỗi tab Chrome làm máy treo khi chạy nhiều tập; script đã chia 40% RAM cho các tab (`mediaCacheSizeInBytes`), bundle trỏ link tới `public/`, tự dọn bundle `my-video-bundle-<pid>` của lượt đã chết.
 - **Hiệu ứng sau này**: hiệu ứng chạy suốt video mà ffmpeg làm được (chỉnh màu, LUT, vignette, lớp phủ video có kênh trong suốt) thêm vào chuỗi lọc của `ffmpeg-render.mjs`; hiệu ứng React ngắn (thẻ chương, intro) nên render riêng từng đoạn thành video trong suốt rồi chồng vào đúng mốc, không render cả tập bằng Remotion (chi phí Remotion theo số khung, không theo độ phức tạp).
 - **Mã hóa**: `--encoder=hw` (mặc định). Đường ffmpeg: Mac dùng VideoToolbox; Windows/Linux tự dò NVENC, QSV (Intel), AMF (AMD) bằng một lần mã hóa thử, không có thì libx264; tất cả 8 Mbps, GOP 2 giây (31 phút ≈ 1,8 GB). Đường remotion: Mac VideoToolbox, Windows/Linux chỉ có NVENC nên mặc định `sw` ở đó. `--encoder=sw`: libx264 crf 18. Windows cần ffmpeg bản đầy đủ (bản "full" của gyan.dev, hoặc `winget install Gyan.FFmpeg`); chưa thử trên Windows.
@@ -217,7 +210,7 @@ Rồi đặt `captionsSrc` thành `<mã>/captions.json`. Khớp từng chữ c�
 | Khung | Trên | Dưới | Trái | Phải |
 |---|---|---|---|---|
 | Dọc 1080×1920 (TikTok) | 180 | 520 | 80 | 160 |
-| Ngang 1920×1080 (YouTube) | 70 | 120 | 100 | 100 |
+| Ngang 1920×1080 (YouTube) | 70 | 120 | 360 | 80 |
 
 | Lỗi | Cách xử lý |
 |---|---|

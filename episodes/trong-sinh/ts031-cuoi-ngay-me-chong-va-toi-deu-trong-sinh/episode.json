@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Chiếc kéo cắt váy cưới"
+      "title": "Chiếc kéo cắt váy cưới",
+      "startSec": 0
     },
     {
-      "title": "Ánh mắt của mẹ chồng"
+      "title": "Ánh mắt của mẹ chồng",
+      "startSec": 181.98
     },
     {
-      "title": "Hủy lễ cưới trước hai trăm khách"
+      "title": "Hủy lễ cưới trước hai trăm khách",
+      "startSec": 376.82
     },
     {
-      "title": "Chiếc giường thời thơ ấu"
+      "title": "Chiếc giường thời thơ ấu",
+      "startSec": 571.71
     },
     {
-      "title": "Cuộc gọi lúc nửa đêm"
+      "title": "Cuộc gọi lúc nửa đêm",
+      "startSec": 752.59
     },
     {
-      "title": "Bốn mươi hai món đồ"
+      "title": "Bốn mươi hai món đồ",
+      "startSec": 931.26
     },
     {
-      "title": "Biên bản và cái tát"
+      "title": "Biên bản và cái tát",
+      "startSec": 1121.59
     },
     {
-      "title": "Cánh cổng ở Tây Hồ"
+      "title": "Cánh cổng ở Tây Hồ",
+      "startSec": 1296.13
     }
   ],
   "parts": [
@@ -62,6 +70,7 @@
   "thumbText": "Trọng sinh ngày cưới, cô dâu thứ hai mặc váy y hệt tôi ôm chú rể, *tôi cầm kéo*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts031/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "ts031/audio.mp3"
 }

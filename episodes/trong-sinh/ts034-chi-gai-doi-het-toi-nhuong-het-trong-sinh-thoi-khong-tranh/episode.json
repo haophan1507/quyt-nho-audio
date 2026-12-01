@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Suất tuyển thẳng cho chị"
+      "title": "Suất tuyển thẳng cho chị",
+      "startSec": 0
     },
     {
-      "title": "Hai nghìn tệ và kỳ thi giấu kín"
+      "title": "Hai nghìn tệ và kỳ thi giấu kín",
+      "startSec": 179.38
     },
     {
-      "title": "Phòng thí nghiệm của thầy Lưu"
+      "title": "Phòng thí nghiệm của thầy Lưu",
+      "startSec": 367.96
     },
     {
-      "title": "Bản thảo bị nộp trước"
+      "title": "Bản thảo bị nộp trước",
+      "startSec": 566.95
     },
     {
-      "title": "Họp nhóm và cái tát ở ký túc xá"
+      "title": "Họp nhóm và cái tát ở ký túc xá",
+      "startSec": 747.21
     },
     {
-      "title": "Bảng bốn, hàng sáu"
+      "title": "Bảng bốn, hàng sáu",
+      "startSec": 934.4
     },
     {
-      "title": "Chiếc loa ở sảnh ký túc xá"
+      "title": "Chiếc loa ở sảnh ký túc xá",
+      "startSec": 1121.25
     },
     {
-      "title": "Buổi ra mắt ở Thâm Quyến"
+      "title": "Buổi ra mắt ở Thâm Quyến",
+      "startSec": 1305.86
     }
   ],
   "parts": [
@@ -62,6 +70,7 @@
   "thumbText": "Trọng sinh, bố mẹ đòi suất tuyển thẳng của tôi cho chị, tôi nói: *Cho chị hết*.",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts034/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "ts034/audio.mp3"
 }

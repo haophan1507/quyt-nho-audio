@@ -8,42 +8,53 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Anh đồng ý không do dự"
+      "title": "Anh đồng ý không do dự",
+      "startSec": 0
     },
     {
-      "title": "Chị cho em mượn chồng chị nhé"
+      "title": "Chị cho em mượn chồng chị nhé",
+      "startSec": 148.87
     },
     {
-      "title": "Phụ nữ ly hôn là mất giá"
+      "title": "Phụ nữ ly hôn là mất giá",
+      "startSec": 302.98
     },
     {
-      "title": "Ba mươi ngày diễn vai vợ si tình"
+      "title": "Ba mươi ngày diễn vai vợ si tình",
+      "startSec": 464.19
     },
     {
-      "title": "Người đàn ông trong bếp"
+      "title": "Người đàn ông trong bếp",
+      "startSec": 616.45
     },
     {
-      "title": "Trốn trong tủ quần áo"
+      "title": "Trốn trong tủ quần áo",
+      "startSec": 755.7
     },
     {
-      "title": "Món hàng cũ anh ta xin mua lại"
+      "title": "Món hàng cũ anh ta xin mua lại",
+      "startSec": 922.33
     },
     {
-      "title": "Nhặt đồ phế thải"
+      "title": "Nhặt đồ phế thải",
+      "startSec": 1118.75
     },
     {
-      "title": "Đi nhầm phòng tiệc"
+      "title": "Đi nhầm phòng tiệc",
+      "startSec": 1293.42
     },
     {
-      "title": "Hàng trả lại tôi không nhận"
+      "title": "Hàng trả lại tôi không nhận",
+      "startSec": 1491.15
     },
     {
-      "title": "Cầu hôn lần thứ ba"
+      "title": "Cầu hôn lần thứ ba",
+      "startSec": 1648.2
     }
   ],
   "parts": [
@@ -72,6 +83,7 @@
   "thumbText": "Bạch nguyệt quang hỏi: Ly hôn rồi yêu em nhé? Chồng tôi đồng ý *không do dự*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc032/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "tc032/audio.mp3"
 }

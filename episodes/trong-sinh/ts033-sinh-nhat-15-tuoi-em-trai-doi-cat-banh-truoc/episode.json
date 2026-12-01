@@ -8,36 +8,45 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Chiếc bánh ném vào mặt em trai"
+      "title": "Chiếc bánh ném vào mặt em trai",
+      "startSec": 0
     },
     {
-      "title": "Kiếp trước, người chị đỡ em"
+      "title": "Kiếp trước, người chị đỡ em",
+      "startSec": 165.73
     },
     {
-      "title": "Căn phòng bị phá và cái thắt lưng"
+      "title": "Căn phòng bị phá và cái thắt lưng",
+      "startSec": 339.43
     },
     {
-      "title": "Chạy sang nhà cô Triệu, gọi công an"
+      "title": "Chạy sang nhà cô Triệu, gọi công an",
+      "startSec": 495.87
     },
     {
-      "title": "Thỏa thuận đến mười tám tuổi"
+      "title": "Thỏa thuận đến mười tám tuổi",
+      "startSec": 653.01
     },
     {
-      "title": "Anh bạn cùng bàn và tờ giấy trượt phỏng vấn"
+      "title": "Anh bạn cùng bàn và tờ giấy trượt phỏng vấn",
+      "startSec": 811.06
     },
     {
-      "title": "Cái bóng hả hê và cuộc thi đỗ"
+      "title": "Cái bóng hả hê và cuộc thi đỗ",
+      "startSec": 967.78
     },
     {
-      "title": "Đêm hoa dành dành, tạm biệt ngôi nhà"
+      "title": "Đêm hoa dành dành, tạm biệt ngôi nhà",
+      "startSec": 1127.07
     },
     {
-      "title": "Bệnh viện, tấm thẻ và chiếc taxi"
+      "title": "Bệnh viện, tấm thẻ và chiếc taxi",
+      "startSec": 1290.02
     }
   ],
   "parts": [
@@ -65,6 +74,7 @@
   "thumbText": "Sống lại tuổi 15, em trai nằm vạ đòi cắt bánh trước, tôi *ném bánh vào mặt nó*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts033/thumb-bg.jpg",
+  "introSec": 0,
+  "audioSrc": "ts033/audio.mp3"
 }
