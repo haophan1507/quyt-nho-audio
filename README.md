@@ -30,8 +30,8 @@ winget install Git.Git
 ## Cài dự án
 
 ```bash
-git clone <địa chỉ repo> my-video
-cd my-video
+git clone https://github.com/haophan1507/quyt-nho-audio.git
+cd quyt-nho-audio
 npm install
 ```
 

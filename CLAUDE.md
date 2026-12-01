@@ -1,4 +1,4 @@
-# my-video
+# quyt-nho-audio
 
 Dự án kênh audio truyện tiếng Việt. Mọi việc theo `SKILL.md` (nạp bên dưới). Khi người dùng nhắc tới một truyện hoặc một tập: đọc `stories/README.md` và `episodes/<tập>/tap.md` trước, rồi làm theo mục "Làm một tập".
 
