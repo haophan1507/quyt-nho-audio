@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Chồng nói tăng ca, tôi thấy anh ta che ô cho một cô gái"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Cô thực tập sinh nhìn chiếc nhẫn của tôi bằng nụ cười đo giá"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Mười hai hóa đơn dưới ngưỡng duyệt trong máy tính bảng của chồng"
+      ]
     }
   ],
-  "thumbText": "Chồng tăng ca|tôi thấy anh ôm|*thực tập sinh*|vào nhà tôi",
+  "thumbText": "Chồng nói tăng ca, tôi thấy anh hôn trán thực tập sinh, đưa về *căn hộ tôi mua*",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc010/thumb-bg.jpg",
   "introSec": 3.99,

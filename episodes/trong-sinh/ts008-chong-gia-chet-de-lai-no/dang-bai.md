@@ -23,3 +23,23 @@ Chân Ngâm sống lại ngay giữa tiệc đính hôn với Nông Khải, mư�
 ## Câu hỏi ghim bình luận
 
 Nếu là Chân Ngâm, ngay giữa tiệc đính hôn, bạn có để Giáp Tĩnh ngã thật như cô ấy, hay sẽ kéo cô ta lại? Và theo bạn, ai mới là người đáng trách nhất: kẻ phản bội, người mẹ chồng đứng sau, hay chính cô ấy?
+
+## Caption TikTok
+
+```
+Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

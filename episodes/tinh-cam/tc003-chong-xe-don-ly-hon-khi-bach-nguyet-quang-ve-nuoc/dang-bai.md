@@ -23,3 +23,23 @@ Sư Tình hai mươi bốn tuổi, thầm yêu Đoan Khải từ nhỏ, gả cho
 ## Câu hỏi ghim bình luận
 
 Nếu là Sư Tình, bạn có tha thứ cho ba điều ước mà Đoan Khải bắt ký trước ngày cưới không? Bạn sẽ tin vào tờ đơn bị xé hay tin vào những việc anh lặng lẽ làm sau đó?
+
+## Caption TikTok
+
+```
+Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

@@ -23,3 +23,23 @@ Quế Chi sống lại đúng đêm tân hôn năm 1986, sau ba mươi năm chă
 ## Câu hỏi ghim bình luận
 
 Bà Cốc mắng Quế Chi là đồ không có giáo dục, rồi hắt phân lên cửa tiệm. Nếu là bạn, bạn có ký giấy hòa giải cho xong chuyện, hay để bà ta chịu đủ hình phạt và kiện thêm tội vu khống?
+
+## Caption TikTok
+
+```
+Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

@@ -344,7 +344,7 @@ export const TikTokCover = (p: EpisodeProps) => {
       <Doodles W={W} H={H} n={18} seed="tt" avoid={avoid} />
       <Bars bars={[{x: 170, y: 175, w: 470, h: 50}]} />
       {/* phần nhìn thấy của vòm: x 0–1080, y 1090–1920 → mặt đặt ở (540, 1350) */}
-      <RoundPhoto src={p.thumbBg} focus={p.coverFocus || p.thumbFocus || '50% 30%'} cx={cx} cy={cy} r={r} facing={270} span={86}
+      <RoundPhoto src={p.coverBg || p.thumbBg} focus={p.coverFocus || p.thumbFocus || '50% 30%'} cx={cx} cy={cy} r={r} facing={270} span={86}
         anchor={{face: p.coverFace ?? p.thumbFace, zoom: p.coverZoom ?? 0.72, at: [540 - (cx - r), 1350 - (cy - r)]}} />
       <Logo cx={W / 2} top={240} h={200} />
       <RedButton label={brand.partLabel(Math.max(1, p.part), p.parts.length)} cx={W / 2} top={462} h={84} hand={false} />

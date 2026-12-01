@@ -23,3 +23,23 @@ Ngụy Thư ba mươi hai tuổi, ở Hàng Châu, làm giám đốc kinh doanh 
 ## Câu hỏi ghim bình luận
 
 Nếu là Mai Viễn, sau ba tháng im lặng chờ vợ tự quay về, bạn có tha thứ cho Ngụy Thư một lần không? Hay bạn cho rằng im lặng như thế đã là quá nhân nhượng?
+
+## Caption TikTok
+
+```
+Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

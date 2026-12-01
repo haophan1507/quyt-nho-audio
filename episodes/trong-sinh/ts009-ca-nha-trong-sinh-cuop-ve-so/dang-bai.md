@@ -23,3 +23,23 @@ Liên Thanh Vi mở mắt chín ngày trước kỳ quay số, khi bố mẹ và
 ## Câu hỏi ghim bình luận
 
 Nếu là Liên Thanh Vi, bạn có chọn im lặng, để bố mẹ và em gái tự lao vào ván cược vé số như cô ấy, hay sẽ nói thẳng mọi chuyện ngay từ đầu? Theo bạn, tha thứ cho gia đình từng trói tay mình là bao dung hay là tự hại mình?
+
+## Caption TikTok
+
+```
+Cả nhà trọng sinh trói tôi để cướp vé số 80 triệu tệ, họ quên người hên là tôi (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Cả nhà trọng sinh trói tôi để cướp vé số 80 triệu tệ, họ quên người hên là tôi (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Cả nhà trọng sinh trói tôi để cướp vé số 80 triệu tệ, họ quên người hên là tôi (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

@@ -42,3 +42,4 @@
 - 2026-11-21: đã duyệt ch.1 (đọc thử, đạt). Các chương còn lại chưa duyệt.
 - 2026-11-21: chia lại TikTok theo chuẩn 3 phần (50–60% truyện): ch.1–2, ch.3–4, ch.5–6; điểm dừng chọn theo tỉ lệ chữ, cần duyệt theo độ tò mò.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).

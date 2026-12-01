@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Mẹ chồng mở van ga,|giết tôi và|con gái mới sinh"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Kiếp trước|bố tôi chết,|kiếp này ông|ngồi bóc vải"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Hắn bán thảm,|cả thành phố|gọi tôi là|*thiên kim độc ác*"
+      ]
     }
   ],
-  "thumbText": "Mẹ chồng mở van ga,|giết mẹ con tôi.|Trọng sinh, tôi hét:|*Không cưới!*",
+  "thumbText": "Mẹ chồng *mở van ga* giết tôi và con gái mới sinh!",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts003/thumb-bg.jpg",

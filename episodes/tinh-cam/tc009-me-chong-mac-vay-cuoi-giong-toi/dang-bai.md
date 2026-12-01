@@ -23,3 +23,23 @@ Giang Thư, hai mươi tám tuổi, giáo viên dạy văn trường Nhất Trun
 ## Câu hỏi ghim bình luận
 
 Nếu là bạn, ngay lúc mẹ chồng mặc váy cưới giống hệt mình bước lên sân khấu, bạn sẽ bỏ đám cưới ngay hay nán lại xem Gia Hưng nói gì? Bạn có tin một người đàn ông hiền lành ba năm có thể đổi ý chỉ vì một câu của mẹ không?
+
+## Caption TikTok
+
+```
+Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

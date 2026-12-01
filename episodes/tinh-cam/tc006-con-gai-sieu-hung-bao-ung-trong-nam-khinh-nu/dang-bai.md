@@ -23,3 +23,23 @@ Tào Phán Đệ sinh ra ở thôn Sa Câu, bị cả nhà gọi là đồ lỗ 
 ## Câu hỏi ghim bình luận
 
 Nếu là Tào Phán Đệ, bạn có xúi anh trai đốt nhà và đẩy anh ấy vào lò gạch thay mình không? Một người bị cả nhà chà đạp từ lúc lọt lòng, trả lại đúng từng món như thế là báo thù đáng thương hay độc ác?
+
+## Caption TikTok
+
+```
+Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

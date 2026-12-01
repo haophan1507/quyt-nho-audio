@@ -53,24 +53,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Kiếp trước bị vu|*trộm vàng cưới*.|Kiếp này, tôi không|đụng vào cái hộp"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Camera chiếu lại:|cổ tay cô dâu|*trống trơn*"
+      ]
     },
     {
       "chapters": [
         5
-      ],
-      "hook": "Sổ tiệm vàng|ghi tên người bán:|*em trai cô dâu*"
+      ]
     }
   ],
-  "thumbText": "Bị vu *trộm vàng cưới*,|sống lại, tôi gọi|mẹ chồng cô dâu|đến *kiểm từng món*",
+  "thumbText": "Bạn thân vu tôi *trộm vàng cưới*, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts006/thumb-bg.jpg",

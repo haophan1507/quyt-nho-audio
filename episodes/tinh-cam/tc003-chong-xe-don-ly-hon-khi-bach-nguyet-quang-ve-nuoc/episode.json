@@ -53,29 +53,30 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Trước cưới anh bắt tôi ký ba điều, ngày bạch nguyệt quang về tôi xin ly hôn"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Ảnh cưới rơi vỡ, chồng đi đón gió cho bạch nguyệt quang, tôi xách vali ra cửa"
+      ]
     },
     {
       "chapters": [
         5,
         5
-      ],
-      "hook": "Anh xé đơn ly hôn: Em thích thằng nào? Cả đời này đừng hòng"
+      ]
     }
   ],
-  "thumbText": "Anh xé *đơn ly hôn*|bạch nguyệt quang|vừa về nước",
+  "thumbText": "Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: *Cả đời đừng hòng!*",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
+  "thumbZoom": 0.52885,
+  "coverBg": "tc003/cover-bg.jpg",
+  "coverFace": "50% 31.33%",
+  "coverZoom": 0.6,
   "thumbBg": "tc003/thumb-bg.jpg",
-  "thumbFace": "52% 46%",
+  "thumbFace": "49.09% 45.83%",
   "introSec": 3.99,
   "audioSrc": "tc003/audio.mp3"
 }

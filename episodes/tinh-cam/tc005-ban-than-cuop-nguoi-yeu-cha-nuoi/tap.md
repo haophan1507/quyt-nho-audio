@@ -48,3 +48,4 @@
 - 2026-11-21: chốt TikTok 3 phần (ch.1–6, dừng ở cú treo camera hành lang); `episode.json` `parts` còn 3 phần.
 - 2026-11-24: render lại YouTube và 3 phần TikTok với tag `paint-d`, `dim` 0,15; sửa lỗi tràn RAM ffmpeg ở nền footage dọc; thời lượng khớp audio, độ sáng đã kiểm.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).

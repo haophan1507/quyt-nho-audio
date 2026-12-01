@@ -23,3 +23,23 @@ Doanh Vãn Ninh sinh ra đã mang ba tầng mệnh cách quý mà nàng không h
 ## Câu hỏi ghim bình luận
 
 Nếu là Doanh Vãn Ninh, bạn có chọn cách trả thù lạnh như cô ấy — để ba kẻ kia tự gánh sát khí và tự sụp — hay sẽ báo quan ngay từ đầu? Bạn nghĩ cách nào mới thật sự là công bằng?
+
+## Caption TikTok
+
+```
+Trọng sinh 3 ngày trước lễ cầu phúc, tôi mang 500 lượng đi tìm kẻ sắp giết tôi (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #cotrang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh 3 ngày trước lễ cầu phúc, tôi mang 500 lượng đi tìm kẻ sắp giết tôi (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #cotrang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh 3 ngày trước lễ cầu phúc, tôi mang 500 lượng đi tìm kẻ sắp giết tôi (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #cotrang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

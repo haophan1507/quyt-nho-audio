@@ -57,30 +57,30 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Chồng thợ làm bánh nửa đêm một tay ghìm côn đồ vào tường"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Một tiếng nữa ra tòa, chồng tôi đến cứu bằng xe điện cũ"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Kỷ tổng quay lại, người nhặt mảnh ly lại là chồng tôi"
+      ]
     }
   ],
-  "thumbText": "Chồng thợ bánh|một tay ghìm|*côn đồ*|vào tường",
+  "thumbText": "Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng *một tay ghìm côn đồ* vào tường",
   "thumbTag": "Trọn bộ",
+  "coverBg": "tc007/cover-bg.jpg",
+  "coverFace": "50% 31.33%",
+  "coverZoom": 0.6,
   "thumbBg": "tc007/thumb-bg.jpg",
   "introSec": 3.99,
   "footageOffset": 0,
-  "thumbFace": "56% 24%",
-  "thumbZoom": 1.4,
+  "thumbFace": "49.09% 45.83%",
+  "thumbZoom": 0.52885,
   "audioSrc": "tc007/audio.mp3"
 }

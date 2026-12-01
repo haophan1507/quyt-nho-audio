@@ -23,3 +23,23 @@ Trình Hoan hai mươi lăm tuổi, làm chiến lược thương hiệu ở Th�
 ## Câu hỏi ghim bình luận
 
 Nếu là Trình Hoan, mất đi ba năm ký ức, bạn có dám cưới Sầm Viễn, người mình không nhớ đã từng yêu, chỉ vì thấy đó là phương án hợp lý nhất? Điều gì mới đủ để bạn tin một người thật lòng?
+
+## Caption TikTok
+
+```
+Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #xuyenthoigian #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #xuyenthoigian #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #xuyenthoigian #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

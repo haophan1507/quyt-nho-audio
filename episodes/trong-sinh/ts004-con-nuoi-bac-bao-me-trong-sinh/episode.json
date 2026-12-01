@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Con nuôi hại chết|con gái, vứt tôi|*chết trong nhà tranh*"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Tôi bán cơm hộp|nuôi con gái, gặp|*con rể tương lai*|ngồi lề đường"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Ba năm sau,|con nuôi bạc bẽo|*mở cửa nhà đối diện*"
+      ]
     }
   ],
-  "thumbText": "Con nuôi bạc bẽo|hại chết con gái.|Trọng sinh, tôi|*bảo vệ con trước*",
+  "thumbText": "Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, *tôi rút tay*",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts004/thumb-bg.jpg",

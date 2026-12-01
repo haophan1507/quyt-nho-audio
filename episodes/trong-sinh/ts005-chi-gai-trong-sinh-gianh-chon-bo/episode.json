@@ -61,25 +61,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Chị gái đâm tôi|ngày đính hôn.|Mở mắt, tôi về|ngày bố mẹ *ly hôn*"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Mẹ là thủ khoa,|bố đạp xe|nửa thành phố|để chờ bà"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Lễ kỷ niệm trường,|chị gái đứng|giữa sân khấu"
+      ]
     }
   ],
-  "thumbText": "Chị gái đâm tôi|ngày đính hôn.|Sống lại, tôi chọn|*theo mẹ đi học*",
+  "thumbText": "Chị sinh đôi *đâm tôi ngày đính hôn*, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts005/thumb-bg.jpg",

@@ -23,3 +23,23 @@ Hàn Vi, ba mươi mốt tuổi, kiểm toán viên cao cấp ở Bắc Kinh, l�
 ## Câu hỏi ghim bình luận
 
 Nếu là bạn, khi biết chồng lấy thẻ của mình làm nắp đậy cho dòng tiền bẩn, bạn sẽ báo công an ngay hay chờ anh ta tự sập bẫy? Và với Đàm Yên Yên, người bị kéo vào cuộc, bạn thấy cô ta đáng thương hay đáng trách hơn?
+
+## Caption TikTok
+
+```
+Chồng nói tăng ca, tôi thấy anh hôn trán thực tập sinh, đưa về căn hộ tôi mua (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng nói tăng ca, tôi thấy anh hôn trán thực tập sinh, đưa về căn hộ tôi mua (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng nói tăng ca, tôi thấy anh hôn trán thực tập sinh, đưa về căn hộ tôi mua (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

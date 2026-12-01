@@ -23,3 +23,23 @@ Hạ Vy là con gái duy nhất của chủ tịch tập đoàn Hạ thị. Ki�
 ## Câu hỏi ghim bình luận
 
 Nếu là Hạ Vy, bạn có ký giấy bãi nại cho mẹ Tạ Hoài như chồng cô từng ký ở kiếp trước, hay để bà ta nếm đúng những gì mình đã gây ra? Và với Đào Yên — người đã đứng sau lưng cô suốt sáu năm — bạn có thể tha thứ, hay có những vết thương không thể vá? Vì sao?
+
+## Caption TikTok
+
+```
+Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

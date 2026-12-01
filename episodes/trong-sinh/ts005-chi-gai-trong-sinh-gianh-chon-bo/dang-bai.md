@@ -23,3 +23,23 @@ Ngày đính hôn, chị sinh đôi đâm dao vào ngực Thư Ý rồi gào r�
 ## Câu hỏi ghim bình luận
 
 Nếu là Thư Ý, đứng trước câu hỏi “Vì sao con thay đổi?” của mẹ, bạn sẽ nói thật hay giữ kín như cô ấy? Và nếu người chị từng đâm mình quay lại, bạn có thể tha thứ, hay có những vết thương không thể vá?
+
+## Caption TikTok
+
+```
+Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

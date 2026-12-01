@@ -61,30 +61,30 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Tỉnh dậy sau tai nạn, chồng đòi ly hôn để về với tình đầu"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Kéo bừa người lạ nhảy, hóa ra là chú của chồng cũ"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Bác sĩ gọi chú của chồng cũ là chồng tôi"
+      ]
     }
   ],
-  "thumbText": "Chồng bỏ tôi|theo *tình đầu*|khi tôi đang|*mang thai*",
+  "thumbText": "Chồng đòi ly hôn sau tai nạn để về với tình đầu, tôi đang *mang thai 2 tháng*",
   "thumbTag": "Trọn bộ",
+  "coverBg": "tc008/cover-bg.jpg",
+  "coverFace": "50% 31.33%",
+  "coverZoom": 0.6,
   "thumbBg": "tc008/thumb-bg.jpg",
   "introSec": 3.99,
   "footageOffset": 0,
-  "thumbFace": "48% 43%",
-  "thumbZoom": 1,
+  "thumbFace": "49.09% 45.83%",
+  "thumbZoom": 0.52885,
   "audioSrc": "tc008/audio.mp3"
 }

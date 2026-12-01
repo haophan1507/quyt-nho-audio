@@ -23,3 +23,23 @@ Ngũ Tố Hà nhận nuôi Long Vĩ Khang từ năm nó mười hai tuổi, đ�
 ## Câu hỏi ghim bình luận
 
 Nếu là Ngũ Tố Hà, khi đứa bé từng mang đầy vết roi tre đến túm vạt áo xin ở, bạn có nhận nuôi lần nữa dù biết trước nó sẽ phản bội mình? Theo bạn, đâu là ranh giới giữa thương người và tự hại chính mình?
+
+## Caption TikTok
+
+```
+Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

@@ -149,14 +149,11 @@ export function status(arg) {
     if ([...hook].length > 78) missing7.push(`hook ${[...hook].length} ký tự (tối đa 78)`);
   }
   const lengthNote = audioDur && audioDur < 25 * 60 ? `dài ${mmss(audioDur)}, dưới chuẩn 25 phút` : '';
-  // Một truyện một tên (2026-12-01): thumbText (bìa YouTube và mọi bìa TikTok) trùng từng chữ hook tiêu đề.
-  // Tập đã đăng giữ bìa làm trước chuẩn: chỉ ghi chú, không tính là chưa xong.
+  // Một truyện một tên (2026-12-01, mọi tập): thumbText (bìa YouTube và mọi bìa TikTok) trùng từng chữ hook tiêu đề.
   const norm = (s) => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const hookN = title ? norm(title.split('|')[0]) : '', coverN = norm(ep?.thumbText ?? '');
-  const mismatch = hookN && coverN && hookN !== coverN ? 'chữ bìa (thumbText) lệch tên truyện trong tiêu đề dang-bai.md' : '';
-  const error = mismatch && !posted ? `LỖI: ${mismatch}` : '';
-  const note = mismatch && posted ? `${mismatch} (tập đã đăng)` : '';
-  const detail7 = [error, missing7.length ? `thiếu: ${missing7.join(', ')}` : '', lengthNote, note].filter(Boolean).join('; ');
+  const error = hookN && coverN && hookN !== coverN ? 'LỖI: chữ bìa (thumbText) lệch tên truyện trong tiêu đề dang-bai.md' : '';
+  const detail7 = [error, missing7.length ? `thiếu: ${missing7.join(', ')}` : '', lengthNote].filter(Boolean).join('; ');
   step('Dựng, render', missing7.length === 0 && !error ? 'done' : ep || tiktoks || audioBuilt ? 'partial' : 'todo', detail7);
 
   const next = steps.find((s) => s.state !== 'done');

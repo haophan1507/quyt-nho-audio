@@ -23,3 +23,23 @@ Kha Dao mở mắt giữa ngày cưới của Phù Tố Nhi, bạn thân sáu n�
 ## Câu hỏi ghim bình luận
 
 Nếu là Kha Dao, bạn có gọi mẹ chồng Tố Nhi đến đếm vàng trước mặt bao người như vậy, hay chọn im lặng rồi tự giữ bằng chứng cho riêng mình? Và nếu người bạn thân sáu năm quay lại xin tha, bạn có mềm lòng như kiếp trước?
+
+## Caption TikTok
+
+```
+Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

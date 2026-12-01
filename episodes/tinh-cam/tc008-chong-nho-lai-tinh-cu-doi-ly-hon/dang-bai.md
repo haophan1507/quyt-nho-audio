@@ -23,3 +23,23 @@ Hùng Thanh Dao hai mươi lăm tuổi, đại tiểu thư họ Hùng ở Giang 
 ## Câu hỏi ghim bình luận
 
 Nếu là Hùng Thanh Dao, ngày Tiết Khải quỳ xuống xin tái hôn, bạn có cho anh ta thêm một cơ hội vì ba năm từng là vợ chồng? Hay một tờ giấy không hỏi lấy một câu đã đủ để bạn đóng cửa vĩnh viễn?
+
+## Caption TikTok
+
+```
+Chồng đòi ly hôn sau tai nạn để về với tình đầu, tôi đang mang thai 2 tháng (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng đòi ly hôn sau tai nạn để về với tình đầu, tôi đang mang thai 2 tháng (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng đòi ly hôn sau tai nạn để về với tình đầu, tôi đang mang thai 2 tháng (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

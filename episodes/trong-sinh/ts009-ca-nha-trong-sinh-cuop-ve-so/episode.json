@@ -53,24 +53,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Cả nhà tôi trọng sinh để cướp vé số của tôi"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Mẹ tiêu sáu chục nghìn tệ trong ba mươi phút"
+      ]
     },
     {
       "chapters": [
         5
-      ],
-      "hook": "Vé em gái trượt, vé của tôi trúng tám mươi triệu"
+      ]
     }
   ],
-  "thumbText": "Cả nhà *trọng sinh*|cướp vé số|*tám mươi triệu*|của tôi",
+  "thumbText": "Cả nhà trọng sinh trói tôi để *cướp vé số 80 triệu tệ*, họ quên người hên là tôi",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts009/thumb-bg.jpg",

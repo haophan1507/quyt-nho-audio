@@ -20,6 +20,7 @@ export type EpisodeProps = {
   // thumbTag = nhãn nhỏ dưới hook ("Trọn bộ"), bỏ trống thì ẩn
   thumbText: string; thumbBg: string; thumbFocus?: string; thumbTag?: string;
   coverFocus?: string; // khung ảnh ở bìa TikTok dọc (mặc định theo thumbFocus)
+  coverBg?: string; // ảnh riêng cho bìa TikTok (mặc định thumbBg)
   // Neo mặt (thắng thumbFocus/coverFocus): vị trí mặt trong ảnh "x% y%"; zoom = bề rộng ảnh / đường kính khung tròn
   thumbFace?: string; thumbZoom?: number; coverFace?: string; coverZoom?: number;
   intro?: boolean; // chèn channel/intro.mp3 trước chương 1 (build-audio); mặc định không chào ở giây 0

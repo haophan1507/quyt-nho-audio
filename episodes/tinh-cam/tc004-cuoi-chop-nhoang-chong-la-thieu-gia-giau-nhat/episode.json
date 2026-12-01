@@ -52,25 +52,22 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Bị bạn trai đá, tối đó tôi cưới luôn người lạ"
+      ]
     },
     {
       "chapters": [
         2,
         3
-      ],
-      "hook": "Chồng thợ sửa xe dẫn tôi về biệt thự ba tầng"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Họp lớp chê chồng tôi là thợ sửa xe"
+      ]
     }
   ],
-  "thumbText": "Bị bạn trai đá|tối đó tôi cưới|*anh thợ sửa xe*",
+  "thumbText": "Bạn trai đá tôi để cưới bạn thân, tối đó tôi *cưới chớp nhoáng* anh thợ sửa xe",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc004/thumb-bg.jpg",
   "introSec": 3.99,

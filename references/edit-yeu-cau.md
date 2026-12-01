@@ -139,3 +139,4 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 - 2026-12-01: tag footage được ghép nhiều video nguồn cùng loại, đoạn khoảng 10 phút, mỗi tập mở đầu bằng một đoạn khác.
 - 2026-12-01: thêm lớp cánh hoa rơi làm mờ nhẹ trên mọi video YouTube và TikTok; ảnh bìa giữ nguyên.
 - 2026-12-01: một truyện một tên cho tiêu đề YouTube, bìa YouTube, bìa và caption mọi phần TikTok; bỏ hook riêng từng phần (`parts[].hook`). Áp cho tc021–tc061, ts021–ts040 và tập mới; 40 tập đã đăng giữ bìa cũ.
+- 2026-12-01: rule một truyện một tên áp cho mọi tập, kể cả tập đã đăng (thay phạm vi "40 tập đã đăng giữ bìa cũ"); thêm `coverBg` (ảnh riêng cho bìa TikTok) cho tập mất ảnh gốc.

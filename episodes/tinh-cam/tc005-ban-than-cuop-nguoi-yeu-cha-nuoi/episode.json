@@ -53,25 +53,27 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Bạn thân hôn người yêu tôi ngay sinh nhật"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Bảy năm tôi không chịu nhìn ra"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Chiêu của cô ta tên là nạn nhân giả"
+      ]
     }
   ],
-  "thumbText": "Bạn thân hôn|người yêu tôi|ngay *sinh nhật*",
+  "thumbText": "Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là *cha nuôi của cô ta*",
+  "thumbFace": "49.09% 45.83%",
+  "thumbZoom": 0.52885,
+  "coverBg": "tc005/cover-bg.jpg",
+  "coverFace": "50% 31.33%",
+  "coverZoom": 0.6,
   "thumbBg": "tc005/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "tc005/audio.mp3",

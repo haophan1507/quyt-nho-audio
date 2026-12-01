@@ -23,3 +23,23 @@ Tô Nhiên hai mươi hai tuổi, có Cố Dịch làm người yêu hai năm v�
 ## Câu hỏi ghim bình luận
 
 Nếu là Tô Nhiên, sau bảy năm chịu đựng những lần Uyển Uyển giành học bổng, giành váy rồi giành cả người yêu, bạn có cắt đứt tình bạn ngay trong đêm sinh nhật hay còn cho cô ta một cơ hội? Bạn đã từng tha thứ cho ai và thấy điều đó có đáng không?
+
+## Caption TikTok
+
+```
+Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

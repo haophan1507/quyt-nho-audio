@@ -48,30 +48,30 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Ông nội bán tôi ba nghìn tệ, người bị dắt đi lại là anh trai"
+      ]
     },
     {
       "chapters": [
         2,
         3
-      ],
-      "hook": "Tôi xúi anh trai giật hoa tai vàng của bà"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Nhà cháy bảy ngày, ông nội chốt giá bán tôi"
+      ]
     }
   ],
-  "thumbText": "Ông nội bán tôi|*ba nghìn tệ*|người bị dắt đi|là anh trai",
+  "thumbText": "Trọng nam khinh nữ, ông *bán tôi 3.000 tệ*, người bị dắt đi lại là cháu đích tôn",
   "thumbTag": "Trọn bộ",
+  "coverBg": "tc006/cover-bg.jpg",
+  "coverFace": "50% 31.33%",
+  "coverZoom": 0.6,
   "thumbBg": "tc006/thumb-bg.jpg",
   "introSec": 3.99,
   "footageOffset": 0,
-  "thumbFace": "57% 27%",
-  "thumbZoom": 1,
+  "thumbFace": "49.09% 45.83%",
+  "thumbZoom": 0.52885,
   "audioSrc": "tc006/audio.mp3"
 }

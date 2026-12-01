@@ -23,3 +23,23 @@ Ngọc Tịnh sống lại đúng sáng ngày rước dâu, khi em trai chặn c
 ## Câu hỏi ghim bình luận
 
 Nếu là Mâu Ngọc Tịnh, bạn có nói câu “con tha thứ cho mẹ” như cô ấy, hay sẽ im lặng bỏ đi và để cả bốn người tự chịu hết? Theo bạn, tha thứ mà không ký giấy bãi nại là quá nhẹ hay vừa đủ?
+
+## Caption TikTok
+
+```
+Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

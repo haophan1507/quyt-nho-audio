@@ -52,30 +52,30 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Tỉnh dậy đã là ba năm sau, người yêu cũ đã cưới vợ"
+      ]
     },
     {
       "chapters": [
         2,
         3
-      ],
-      "hook": "Tôi theo đuổi người lạ này suốt nửa năm?"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Bạn trai đưa tôi ra sân bay đi tìm người yêu cũ"
+      ]
     }
   ],
-  "thumbText": "Tỉnh dậy|*ba năm sau*|không nhớ|người yêu mới",
+  "thumbText": "Mở mắt ra đã là *ba năm sau*, tôi không nhận ra người bạn trai bên giường",
   "thumbTag": "Trọn bộ",
+  "coverBg": "tc002/cover-bg.jpg",
+  "coverFace": "50% 31.33%",
+  "coverZoom": 0.6,
   "thumbBg": "tc002/thumb-bg.jpg",
   "introSec": 3.99,
   "footageOffset": 0,
-  "thumbFace": "45% 29%",
-  "thumbZoom": 1,
+  "thumbFace": "49.09% 45.83%",
+  "thumbZoom": 0.52885,
   "audioSrc": "tc002/audio.mp3"
 }

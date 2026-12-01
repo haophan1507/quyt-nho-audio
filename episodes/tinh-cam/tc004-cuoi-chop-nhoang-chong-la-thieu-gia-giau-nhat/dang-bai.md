@@ -23,3 +23,23 @@ Diệp Khê hai mươi sáu tuổi, nhân viên bán xe ở Hải Thành, lớn 
 ## Câu hỏi ghim bình luận
 
 Nếu là Diệp Khê, bạn có dám cưới một người lạ ngay trước cửa Cục dân chính chỉ sau một câu hỏi? Và nếu là bạn, bạn có tha cho Liễu Doanh Doanh sau bảy năm làm bạn thân không?
+
+## Caption TikTok
+
+```
+Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

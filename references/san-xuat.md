@@ -166,7 +166,7 @@ Vùng crop: bỏ góc logo, chữ chìm, phụ đề; clip có chữ nằm giữ
 | `footageTag`, `dim` | Tag footage (footage chạy liền từng clip, xem `edit-yeu-cau.md`), độ tối nền |
 | `chapters[].title` | Tên chương (thành timestamp YouTube). `startSec` do script điền |
 | `parts[]` | `{"chapters": [đầu, cuối]}` theo bảng chia phần trong `outline.md` |
-| `thumbText`, `thumbBg`, `thumbFace`, `thumbFocus`, `thumbTag` | Ảnh bìa: chữ trùng hook tiêu đề, dùng cho bìa YouTube và mọi bìa phần TikTok (`*cụm*` tô màu nhấn, `\|` ngắt dòng khi cần), ảnh nhân vật `<mã>/thumb-bg.jpg` (tạo bằng `prep-thumb`), khung ảnh, nhãn "Audio Full" |
+| `thumbText`, `thumbBg`, `thumbFace`, `thumbFocus`, `thumbTag` | Ảnh bìa: chữ trùng hook tiêu đề, dùng cho bìa YouTube và mọi bìa phần TikTok (`*cụm*` tô màu nhấn, `\|` ngắt dòng khi cần), ảnh nhân vật `<mã>/thumb-bg.jpg` (tạo bằng `prep-thumb`; `coverBg` khi bìa TikTok cần ảnh riêng), khung ảnh, nhãn "Audio Full" |
 | `introSec` | Do `build-audio` điền |
 | `intro` | `true` = chèn `channel/intro.mp3` trước chương 1 (mặc định không chào ở giây 0) |
 

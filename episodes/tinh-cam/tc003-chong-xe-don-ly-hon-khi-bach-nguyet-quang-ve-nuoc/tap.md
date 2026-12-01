@@ -41,3 +41,4 @@
 - 2026-11-24: chốt giọng (voiceId), footage `painting`, ảnh bìa; gen giọng 9 chương.
 - 2026-11-24: build-audio 23:32 (dưới 25 phút một chút); render YouTube, 3 phần TikTok, bìa phần, thumb; đã xem lướt đầu, giữa, cuối, độ sáng ổn.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).

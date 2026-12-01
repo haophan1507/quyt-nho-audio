@@ -23,3 +23,23 @@ Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm
 ## Câu hỏi ghim bình luận
 
 Nếu là Ôn Lam, bạn có tha thứ cho Kỷ Diễn sau khi biết anh giấu thân phận hào môn và bày ra cả cuộc hôn nhân để giữ bạn? Hay bạn sẽ kéo vali ra cửa như cô ấy định làm?
+
+## Caption TikTok
+
+```
+Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thanphanan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thanphanan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thanphanan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
