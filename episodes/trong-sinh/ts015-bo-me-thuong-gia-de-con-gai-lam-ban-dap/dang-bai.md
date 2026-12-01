@@ -23,3 +23,23 @@ Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại t�
 ## Câu hỏi ghim bình luận
 
 Nếu là Đàm Chiêu Đệ, bạn có đóng cửa phòng khám khi bố mẹ quỳ trước mặt không? Bạn có đồng ý với cách cô ấy đòi lại nửa phần tài sản ngay trong bữa cơm không?
+
+## Caption TikTok
+
+```
+Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

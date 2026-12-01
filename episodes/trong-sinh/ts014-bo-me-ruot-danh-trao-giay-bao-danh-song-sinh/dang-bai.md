@@ -23,3 +23,23 @@ Cát Khuê lớn lên với ông Tịch bị câm ở quê, học giỏi nhất 
 ## Câu hỏi ghim bình luận
 
 Nếu là Cát Khuê, bạn có tha thứ cho bố mẹ ruột đã tráo giấy báo danh để em gái lấy điểm thi của mình? Bạn nghĩ công ơn sinh thành có bù được một tháng được nhận về chỉ để làm người thi hộ?
+
+## Caption TikTok
+
+```
+Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

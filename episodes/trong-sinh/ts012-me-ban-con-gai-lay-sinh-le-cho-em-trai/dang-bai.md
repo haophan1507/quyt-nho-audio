@@ -23,3 +23,23 @@ Cố Tịch mười lăm tuổi, sống ở thôn Hòe Thụ, đứng đầu kh�
 ## Câu hỏi ghim bình luận
 
 Nếu là Cố Tịch, bạn có cắt đứt quan hệ với mẹ ruột và nhận người ngoài làm bố mẹ nuôi? Bạn nghĩ ơn sinh thành có đủ để che lấp một tuổi thơ bị bỏ rơi?
+
+## Caption TikTok
+
+```
+Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

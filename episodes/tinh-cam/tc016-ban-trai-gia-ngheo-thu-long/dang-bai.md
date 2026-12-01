@@ -23,3 +23,23 @@ Lâm Tịch Dao, diễn viên vai phụ, tin Tăng Hạo là nhà văn nghèo su
 ## Câu hỏi ghim bình luận
 
 Nếu là Lâm Tịch Dao, khi phát hiện bạn trai giả nghèo thử lòng mình suốt ba năm, bạn có chia tay trong im lặng như cô ấy, hay vạch trần anh ta trước tất cả? Theo bạn, một người đem tình cảm ra đặt cược thì có bao giờ thật lòng?
+
+## Caption TikTok
+
+```
+Bạn trai giả nghèo thử lòng tôi 3 năm, gặp lại tôi đang quỳ, anh là nhà đầu tư (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #vamat #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn trai giả nghèo thử lòng tôi 3 năm, gặp lại tôi đang quỳ, anh là nhà đầu tư (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #vamat #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn trai giả nghèo thử lòng tôi 3 năm, gặp lại tôi đang quỳ, anh là nhà đầu tư (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #vamat #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

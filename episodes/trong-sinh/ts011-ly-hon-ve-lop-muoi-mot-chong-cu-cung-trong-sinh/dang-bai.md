@@ -23,3 +23,23 @@ Giang Niệm Chi hai mươi bảy tuổi, làm vợ Kiều Ngạn An bảy năm 
 ## Câu hỏi ghim bình luận
 
 Nếu là Giang Niệm Chi, bạn có tha thứ cho một người chồng yêu mình mà im lặng suốt bảy năm? Bạn đã từng hiểu lầm ai chỉ vì một chi tiết nhìn thấy từ xa chưa?
+
+## Caption TikTok
+
+```
+Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

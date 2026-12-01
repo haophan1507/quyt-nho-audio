@@ -25,3 +25,23 @@ Thái Tử Lam, hai mươi chín tuổi, kế toán ở một công ty bảo hi�
 ## Câu hỏi ghim bình luận
 
 Nếu là Thái Tử Lam, bạn có photo biên bản hòa giải phát cho cả khu như cô ấy không? Bạn chọn im lặng chịu tiếng oan hay công khai sự thật để tự bảo vệ mình?
+
+## Caption TikTok
+
+```
+Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

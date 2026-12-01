@@ -23,3 +23,23 @@ Khúc Ngọc Tịch hai mươi sáu tuổi, làm phòng pháp chế ở Hải Th
 ## Câu hỏi ghim bình luận
 
 Nếu là Khúc Ngọc Tịch, bạn có giấu chuyện nhà mình có mỏ vàng suốt tám năm như cô ấy, hay nói rõ từ đầu? Theo bạn, một người yêu mình tám năm mà vẫn hỏi mình đáng giá bao nhiêu thì có nên cho thêm một cơ hội?
+
+## Caption TikTok
+
+```
+Đòi sính lễ 8 vạn 8, bạn trai chê hám tiền, anh ta đâu biết nhà tôi có mỏ vàng (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #sinhle #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Đòi sính lễ 8 vạn 8, bạn trai chê hám tiền, anh ta đâu biết nhà tôi có mỏ vàng (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #sinhle #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Đòi sính lễ 8 vạn 8, bạn trai chê hám tiền, anh ta đâu biết nhà tôi có mỏ vàng (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #sinhle #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

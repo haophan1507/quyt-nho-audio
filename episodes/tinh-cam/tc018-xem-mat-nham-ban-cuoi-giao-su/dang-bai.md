@@ -23,3 +23,23 @@ Chung Hạnh, hai mươi bảy tuổi, làm kế hoạch ở Thành Đô, đã �
 ## Câu hỏi ghim bình luận
 
 Nếu là Chung Hạnh, bạn có chịu nổi ba mươi đêm chồng ngủ sofa mà không hỏi thẳng một lần? Bạn nghĩ im lặng giữ ý là tôn trọng, hay là thiếu một lời cần nói?
+
+## Caption TikTok
+
+```
+Xem mắt nhầm bàn, tôi hỏi người lạ: Đi đăng ký kết hôn không? Anh đáp: Được (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Xem mắt nhầm bàn, tôi hỏi người lạ: Đi đăng ký kết hôn không? Anh đáp: Được (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Xem mắt nhầm bàn, tôi hỏi người lạ: Đi đăng ký kết hôn không? Anh đáp: Được (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

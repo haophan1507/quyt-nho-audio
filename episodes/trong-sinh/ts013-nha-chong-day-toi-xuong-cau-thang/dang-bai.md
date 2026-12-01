@@ -23,3 +23,23 @@ Bành Tuyết Dao hai mươi bốn tuổi, mồ côi, vừa làm dâu nhà họ 
 ## Câu hỏi ghim bình luận
 
 Nếu là Bành Tuyết Dao, bạn có giao sính lễ cho mẹ chồng giữ hộ như kiếp trước, hay chọn giữ tiền và tự lo cho mình? Bạn nghĩ con dâu có nghĩa vụ đưa hết tiền tiết kiệm cho nhà chồng không?
+
+## Caption TikTok
+
+```
+Mẹ chồng đòi giữ sính lễ, tôi trọng sinh, nhớ chính bà đẩy tôi xuống cầu thang (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mẹ chồng đòi giữ sính lễ, tôi trọng sinh, nhớ chính bà đẩy tôi xuống cầu thang (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Mẹ chồng đòi giữ sính lễ, tôi trọng sinh, nhớ chính bà đẩy tôi xuống cầu thang (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

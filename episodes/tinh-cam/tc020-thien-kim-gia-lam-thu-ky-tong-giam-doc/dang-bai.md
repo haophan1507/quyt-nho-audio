@@ -23,3 +23,23 @@ Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng
 ## Câu hỏi ghim bình luận
 
 Nếu bị đuổi khỏi nhà sau hai mươi bốn năm làm thiên kim, bạn có dám đi phỏng vấn và nói "ưu thế của tôi là từng làm tổng giám đốc" như Hi Vi? Với Nhu Mạn, bạn chọn tha thứ hay để cô ta trả giá tới cùng?
+
+## Caption TikTok
+
+```
+Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thienkimgia #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thienkimgia #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thienkimgia #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

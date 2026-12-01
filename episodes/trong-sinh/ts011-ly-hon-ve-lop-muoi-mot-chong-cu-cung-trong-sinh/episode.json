@@ -58,24 +58,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Ly hôn xong chết cả hai|Mở mắt thấy chồng cũ|đứng trước bàn"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Học thần xách túi thuốc đến cửa|bố giao anh làm gia sư|*Chi Linh ra mặt*"
+      ]
     },
     {
       "chapters": [
         5
-      ],
-      "hook": "Bài đăng lúc nửa đêm|cả trường bàn tán|*tôi xử trong một buổi trưa*"
+      ]
     }
   ],
-  "thumbText": "Ly hôn xong|chết cả hai|Mở mắt thấy|*chồng cũ*",
+  "thumbText": "Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: *Em cũng về à?*",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts011/thumb-bg.jpg",

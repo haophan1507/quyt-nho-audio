@@ -23,3 +23,23 @@ Sở Tử Hân, ba mươi tám tuổi, giữ ba mươi hai phần trăm cổ ph�
 ## Câu hỏi ghim bình luận
 
 Nếu là bạn, khi chồng đưa đơn ly hôn kèm tờ bảo lãnh hai nghìn tám trăm vạn, bạn ký cho xong rồi ra tòa hay ở lại lật từng trang như Tử Hân? Bạn đã bao giờ tin người thân đến mức ký giấy mà không đọc hết chưa?
+
+## Caption TikTok
+
+```
+Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

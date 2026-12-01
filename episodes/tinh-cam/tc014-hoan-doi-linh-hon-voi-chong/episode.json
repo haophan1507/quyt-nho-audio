@@ -52,25 +52,22 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Vừa đòi ly hôn xong, tôi rơi xuống hồ bơi và tỉnh dậy trong thân xác chồng"
+      ]
     },
     {
       "chapters": [
         2,
         3
-      ],
-      "hook": "Tôi là anh, anh là tôi: ba điều dặn trước khi đổi chỗ"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Cú tát tôi chỉ xem qua màn hình mà má vẫn rát"
+      ]
     }
   ],
-  "thumbText": "Ly hôn xong|tôi thành *chồng*|chồng|thành tôi",
+  "thumbText": "Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy *trong thân xác anh*",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc014/thumb-bg.jpg",
   "introSec": 3.99,

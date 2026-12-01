@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Mẹ hấp hối, tôi gọi chồng năm cuộc|rồi *tắt máy*|để anh có đủ thời gian hối hận"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Tôi đốt sạch đồ của mẹ|nhân tình quỳ xin thành toàn|*tôi nói được*"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Tôi thành toàn cho cô ta|chỉ với một điều kiện|*quyền nuôi con*"
+      ]
     }
   ],
-  "thumbText": "Nhân tình quỳ xin|tôi *nhường chồng*.|Tôi gật đầu,|rồi *mang con đi*.",
+  "thumbText": "Nhân tình của chồng *quỳ xin thành toàn*, tôi trọng sinh rồi nên cười nhạt: Được",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts016/thumb-bg.jpg",

@@ -23,3 +23,23 @@ Viên Sơ mồ côi mẹ năm mười sáu tuổi, ở nhờ nhà Thường Dự
 ## Câu hỏi ghim bình luận
 
 Nếu là Viên Sơ, khi cầm tờ giấy báo có thai ba tuần trong tay, bạn có nói ngay cho Thường Dự biết, hay giữ kín như cô ấy? Theo bạn, dùng đứa con để giữ chân một người đàn ông là ích kỷ hay là cách duy nhất để cứu một gia đình?
+
+## Caption TikTok
+
+```
+Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

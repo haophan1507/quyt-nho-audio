@@ -25,3 +25,23 @@ Chiêu Tâm, mười tám tuổi, học sinh mồ côi đứng đầu khối tr�
 ## Câu hỏi ghim bình luận
 
 Nếu là Chiêu Tâm, bạn có nhường suất tuyển thẳng duy nhất của mình cho Trúc Yên không? Bạn đã từng thấy chuyện người giỏi bị dồn ép vì tiền và quan hệ chưa, và khi đó bạn đã làm gì?
+
+## Caption TikTok
+
+```
+Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

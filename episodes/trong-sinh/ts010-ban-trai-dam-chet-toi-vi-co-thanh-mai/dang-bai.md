@@ -23,3 +23,23 @@ Khấu Vọng Tinh mở mắt trước cổng trường thi, nửa tiếng trư�
 ## Câu hỏi ghim bình luận
 
 Nếu là Khấu Vọng Tinh, bạn có cản Lộ Nghị về lấy giấy báo danh cho Điềm Điềm như kiếp trước không, hay để anh ta tự chọn rồi tự gánh hậu quả? Vì sao?
+
+## Caption TikTok
+
+```
+Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

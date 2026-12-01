@@ -54,24 +54,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Kiếp trước tôi chết sau ba đêm, kiếp này mẹ lại quỳ ép tôi bỏ học"
+      ]
     },
     {
       "chapters": [
         3
-      ],
-      "hook": "Lần đầu có người đưa đi học, lần đầu tôi tát em trai"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Người bạn thân kiếp trước đã dắt lão ế đến nhà tôi"
+      ]
     }
   ],
-  "thumbText": "Mẹ ép tôi *bỏ học*|cưới vợ cho em trai|trọng sinh, tôi gõ|*cửa nhà hàng xóm*",
+  "thumbText": "Mẹ *bán tôi cho lão ế* 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts012/thumb-bg.jpg",

@@ -57,24 +57,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Yêu tám năm, anh ta hỏi tôi đáng giá tám vạn không"
+      ]
     },
     {
       "chapters": [
         3
-      ],
-      "hook": "Mang yến sào đến nhà bạn trai, tôi bị mẹ anh ta đẩy"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Mẹ bạn trai gửi ảnh con trai bà ôm người khác"
+      ]
     }
   ],
-  "thumbText": "Đòi sính lễ|*tám vạn tám*|bị mắng|*hám tiền*",
+  "thumbText": "Đòi sính lễ 8 vạn 8, bạn trai chê hám tiền, anh ta đâu biết *nhà tôi có mỏ vàng*",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc015/thumb-bg.jpg",
   "introSec": 3.99,

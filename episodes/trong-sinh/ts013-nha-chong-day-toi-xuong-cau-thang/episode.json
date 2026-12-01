@@ -49,24 +49,21 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Mẹ chồng đòi giữ hộ sính lễ, nhưng kiếp trước chính bà đẩy tôi xuống cầu thang"
+      ]
     },
     {
       "chapters": [
         2
-      ],
-      "hook": "Bị mẹ chồng lôi đến ngân hàng, tôi chỉ có một đêm để biến lời nói dối thành thật"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Tuần trăng mật sáu người, mà người trả tiền duy nhất là tôi"
+      ]
     }
   ],
-  "thumbText": "Mẹ chồng đòi|*giữ hộ* sính lễ|kiếp trước bà đẩy|tôi xuống cầu thang",
+  "thumbText": "Mẹ chồng đòi giữ sính lễ, tôi trọng sinh, nhớ chính bà *đẩy tôi xuống cầu thang*",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts013/thumb-bg.jpg",

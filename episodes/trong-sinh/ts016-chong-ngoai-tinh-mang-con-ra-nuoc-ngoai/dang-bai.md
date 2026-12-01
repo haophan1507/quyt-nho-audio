@@ -25,3 +25,23 @@ Hàn Vân Chi, ba mươi ba tuổi, pha chế nước hoa ở Thượng Hải, l
 ## Câu hỏi ghim bình luận
 
 Nếu là Hàn Vân Chi, bạn có tắt máy sau cuộc gọi thứ năm để chồng tự ngồi với nỗi hối hận của mình không? Bạn có đồng ý nghe lời xin thành toàn của người tình rồi đổi lại bằng quyền nuôi con?
+
+## Caption TikTok
+
+```
+Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

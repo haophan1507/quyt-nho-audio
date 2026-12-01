@@ -25,3 +25,23 @@ Thang Tố Vân, ba mươi mốt tuổi, bác sĩ khoa truyền nhiễm bệnh v
 ## Câu hỏi ghim bình luận
 
 Nếu là Thang Tố Vân, khi người bạn thân quỳ xuống trước cả toa tàu van cứu con, bạn có dám lùi lại như cô ấy không? Bạn nghĩ một người mẹ thật sự sẽ phản ứng thế nào khi có bác sĩ thứ hai bước vào toa?
+
+## Caption TikTok
+
+```
+Cứu con bạn thân xong tôi bị vu giết bé, trọng sinh, cô ta quỳ, tôi đứng im (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Cứu con bạn thân xong tôi bị vu giết bé, trọng sinh, cô ta quỳ, tôi đứng im (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Cứu con bạn thân xong tôi bị vu giết bé, trọng sinh, cô ta quỳ, tôi đứng im (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

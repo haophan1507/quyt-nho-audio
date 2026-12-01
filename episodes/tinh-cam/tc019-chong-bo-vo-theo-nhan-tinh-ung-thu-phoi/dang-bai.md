@@ -23,3 +23,23 @@ Diêu Mạn, ba mươi sáu tuổi, mười lăm năm làm vợ Âu Quân và g�
 ## Câu hỏi ghim bình luận
 
 Nếu là Diêu Mạn, biết chồng sắp ung thư ngay lúc anh ta đòi ly hôn theo người khác, bạn sẽ nói ra hay ký xong mới đưa tờ kết quả? Bạn có cho rằng giấu bệnh một tuần để thử lòng là quá tàn nhẫn?
+
+## Caption TikTok
+
+```
+Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

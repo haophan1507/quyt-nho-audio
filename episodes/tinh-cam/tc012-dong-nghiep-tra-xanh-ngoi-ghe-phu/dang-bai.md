@@ -23,3 +23,23 @@ Yến Nghi, hai mươi tám tuổi, quản lý dự án nội thất ở Thành 
 ## Câu hỏi ghim bình luận
 
 Nếu là bạn, khi phát hiện Vương Phong không thể có con, bạn sẽ nói thẳng cho anh ta biết hay giữ tờ giấy và chờ như Yến Nghi? Im lặng để người ta tự gieo quả đắng như thế là công bằng hay tàn nhẫn?
+
+## Caption TikTok
+
+```
+Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #traxanh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #traxanh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #traxanh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

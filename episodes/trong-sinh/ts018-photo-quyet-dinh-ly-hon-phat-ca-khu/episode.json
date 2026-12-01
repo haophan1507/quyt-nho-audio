@@ -56,25 +56,22 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Nhân tình bụng bầu gõ cửa|kiếp trước tôi mềm lòng|*và chết dưới bánh xe*"
+      ]
     },
     {
       "chapters": [
         2,
         3
-      ],
-      "hook": "Tôi trọng sinh, thuê thám tử|nhân tình lại gõ cửa|*lần này tôi cầm chổi*"
+      ]
     },
     {
       "chapters": [
         4,
         5
-      ],
-      "hook": "Chồng xé đơn ly hôn|mẹ chồng giả đau tim|tôi gọi *xe cấp cứu*"
+      ]
     }
   ],
-  "thumbText": "Chồng ngoại tình,|tôi photo|*hai trăm bản*|phát cả khu phố",
+  "thumbText": "Trọng sinh, tôi photo *200 bản biên bản ly hôn*, gạch đỏ 1 dòng, phát cho cả khu",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts018/thumb-bg.jpg",

@@ -48,24 +48,21 @@
     {
       "chapters": [
         1
-      ],
-      "hook": "Tôi tát nhân tình ngồi ghế phụ: gà phải bỏ vào cốp!"
+      ]
     },
     {
       "chapters": [
         2,
         3
-      ],
-      "hook": "Bạn trai chia tay tôi trước mặt nhân tình, tôi đã biết từ bảy ngày trước"
+      ]
     },
     {
       "chapters": [
         4
-      ],
-      "hook": "Nhân tình gửi tôi ảnh khách sạn lúc nửa đêm"
+      ]
     }
   ],
-  "thumbText": "Nhân tình ngồi|*ghế phụ* xe tôi|tôi tát ngay",
+  "thumbText": "Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: *Gà phải bỏ vào cốp!*",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc012/thumb-bg.jpg",
   "introSec": 3.99,

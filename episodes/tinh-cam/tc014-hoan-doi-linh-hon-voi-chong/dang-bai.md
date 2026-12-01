@@ -23,3 +23,23 @@ Dương Nhược Hi lấy Giản Hoài Châu, thanh mai trúc mã, sống chung 
 ## Câu hỏi ghim bình luận
 
 Nếu là Dương Nhược Hi, bạn có nhân lúc đang mang thân xác chồng mà đuổi mẹ chồng và cô em họ ra khỏi nhà, hay đợi đổi lại rồi mới tính? Theo bạn, một người chỉ hiểu nỗi khổ của vợ sau khi được sống trong thân xác cô ấy thì có đáng được tha thứ?
+
+## Caption TikTok
+
+```
+Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #hoandoithanxac #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #hoandoithanxac #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #hoandoithanxac #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

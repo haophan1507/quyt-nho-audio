@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Xem mắt nhầm bàn, tôi cưới người lạ chỉ sau một câu"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Sáu bộ đồ ngủ vẫn thua chiếc sofa"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Người suýt làm chồng tôi lại ngồi đầu bàn họp"
+      ]
     }
   ],
-  "thumbText": "Xem mắt|nhầm bàn|*cưới liền*|giáo sư",
+  "thumbText": "Xem mắt nhầm bàn, tôi hỏi người lạ: *Đi đăng ký kết hôn không?* Anh đáp: Được",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc018/thumb-bg.jpg",
   "introSec": 3.99,

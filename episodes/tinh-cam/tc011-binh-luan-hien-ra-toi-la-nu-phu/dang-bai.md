@@ -23,3 +23,23 @@ Trác Nghiên, con gái độc nhất tập đoàn Trác thị ở Thiên Tân, 
 ## Câu hỏi ghim bình luận
 
 Nếu là bạn, khi những hàng chữ báo trước rằng mình sẽ mất con, mất chồng, bạn có dám kể hết với Thịnh Duệ hay chọn im lặng như Trác Nghiên? Bạn nghĩ giấu một bí mật vì muốn tự lo liệu là ích kỷ hay là bản lĩnh?
+
+## Caption TikTok
+
+```
+Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

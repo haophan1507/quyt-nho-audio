@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Hôn phu mất tích trước đám cưới|tôi gõ cửa *nhà đối thủ*|Anh có hứng liên hôn không?"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Mười bộ vest cho chú rể cũ|người đàn ông *tôi tưởng là kẻ thù*|nói đúng một chữ: đồng ý"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Chú rể cũ xộc vào sảnh cưới|tôi tung *ba đoạn camera*|cả mạng quay ngoắt"
+      ]
     }
   ],
-  "thumbText": "Hôn phu bỏ trốn|trước ngày cưới,|tôi *cưới luôn*|*kẻ thù* của anh ta",
+  "thumbText": "Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ: *Có hứng liên hôn?*",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts017/thumb-bg.jpg",

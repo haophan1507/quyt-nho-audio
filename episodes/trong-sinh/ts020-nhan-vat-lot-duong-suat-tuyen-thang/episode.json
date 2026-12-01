@@ -49,24 +49,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Nam chính bắt tôi quỳ xin lỗi|*còn sáu mươi hai ngày trước kỳ thi*|lần này tôi giơ điện thoại đang ghi âm"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Ảnh giả của tôi dán khắp trường|tôi gõ cửa phòng hiệu trưởng|*camera thư viện quay đúng khuôn mặt đó*"
+      ]
     },
     {
       "chapters": [
         5
-      ],
-      "hook": "Ký túc xá của tôi bị lục tung|bốn bóng người chờ trong con hẻm|*tôi đã biết đường này từ kiếp trước*"
+      ]
     }
   ],
-  "thumbText": "Họ muốn tôi|*biến mất*|trước kỳ thi.|Tôi *đỗ đầu tỉnh*.",
+  "thumbText": "Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, *tôi ghi âm*",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts020/thumb-bg.jpg",

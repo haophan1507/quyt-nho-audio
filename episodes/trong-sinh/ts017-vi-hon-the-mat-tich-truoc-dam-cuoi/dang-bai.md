@@ -25,3 +25,23 @@ Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ
 ## Câu hỏi ghim bình luận
 
 Nếu là Ôn Tuyết Nguyệt, bạn có dám gõ cửa nhà đối thủ một ngày trước đám cưới để xin liên hôn không? Bạn nghĩ một người từng là kẻ thù có thể là người duy nhất đáng tin không?
+
+## Caption TikTok
+
+```
+Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ: Có hứng liên hôn? (Phần 1/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lienhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ: Có hứng liên hôn? (Phần 2/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lienhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```
+
+```
+Hôn phu mất tích trước cưới, tôi trọng sinh, gõ cửa đối thủ: Có hứng liên hôn? (Phần 3/3)
+#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lienhon #xuhuong
+Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
+```

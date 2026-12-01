@@ -53,24 +53,21 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Tôi cứu con bạn thân trên tàu|nửa tiếng sau bị gọi là kẻ giết người|*lần này tôi lùi lại*"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Chồng tôi mở đoạn video giả|người đàn ông đẩy tôi ra cửa sổ|*cảnh sát tàu bước vào*"
+      ]
     },
     {
       "chapters": [
         5
-      ],
-      "hook": "Hộp sữa không có vân tay mẹ|bác sĩ phát hiện hai xương sườn gãy|*hắn lỡ miệng nói ra điều không ai biết*"
+      ]
     }
   ],
-  "thumbText": "Cứu con bạn thân,|tôi bị cô ta|*vu giết người*|ngay trên tàu",
+  "thumbText": "Cứu con bạn thân xong tôi *bị vu giết bé*, trọng sinh, cô ta quỳ, tôi đứng im",
   "thumbTag": "Trọn bộ",
   "thumbFocus": "50% 30%",
   "thumbBg": "ts019/thumb-bg.jpg",

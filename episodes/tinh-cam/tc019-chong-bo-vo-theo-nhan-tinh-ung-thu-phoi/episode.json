@@ -57,25 +57,22 @@
       "chapters": [
         1,
         2
-      ],
-      "hook": "Ký xong ly hôn, tôi đưa chồng tờ giấy ung thư phổi"
+      ]
     },
     {
       "chapters": [
         3,
         4
-      ],
-      "hook": "Hân hỏi: con ngoan hơn thì bố có về không?"
+      ]
     },
     {
       "chapters": [
         5,
         6
-      ],
-      "hook": "Tôi hỏi chồng lần thứ ba: anh chắc chứ?"
+      ]
     }
   ],
-  "thumbText": "Ký xong ly hôn|tôi đưa chồng|*tờ kết quả*|ung thư phổi",
+  "thumbText": "Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: *Ung thư phổi*",
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc019/thumb-bg.jpg",
   "introSec": 3.99,
