@@ -42,7 +42,7 @@ Thư mục gốc `/Users/haopv/Documents/my-video`. Chỉ ghi trong thư mục t
 **Bước 4. Soát TTS.** `node scripts/normalize-vi.mjs <mã> --fix`, rồi chạy lại không `--fix`; xử lý tay mọi cảnh báo còn lại (câu dài, tên ngoại, ký tự lạ). `node scripts/status.mjs <mã>` phải báo bước hiện tại là 5.
 
 **Ghi kết quả**
-- `episode.json`: `title` (hook của tiêu đề, bỏ đuôi ` | Quýt Nhỏ Audio <số>`), `chapters[].title`, `parts[]` (chương và hook mỗi phần, khớp bảng TikTok), `thumbText` (trùng `title`, thêm `*cụm*`), `thumbTag` "Audio Full". Giữ nguyên các khóa khác.
+- `episode.json`: `title` (hook của tiêu đề, bỏ đuôi ` | Quýt Nhỏ Audio <số>`), `chapters[].title`, `parts[]` (chỉ chương của mỗi phần, khớp bảng TikTok; phần không có tên riêng), `thumbText` (trùng `title`, thêm `*cụm*`; dùng cho bìa YouTube và mọi bìa TikTok), `thumbTag` "Audio Full". Giữ nguyên các khóa khác.
 - `dang-bai.md` mục "Tiêu đề YouTube": một dòng `<title> | Quýt Nhỏ Audio XXXX`.
 - `tap.md`: điền bảng Quyết định (trừ giọng, footage, ảnh bìa ảnh nhân vật, teaser); tick bước 1–4; Bước hiện tại 5; thêm nhật ký: "<ngày>: sinh sẵn kịch bản bước 1–4 theo `references/kich-ban-hang-loat.md`; N chương, ~X chữ, ~Y phút; dàn ý và chương chưa duyệt."
 

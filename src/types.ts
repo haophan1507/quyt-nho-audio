@@ -4,7 +4,7 @@ import type {Caption} from '@remotion/captions';
 // speed, start: lấy từ public/footage/tags.json (<tag>.speed mặc định 1; <tag>.start = giây bỏ ở đầu clip 01, mặc định 0)
 export type FootageItem = {tag: string; src: string; sec: number; width?: number; height?: number; speed?: number; start?: number};
 export type Chapter = {title: string; startSec: number};
-export type Part = {chapters: number[]; hook: string};
+export type Part = {chapters: number[]};
 
 // Cài đặt giọng của tập (scripts/gen-voice.mjs đọc; Remotion không dùng). Ghi ở đây để gen lại y hệt.
 export type VoiceSettings = {provider?: string; model?: string; voiceId?: string; language?: string; speed?: number; tempo?: number};
@@ -16,7 +16,7 @@ export type EpisodeProps = {
   footageOffset?: number; // xoay vòng thứ tự clip footage theo tập (0 = bắt đầu từ clip 01), xem edit-yeu-cau.md
   dim: number;
   chapters: Chapter[]; parts: Part[];
-  // Ảnh bìa: thumbText dùng "|" ngắt dòng, *chữ* tô màu nhấn; thumbFocus = object-position của ảnh ("50% 30%");
+  // Ảnh bìa: thumbText = tên truyện (trùng hook tiêu đề), dùng cho bìa YouTube và mọi bìa phần TikTok; "|" ngắt dòng, *chữ* tô màu nhấn; thumbFocus = object-position của ảnh ("50% 30%");
   // thumbTag = nhãn nhỏ dưới hook ("Trọn bộ"), bỏ trống thì ẩn
   thumbText: string; thumbBg: string; thumbFocus?: string; thumbTag?: string;
   coverFocus?: string; // khung ảnh ở bìa TikTok dọc (mặc định theo thumbFocus)

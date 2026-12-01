@@ -4,6 +4,8 @@ Không còn là bước của quy trình: việc đăng do người làm tay. Fi
 
 ## 1. Tiêu đề YouTube
 
+**Một truyện một tên** (2026-12-01): hook của tiêu đề là tên truyện, dùng giống hệt cho tiêu đề YouTube, chữ bìa YouTube (mục 2), bìa và caption mọi phần TikTok (mục 4). Các phần TikTok chỉ khác nhãn "Phần n/N".
+
 Công thức (từ 2026-11-27): `<hook> | Quýt Nhỏ Audio <số>`, `<số>` 4 chữ số điền lúc đăng (`0001`). Hook đứng đầu để hiện trọn trên điện thoại. Phần đuôi ` | Quýt Nhỏ Audio 0001` dài 22 ký tự, nên hook **tối đa 78 ký tự**. Viết thường kiểu câu, không in hoa cả câu. Ngôi **tôi**, một nghịch lý hoặc đảo vai. Ví dụ: `Chồng đòi ly hôn sau tai nạn để về với tình đầu, tôi đang mang thai 2 tháng | Quýt Nhỏ Audio 0001`.
 
 **Mỗi tập một tiêu đề**, không A/B test. Ghi vào `dang-bai.md` của tập, mục "Tiêu đề YouTube" (đầu file), số để `XXXX`.
@@ -58,8 +60,6 @@ Khung tròn bìa YouTube chỉ lộ nửa trái; với ảnh dọc, `thumbFocus`
 - TikTok: `coverZoom` = max(540/fx, 540/(1−fx), 260/(fy·a), 570/((1−fy)·a)) / 1800 × 1,04.
 Ảnh có mặt quá sát mép trên thì zoom buộc phải lớn (ts020: 1,05); muốn rộng hơn thì chọn ảnh có khoảng trống trên đầu.
 
-Hook phần: viết thành câu có dấu phẩy, dấu chấm cho rõ ai làm gì; ngắt dòng tay bằng `|` theo cụm nghĩa, dòng dài nhất ≤ ~18 ký tự để chữ đủ to (cỡ chữ theo dòng dài nhất).
-
 ### Ảnh nhân vật
 
 Tiêu chí, theo thứ tự ưu tiên:
@@ -104,10 +104,10 @@ faces clearly visible, subject on the left half of a vertical frame, no text, no
 
 ### Chữ bìa
 
-Chữ bìa **trùng nguyên văn hook của tiêu đề** (2026-11-27; các kênh tham khảo đều làm vậy). Thay cho quy tắc câu bìa riêng và giới hạn 3–4 dòng trước đó.
+Chữ bìa **trùng nguyên văn tên truyện** (hook của tiêu đề; 2026-11-27, các kênh tham khảo đều làm vậy). Cùng một `thumbText` vẽ cả bìa YouTube lẫn bìa mọi phần TikTok (2026-12-01).
 
-- `thumbText` = hook, thêm `*...*` quanh đúng một cụm gây tò mò nhất.
-- Không đặt `|` thì bìa tự ngắt dòng cho chữ to nhất (câu 78 ký tự ra 4 dòng). Chỉ đặt `|` (tối đa 4 dòng) khi tự ngắt làm tách cụm nghĩa.
+- `thumbText` = hook của tiêu đề, thêm `*...*` quanh đúng một cụm gây tò mò nhất. Không rút gọn, không đổi chữ; `status` báo lỗi khi lệch.
+- Không đặt `|` thì bìa tự ngắt dòng cho chữ to nhất (câu 78 ký tự ra 4 dòng). Chỉ đặt `|` (tối đa 4 dòng) khi tự ngắt làm tách cụm nghĩa; cách ngắt tay áp cho cả hai khung, xem lại cả bìa YouTube lẫn bìa TikTok.
 
 ### Kiểm tra trước khi tải lên
 
@@ -150,21 +150,21 @@ Công thức cho mọi tập (chuẩn từ 2026-11-24). Ghi vào `dang-bai.md` t
 
 ## 4. TikTok
 
-**Bìa từng phần** (`tiktok-NN-cover.png`, 1080×1920, composition `TikTokCover`): cùng mẫu với bìa YouTube (mục 2) ở khung dọc: nền kem có hình vẽ mờ; từ trên xuống: dải cọ cam, logo kênh cao 210 px, nút đỏ "PHẦN n/N" (thay nút Subscribe), hook của phần (y 575–1.045, cỡ tối đa 130 px); ảnh trong vòm tròn (đường kính 1.800 px, tâm (540, 1.990)) đỉnh ở y = 1.090, phủ kín phần dưới tới mép trái, phải, dưới; viền cọ khô dọc đỉnh vòm (`parts[].hook`, dùng được `|` và `*cụm*`). Mọi phần cùng ảnh, chỉ đổi số phần và hook, để lưới hồ sơ thành một bộ.
+**Bìa từng phần** (`tiktok-NN-cover.png`, 1080×1920, composition `TikTokCover`): cùng mẫu với bìa YouTube (mục 2) ở khung dọc: nền kem có hình vẽ mờ; từ trên xuống: dải cọ cam, logo kênh cao 210 px, nút đỏ "PHẦN n/N" (thay nút Subscribe), tên truyện (y 575–1.045, cỡ tối đa 130 px); ảnh trong vòm tròn (đường kính 1.800 px, tâm (540, 1.990)) đỉnh ở y = 1.090, phủ kín phần dưới tới mép trái, phải, dưới; viền cọ khô dọc đỉnh vòm (chữ lấy từ `thumbText`, trùng bìa YouTube). Mọi phần cùng ảnh, cùng chữ, chỉ đổi số phần, để lưới hồ sơ thành một bộ.
 - Chữ nằm trong dải giữa y ~240–1.680: lưới hồ sơ cắt bìa còn khoảng 3:4 (ước đoán, kiểm lại sau tập đầu). Khung ảnh dọc chỉnh bằng `coverFocus` (mặc định theo `thumbFocus`).
 - Render cùng các phần TikTok, hoặc riêng: `node scripts/render-episode.mjs <mã> --only=cover [--parts=1,3]`.
 - Khi đăng: tải ảnh lên làm bìa tùy chỉnh. Nếu nơi đăng chỉ cho chọn khung từ video, chọn khung đầu (chưa kiểm chứng tùy chọn tải ảnh trên từng phiên bản app).
 
 ```
-<hook của phần> (Phần n/N)
-#truyenaudio #truyenngan #<thể loại> #<motif>
+<tên truyện> (Phần n/N)
+#truyenaudio #truyenngan #quytnhoaudio #<thể loại> #<motif> #xuhuong
 Nghe trọn truyện trên YouTube: <Tên kênh>
 ```
 
-- Câu đầu caption là hook; **3–5 hashtag cụ thể**, không dồn #fyp #viral.
+- Câu đầu caption là tên truyện, chép từ tiêu đề YouTube (bỏ đuôi ` | Quýt Nhỏ Audio <số>`). Caption các phần giống hệt nhau, chỉ khác "Phần n/N"; 6 hashtag: 4 hashtag cụ thể cộng hashtag kênh `#quytnhoaudio` và `#xuhuong` (cả hai bắt buộc, 2026-12-01); không dồn thêm #fyp #viral.
 - Dòng dẫn về YouTube nêu lý do cụ thể; mỗi phần **một** lời kêu gọi. Link YouTube để ở bio.
 - Dùng audio gốc (giọng kể), không gắn nhạc trend.
-- TikTok chỉ có 3 phần (~50–60% truyện, dừng ở cú treo gây tò mò; chuẩn ở `edit-yeu-cau.md` mục Khung hình). Phần 3 là lời mời sang YouTube: caption và bình luận ghim nêu đúng điều người xem đang tò mò (ví dụ "Đoạn camera quay được gì?").
+- TikTok chỉ có 3 phần (~50–60% truyện, dừng ở cú treo gây tò mò; chuẩn ở `edit-yeu-cau.md` mục Khung hình). Phần 3 là lời mời sang YouTube: bình luận ghim nêu đúng điều người xem đang tò mò (ví dụ "Đoạn camera quay được gì?").
 - Đăng theo thứ tự, mỗi ngày một phần hoặc cách vài giờ; ghim bình luận dẫn tới phần tiếp; gom playlist nếu có.
 - Phần dài hơn 1 phút mới đủ điều kiện Creator Rewards (kiểm tra điều kiện hiện hành). Phần dưới 3 phút đăng lại được làm YouTube Shorts.
 - Khai báo AI của TikTok: kiểm tra mục khai báo trước khi đăng (chưa kiểm chứng).
@@ -183,7 +183,7 @@ Kênh nhỏ cùng thể loại đăng gần mỗi ngày, kênh lớn 2–5 ngày
 ## 7. Trước khi bấm đăng
 
 - [ ] Tiêu đề dạng `<hook> | Quýt Nhỏ Audio <số>`, xung đột trong ~45 ký tự đầu, khớp chương 1–2.
-- [ ] Bìa qua checklist mục 2, chữ trùng hook tiêu đề, nhãn "Audio Full".
+- [ ] Bìa qua checklist mục 2, chữ trùng hook tiêu đề (cả bìa YouTube lẫn bìa các phần TikTok), nhãn "Audio Full".
 - [ ] Mô tả riêng cho tập, không kèm mốc chương, 3–5 hashtag cuối.
 - [ ] Mục "AI use" trong Studio đúng với nội dung.
 - [ ] Lịch đăng TikTok các phần và ghim bình luận dẫn về YouTube.

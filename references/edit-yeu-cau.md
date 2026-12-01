@@ -15,6 +15,7 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 | Đổi cảnh footage | Không cắt giữa clip: mỗi clip (~15 phút) phát liền từ đầu đến hết theo thứ tự tên file, hết clip mới chuyển clip sau, mờ chéo 1 giây | `src/footagePlan.ts` |
 | Tốc độ, điểm bắt đầu footage | Theo tag: `speed` (mặc định 1) và `start` (giây bỏ ở đầu clip 01, mặc định 0) trong `public/footage/tags.json`, chốt bằng `footage-preview.mjs` | `src/footagePlan.ts`, `scripts/lib/ffmpeg-render.mjs` |
 | Độ tối nền | 0,15 (2026-11-22); 0 cho footage vốn tối; 0,3–0,4 khi có phụ đề hoặc chữ đè lên footage | `dim` |
+| Lớp cánh hoa rơi | Mọi video YouTube và TikTok: cánh hoa trắng pha cam, làm mờ nhẹ, rơi trên toàn khung, dưới logo và nhãn (2026-12-01) | `public/brand/petals-*.webm`, tạo bằng `scripts/make-petals.mjs` |
 | Nền sau footage không phủ kín khung | Nền kem + hình vẽ mờ cùng mẫu ảnh bìa (2026-11-22), thay viền đen: clip dọc trên khung ngang YouTube, clip vuông/ngang trên khung dọc TikTok. Độ tối `dim` chỉ phủ footage, không phủ nền kem | `Backdrop` trong `src/Thumbnail.tsx`, `scripts/lib/ffmpeg-render.mjs` |
 | Thẻ chữ trên hình (thẻ chào, thẻ hook) | Không có: video vào thẳng cảnh footage từ khung đầu; hook nằm ở lời kể và ảnh bìa | `src/Story.tsx`, `src/Clip.tsx` |
 | Nghỉ sau câu chào | 0,8 giây | `scripts/build-audio.mjs` |
@@ -22,6 +23,7 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 | Tốc độ giọng | 1,2: gen ở 1,0 rồi tăng tốc 1,2 lúc ghép audio (câu chào kênh gen thẳng 1,2) | `voice.speed`, `voice.tempo` trong `episode.json`; `scripts/build-audio.mjs`; `voice.speed` trong `channel/channel.json` |
 | Độ to và file audio | -14 LUFS, đỉnh -1,5 dBTP (`loudnorm` hai lượt); `audio.mp3` 48 kHz mono, 160 kbps (2026-11-27) | `scripts/build-audio.mjs` |
 | Thứ tự render | Bản YouTube trước, TikTok sau | |
+| Tên truyện | Một tên mỗi truyện cho tiêu đề YouTube, bìa YouTube, bìa và caption mọi phần TikTok (2026-12-01) | `thumbText` trong `episode.json`; `scripts/status.mjs` |
 
 ## Khung hình
 
@@ -32,6 +34,7 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 - **TikTok: phạm vi và số phần** (2026-11-21). Chỉ đăng khoảng 50–60% truyện tính theo chữ, theo thứ tự từ đầu; phần còn lại chỉ có ở YouTube. **Điểm dừng quyết định bằng độ tò mò, không bằng con số**: dừng ở cảnh người xem muốn biết ngay diễn biến tiếp (lời hứa lật kèo, bí mật sắp lộ, cánh cửa vừa mở), trước cao trào và lời giải; được lệch tới ~65% nếu cần để kết đúng ở cú treo mạnh nhất. Cuối mỗi phần cũng kết ở một cú treo như vậy, không kết ở lời đe dọa chung chung hay đoạn cảm xúc đã khép. Mặc định **3 phần**, mỗi phần 1–2 chương, ~5–9 phút; không thêm phần thứ 4. Chương ngắn thì chọn 1–2 chương mỗi phần cho khớp 50–60%; truyện dài thì vẫn 3 phần, mỗi phần dài hơn. Phần cuối kết bằng cú treo mạnh nhất trong khoảng 50–60%, caption và bình luận ghim dẫn về YouTube. Khai báo bằng `parts` trong `episode.json` (chỉ liệt kê 3 phần; render và nhãn "Phần n/N" lấy N = số phần đã khai báo).
 - Quy tắc khớp chung cho cả hai khung (`src/footagePlan.ts`): clip lệch tỉ lệ ít (phần bị cắt ≤ 20% diện tích) thì phủ kín; lệch nhiều thì hiện trọn trên nền kem họa tiết. Ví dụ khung dọc: clip 9:16 phủ kín, clip vuông có nền kem trên dưới.
 - Bố cục chữ tự đổi theo hướng khung (`useLayout` trong `src/ui.tsx`): vùng an toàn, cỡ watermark, nhãn góc và vị trí phụ đề.
+- **Lớp cánh hoa rơi** (2026-12-01): mọi bản render YouTube và TikTok, cả hai đường render. Khoảng 20 cánh trắng pha cam ở đầu cánh, dài 26–52 px, bóng đổ nhẹ, làm mờ Gaussian sigma 2,5, vừa rơi vừa trôi sang phải, xoay và lật chậm. Phủ toàn khung (cả footage lẫn nền kem), nằm dưới logo và nhãn "Phần n/N". `dim` không áp lên cánh hoa. Ảnh bìa không có. File lặp liền mạch 40 giây, một cho mỗi hướng khung; đổi hình dáng hoặc mật độ thì sửa `scripts/make-petals.mjs`, chạy lại và commit file mới.
 
 ## Phụ đề
 
@@ -83,9 +86,10 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 
 ## Ảnh bìa
 
-- Chữ bìa trùng nguyên văn hook của tiêu đề; nhãn dưới chữ là "Audio Full"; một bìa mỗi tập, không A/B test (2026-11-27).
+- **Một truyện một tên** (2026-12-01): tên truyện là hook của tiêu đề, dùng giống hệt nhau cho tiêu đề YouTube, chữ bìa YouTube, chữ bìa và caption của mọi phần TikTok. Các phần TikTok chỉ khác nhãn "Phần n/N"; không đặt tên hay hook riêng cho từng phần. Chữ cả hai loại bìa lấy từ một trường `thumbText`; `*cụm*` và `|` chỉ đổi màu và ngắt dòng, không đổi chữ. `status` so từng chữ với tiêu đề trong `dang-bai.md` (bỏ qua hoa/thường, dấu câu, `*`, `|`).
+- Nhãn dưới chữ bìa YouTube là "Audio Full"; một bìa mỗi tập, không A/B test (2026-11-27).
 - Mẫu cố định cho mọi tập (2026-11-20): nền kem có hình vẽ mờ (vòng, chấm, nốt nhạc, tai nghe); cột chữ bên trái (~50%) gồm logo kênh trên cùng, hook in hoa font Paytone One một màu nâu đậm (chỉ từ khóa `*...*` đổi đỏ quýt), nhãn phụ, nút đỏ "SUBSCRIBE" có ngón tay bấm; ảnh nhân vật người châu Á trong khung tròn lớn phủ kín mép phải, trên, dưới (~43% bề ngang, nhỏ hơn cột chữ), viền cọ khô cam phía trái khung; hai dải cọ cam nhạt nằm ngang ở mép trên và dưới. Dải cọ ngang là mảng thon dần khoét sọc lông cọ bằng nhiễu kéo dài ngang, hai đầu khô xơ; viền khung tròn vẽ kiểu sợi lông cọ; không dùng hình đặc mép đều hay sợi nét đứt đều. Chi tiết và quy trình chọn ảnh: `dang-bai.md` mục 2.
-- Bìa TikTok cùng mẫu ở khung dọc: logo, nút đỏ "PHẦN n/N", hook phần ở nửa trên; ảnh trong vòm tròn phủ kín phần dưới (đỉnh y ~1.090), viền cọ dọc đỉnh vòm; chữ trong dải 3:4 giữa khung (`dang-bai.md` mục 5).
+- Bìa TikTok cùng mẫu ở khung dọc: logo, nút đỏ "PHẦN n/N", tên truyện ở nửa trên; ảnh trong vòm tròn phủ kín phần dưới (đỉnh y ~1.090), viền cọ dọc đỉnh vòm; chữ trong dải 3:4 giữa khung (`dang-bai.md` mục 4).
 - Ảnh bìa là ảnh nhân vật (cặp đôi hoặc nữ chính) chụp giữa hành động hoặc cảm xúc; không dùng khung cắt từ footage.
 
 ## Giọng
@@ -133,3 +137,5 @@ Thiết lập đang áp dụng cho mọi tập. Đọc trước khi sửa `src/`
 - 2026-12-01: bản YouTube bo góc ô video, bán kính 28 px.
 - 2026-12-01: không dùng footage ASMR ăn theo âm thanh (slime, xà phòng, đất nặn, đá pha lê).
 - 2026-12-01: tag footage được ghép nhiều video nguồn cùng loại, đoạn khoảng 10 phút, mỗi tập mở đầu bằng một đoạn khác.
+- 2026-12-01: thêm lớp cánh hoa rơi làm mờ nhẹ trên mọi video YouTube và TikTok; ảnh bìa giữ nguyên.
+- 2026-12-01: một truyện một tên cho tiêu đề YouTube, bìa YouTube, bìa và caption mọi phần TikTok; bỏ hook riêng từng phần (`parts[].hook`). Áp cho tc021–tc061, ts021–ts040 và tập mới; 40 tập đã đăng giữ bìa cũ.

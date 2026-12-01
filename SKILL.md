@@ -14,8 +14,9 @@ Mỗi truyện thành **một video dài khung ngang** cho YouTube và **nhiều
 | Khung | Ngang 1920×1080, 30 fps, H.264; clip ngang trong ô 1600×900 chính giữa, viền nền kem (hai bên 160 px, trên dưới 90 px); clip dọc, vuông cao đủ khung, nằm giữa, nền kem hai bên | Dọc 1080×1920, 30 fps, H.264 |
 | Độ dài | 25–60 phút ≈ 7.300–17.400 chữ (~290 chữ/phút ở tốc độ 1,2), lệch nhẹ hai đầu được; độ dài theo truyện, không phải chỉ tiêu (2026-11-21); truyện nguồn có base ≥ 15 phút | Chỉ đăng 50–60% truyện, mặc định **3 phần** (mỗi phần 1–2 chương, ~5–9 phút), dừng ở chỗ treo trước cao trào (2026-11-21) |
 | Cấu trúc | 8–12 chương, mỗi chương 900–1.400 chữ | Mở bằng hook chương, kết bằng cliffhanger; phần cuối kết bằng cú treo mạnh, dẫn về YouTube |
+| Tên truyện | Một tên mỗi truyện (hook của tiêu đề), trùng chữ bìa (2026-12-01) | Cùng tên đó trên bìa và caption mọi phần; chỉ khác nhãn "Phần n/N" |
 | Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), logo ở góc trái trên khung nền; không thẻ chữ | Watermark logo, nhãn "Phần n/N"; không thẻ chữ |
-| Ảnh bìa | 1280×720 render từ Remotion: nền kem, logo + hook + nút Subscribe bên trái, ảnh nhân vật khung tròn bên phải (`dang-bai.md` mục 2) | 1080×1920 mỗi phần, cùng mẫu: logo, nút "PHẦN n/N", hook phần ở trên, ảnh tròn ở dưới (`dang-bai.md` mục 5) |
+| Ảnh bìa | 1280×720 render từ Remotion: nền kem, logo + hook + nút Subscribe bên trái, ảnh nhân vật khung tròn bên phải (`dang-bai.md` mục 2) | 1080×1920 mỗi phần, cùng mẫu: logo, nút "PHẦN n/N", tên truyện ở trên, ảnh tròn ở dưới (`dang-bai.md` mục 4) |
 
 Bảng này tóm tắt định dạng; thông số hình, độ tối, footage, giọng lấy theo `references/edit-yeu-cau.md`; độ dài, nhịp và cấu trúc chương lấy theo `references/truyen.md` và `references/van-phong.md`.
 
@@ -38,7 +39,7 @@ Khi người dùng nói "làm truyện số N", "tiếp tục tập X", "tập n
 | 4 | Soát TTS và đọc lướt | 4A báo cáo `normalize-vi.mjs` sạch; 4B báo cáo `soat-doc.mjs` và một lượt đọc lướt bắt lỗi ngớ ngẩn (sửa trực tiếp `chNN.tts.txt`) | Hết chữ số, ngoặc, câu dài; đã đọc lướt hết các chương, không còn lỗi ngớ ngẩn (lẫn tên, sai số, mâu thuẫn rõ, chính tả), `tap.md` ghi nhật ký | — | `san-xuat.md` 1 |
 | 5 | Giọng đọc | `episodes/<thể-loại>/<mã>-*/audio/chNN.mp3` | Mỗi chương một file, cùng giọng và tốc độ; đã nghe thử chương 1 | Dịch vụ, giọng, tốc độ | `san-xuat.md` 2 |
 | 6 | Footage | `public/footage/<tag>/<tag>-NN.mp4`, `sources.txt`, `manifest.json` (kho riêng từng máy, ngoài git) | Tag có trên máy, tổng thời lượng sau tốc độ ≥ độ dài tập, đã chuẩn hóa; clip tải mới lấy từ Bilibili bằng `yt-dlp` | Chủ đề, duyệt danh sách clip trước khi tải | `edit-yeu-cau.md`, `san-xuat.md` 4 |
-| 7 | Dựng, render | `episode.json`; `out/` trong thư mục tập | `status` sạch (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720 và chữ bìa trùng hook tiêu đề), đã xem lướt đầu và cuối | Ảnh nhân vật và chữ ảnh bìa (duyệt danh sách ảnh trước khi tải), có teaser không | `edit-yeu-cau.md`, `san-xuat.md` 5 |
+| 7 | Dựng, render | `episode.json`; `out/` trong thư mục tập | `status` sạch (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720 và chữ bìa trùng tên truyện trong tiêu đề), đã xem lướt đầu và cuối | Ảnh nhân vật và chữ ảnh bìa (duyệt danh sách ảnh trước khi tải), có teaser không | `edit-yeu-cau.md`, `san-xuat.md` 5 |
 
 - Bước 6 làm song song với 3–5 được.
 - Truyện trong kho có hai dạng: bản dịch sát (lô L01) hoặc khung tiếng Việt + nguyên văn tiếng Trung (từ lô L02). Mỗi truyện có base ≥ 15 phút. Ở bước 2 gom thành 8–12 chương; độ dài theo sức của truyện: còn đất sáng tạo thì cứ viết thêm cảnh, vòng, twist; không thấy chỗ mở hợp lý thì để 25–30 phút, không cố kéo; truyện dài thì cắt cảnh phụ. Tự do đổi cảnh, thêm twist, sửa kết nếu hay hơn. Không ghép hai truyện khác nhân vật vào một tập.
@@ -66,6 +67,7 @@ npx remotion studio src/index.ts                     # 7: xem trước
 node scripts/render-episode.mjs tc005 [--only=youtube|tiktok|clips|cover|thumb] [--parts=1,3] [--engine=ffmpeg|remotion] [--out=dir]   # youtube ngang, tiktok dọc + bìa phần (clips: không bìa), thumb; mặc định ffmpeg (~5 lần thời gian thực), remotion khi bật phụ đề
 node scripts/status.mjs [tc005]                       # bước hiện tại của tập + kiểm tra audio/tiêu đề/bìa (không tham số: mọi tập)
 node scripts/stories.mjs [--todo|--doing|--done] [--genre=tc]   # kho truyện: chưa/đang/đã làm, tính từ file thật
+node scripts/make-petals.mjs                         # tạo lại lớp cánh hoa rơi (public/brand/petals-*.webm), chỉ khi đổi hiệu ứng
 npm run typecheck                                    # kiểm kiểu code
 ```
 

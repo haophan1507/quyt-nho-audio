@@ -149,12 +149,15 @@ export function status(arg) {
     if ([...hook].length > 78) missing7.push(`hook ${[...hook].length} ký tự (tối đa 78)`);
   }
   const lengthNote = audioDur && audioDur < 25 * 60 ? `dài ${mmss(audioDur)}, dưới chuẩn 25 phút` : '';
-  // Chuẩn 2026-11-27: chữ bìa trùng hook tiêu đề. Chỉ cảnh báo (không chặn render) vì tập cũ có bìa làm trước chuẩn.
-  const norm = (s) => s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  const hookN = title ? norm(title.split('|')[0]) : '', coverN = ep?.thumbText ? norm(ep.thumbText) : '';
-  const coverNote = hookN && coverN && !hookN.includes(coverN) && !coverN.includes(hookN) ? 'bìa chưa trùng hook tiêu đề (chuẩn 2026-11-27)' : '';
-  const detail7 = [missing7.length ? `thiếu: ${missing7.join(', ')}` : '', lengthNote, coverNote].filter(Boolean).join('; ');
-  step('Dựng, render', missing7.length === 0 ? 'done' : ep || tiktoks || audioBuilt ? 'partial' : 'todo', detail7);
+  // Một truyện một tên (2026-12-01): thumbText (bìa YouTube và mọi bìa TikTok) trùng từng chữ hook tiêu đề.
+  // Tập đã đăng giữ bìa làm trước chuẩn: chỉ ghi chú, không tính là chưa xong.
+  const norm = (s) => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const hookN = title ? norm(title.split('|')[0]) : '', coverN = norm(ep?.thumbText ?? '');
+  const mismatch = hookN && coverN && hookN !== coverN ? 'chữ bìa (thumbText) lệch tên truyện trong tiêu đề dang-bai.md' : '';
+  const error = mismatch && !posted ? `LỖI: ${mismatch}` : '';
+  const note = mismatch && posted ? `${mismatch} (tập đã đăng)` : '';
+  const detail7 = [error, missing7.length ? `thiếu: ${missing7.join(', ')}` : '', lengthNote, note].filter(Boolean).join('; ');
+  step('Dựng, render', missing7.length === 0 && !error ? 'done' : ep || tiktoks || audioBuilt ? 'partial' : 'todo', detail7);
 
   const next = steps.find((s) => s.state !== 'done');
   return {id: E.id, name: E.name, current: next ? next.n : null, currentName: next?.name ?? 'đã xong cả 7 bước', posted: /đã đăng YouTube/.test(tap ?? ''), steps};

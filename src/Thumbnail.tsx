@@ -1,6 +1,7 @@
-// Ảnh bìa. Quy tắc nội dung và cách chọn ảnh: references/dang-bai.md mục 2 (YouTube) và mục 5 (TikTok).
+// Ảnh bìa. Quy tắc nội dung và cách chọn ảnh: references/dang-bai.md mục 2 (YouTube) và mục 4 (TikTok).
+// Cả hai bìa vẽ cùng một chữ: thumbText (tên truyện). Các phần TikTok chỉ khác nhãn "PHẦN n/N".
 //   Thumbnail   1280×720: nền kem; cột trái logo kênh, hook in hoa, nút Subscribe; ảnh nhân vật trong khung tròn (~42% bề ngang) tràn mép phải.
-//   TikTokCover 1080×1920: cùng mẫu khung dọc: logo, nhãn "PHẦN n/N", hook phần ở trên; ảnh trong vòm tròn phủ kín phần dưới.
+//   TikTokCover 1080×1920: cùng mẫu khung dọc: logo, nhãn "PHẦN n/N", tên truyện ở trên; ảnh trong vòm tròn phủ kín phần dưới.
 import {AbsoluteFill, Img, random, staticFile} from 'remotion';
 import {loadFont} from '@remotion/google-fonts/PaytoneOne';
 import {brand} from './brand';
@@ -336,7 +337,6 @@ export const Thumbnail = (p: EpisodeProps) => {
 export const TikTokCover = (p: EpisodeProps) => {
   const W = 1080, H = 1920;
   const cx = 540, cy = 1990, r = 900;          // khung tròn lớn dạng vòm: đỉnh y = 1090, phủ kín mép trái, phải, dưới
-  const part = p.parts[Math.max(1, p.part) - 1];
   const avoid = (x: number, y: number) => Math.hypot(x - cx, y - cy) < r + 80 || (x > 60 && x < 1020 && y > 220 && y < 1040);
   return (
     <AbsoluteFill>
@@ -348,7 +348,7 @@ export const TikTokCover = (p: EpisodeProps) => {
         anchor={{face: p.coverFace ?? p.thumbFace, zoom: p.coverZoom ?? 0.72, at: [540 - (cx - r), 1350 - (cy - r)]}} />
       <Logo cx={W / 2} top={240} h={200} />
       <RedButton label={brand.partLabel(Math.max(1, p.part), p.parts.length)} cx={W / 2} top={462} h={84} hand={false} />
-      <Hook text={part.hook} box={{left: 70, width: W - 140, top: 575, height: 470}} maxFont={130} />
+      <Hook text={p.thumbText} box={{left: 70, width: W - 140, top: 575, height: 470}} maxFont={130} />
     </AbsoluteFill>
   );
 };

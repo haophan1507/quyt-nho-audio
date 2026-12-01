@@ -48,7 +48,7 @@ const defaults: EpisodeProps = {
   title: 'Tiêu đề tập',
   audioSrc: 'xx000/audio.mp3', captionsSrc: '', footageTag: 'craft',
   dim: 0.15,
-  chapters: [{title: 'Chương 1', startSec: 0}], parts: [{chapters: [1], hook: 'Hook phần 1'}],
+  chapters: [{title: 'Chương 1', startSec: 0}], parts: [{chapters: [1]}],
   thumbText: 'Tiêu đề bìa', thumbBg: 'xx000/thumb-bg.jpg',
   part: 0, introSec: 0, audioSec: 0, footage: [], captions: [],
 };

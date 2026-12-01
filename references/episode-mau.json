@@ -16,9 +16,9 @@
     {"title": "Tên chương 2"}
   ],
   "parts": [
-    {"chapters": [1, 2], "hook": "Hook của Phần 1"}
+    {"chapters": [1, 2]}
   ],
-  "thumbText": "Trùng hook của tiêu đề, *cụm nhấn* tô đỏ",
+  "thumbText": "Trùng hook của tiêu đề (tên truyện), *cụm nhấn* tô đỏ",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

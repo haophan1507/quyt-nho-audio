@@ -1,4 +1,4 @@
-// Đường render nhanh: ffmpeg ghép footage + lớp tối + lớp phủ PNG (logo, nhãn) + audio, không qua Chrome.
+// Đường render nhanh: ffmpeg ghép footage + lớp tối + lớp cánh hoa + lớp phủ PNG (logo, nhãn) + audio, không qua Chrome.
 // Cho cùng kết quả với composition Episode/Clip khi phụ đề tắt (src/Story.tsx, src/FootageTrack.tsx):
 // kế hoạch footage lấy từ src/footagePlan.ts (cùng file với FootageTrack) nên hai đường không lệch nhau.
 import fs from 'node:fs';
@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import {spawn, spawnSync} from 'node:child_process';
 import {ROOT, FOOTAGE} from './paths.mjs';
-import {FADE_SEC, FPS, VIDEO_RADIUS, planFootage, videoBox} from '../../src/footagePlan.ts';
+import {FADE_SEC, FPS, VIDEO_RADIUS, petalsSrc, planFootage, videoBox} from '../../src/footagePlan.ts';
 
 export {FPS};
 
@@ -97,29 +97,23 @@ export async function renderFfmpeg({props, startSec, endSec, overlayPng, backdro
   for (const s of segs) args.push('-ss', (s.skip + s.seek * s.speed).toFixed(3), '-t', (s.len * s.speed).toFixed(3), '-i', path.join(ROOT, 'public', s.src));
   // Clip không lấp đầy cả khung (nằm trong ô giữa, hoặc contain) cần nền kem phía sau
   const needsBackdrop = (s) => s.fit !== 'cover' || s.area.width !== W || s.area.height !== H;
-  // Khung ngang: logo nằm trọn trên nền kem, ngoài mọi ô footage (videoBox, placeFor, LANDSCAPE trong src/ui.tsx), nên vẽ
-  // sẵn vào ảnh nền một lần thay vì chồng lên từng khung: đoạn có hai clip render từ 3,7 lên 6,6 lần thời gian thực
-  // (2026-12-01). Lớp phủ nào đè lên footage thì phải chồng theo từng khung như khung dọc.
-  const bake = !portrait && segs.every(needsBackdrop);
   fs.mkdirSync(tmpDir, {recursive: true});
-  let backdrop = backdropPng;
-  if (bake) {
-    backdrop = path.join(tmpDir, `${path.basename(output)}.backdrop.png`);
-    const r = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', backdropPng, '-i', overlayPng,
-      '-filter_complex', 'overlay=0:0:format=auto', '-frames:v', '1', '-update', '1', backdrop], {encoding: 'utf8'});
-    if (r.status !== 0) throw new Error(`ffmpeg không ghép được logo vào nền:\n${r.stderr}`);
-  } else args.push('-loop', '1', '-i', overlayPng);
+  const backdrop = backdropPng;
+  args.push('-i', overlayPng);
   args.push('-ss', startSec.toFixed(3), '-i', path.join(ROOT, 'public', props.audioSrc));
-  const ov = segs.length, au = bake ? segs.length : segs.length + 1, bdBase = au + 1;
+  const ov = segs.length, au = segs.length + 1, bdBase = au + 1;
   // Mỗi clip cần nền có một đầu vào nền riêng, dài bằng clip. Không dùng một đầu vào + split: các nhánh của clip chưa tới lượt
   // chất khung nền vào bộ nhớ (~90 MB/giây ở 1920×1080), render tràn RAM ở ~100 giây (tc002, tc004, tc008, 2026-11-23).
   for (const s of segs) if (needsBackdrop(s)) args.push('-framerate', String(FPS), '-i', backdrop);
 
   // Bo góc ô video (khung ngang): dán lại 4 mảnh góc cắt từ chính ảnh nền lên trên footage. Mảnh nhỏ, giải mã một lần,
   // rẻ hơn nhiều so với mặt nạ toàn khung. Chỗ không có footage thì mảnh trùng khít nền nên không thấy.
-  const corners = bake;
+  const corners = !portrait && segs.every(needsBackdrop);
   const cornerIn = bdBase + segs.filter(needsBackdrop).length;
   if (corners) args.push('-i', backdrop);
+  // Lớp cánh hoa rơi lặp liền mạch (scripts/make-petals.mjs). Phải giải mã bằng libvpx-vp9: bộ giải mã vp9 mặc định bỏ kênh trong suốt.
+  const petalsIn = cornerIn + (corners ? 1 : 0);
+  args.push('-stream_loop', '-1', '-c:v', 'libvpx-vp9', '-i', path.join(ROOT, 'public', petalsSrc(portrait)));
 
   // Lớp tối chỉ phủ footage (không phủ nền kem): nhân RGB với k = 1 - dim; trong YUV là co Y về 16 và U, V về 128 cùng hệ số.
   // (drawbox có alpha làm mất màu gần hết, không dùng.)
@@ -168,7 +162,14 @@ export async function renderFfmpeg({props, startSec, endSec, overlayPng, backdro
       cur = next;
     });
   }
-  f.push(bake ? `[bg]format=yuv420p[v]` : `[bg][${ov}:v]overlay=0:0:shortest=1:format=auto,format=yuv420p[v]`);
+  // Thứ tự lớp như src/Story.tsx: footage, cánh hoa, logo
+  f.push(`[${petalsIn}:v]setpts=N/(${FPS}*TB)[fx]`);
+  f.push(`[bg][fx]overlay=0:0:shortest=1:format=yuv420[petals]`);
+  // Lớp phủ giải mã một lần rồi lặp lại. Khung ngang chỉ chồng mảnh góc trái trên chứa logo (LANDSCAPE trong src/ui.tsx):
+  // chồng cả khung mỗi khung hình làm render chậm đi nhiều.
+  const logoCrop = portrait ? '' : 'crop=320:200:0:0,';
+  f.push(`[${ov}:v]format=rgba,${logoCrop}loop=loop=-1:size=1,setpts=N/(${FPS}*TB)[ovl]`);
+  f.push(`[petals][ovl]overlay=0:0:shortest=1:format=auto,format=yuv420p[v]`);
   f.push(`[${au}:a]atrim=duration=${(endSec - startSec).toFixed(3)},apad=whole_dur=${outSec.toFixed(3)}[a]`);
   const script = path.join(tmpDir, `${path.basename(output)}.filter.txt`); // tránh giới hạn độ dài dòng lệnh Windows
   fs.writeFileSync(script, f.join(';\n'));

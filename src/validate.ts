@@ -32,7 +32,6 @@ export const validateEpisode = (p: Record<string, any>, opts: {needThumb?: boole
       const okRange = Array.isArray(c) && c.length >= 1 && c.length <= 2 && c.every((x: unknown) => Number.isInteger(x) && (x as number) >= 1 && (x as number) <= n);
       if (!okRange) e.push(`parts[${i}].chapters phải là [đầu] hoặc [đầu, cuối], số chương từ 1 đến ${n}`);
       else if (c.length === 2 && c[0] > c[1]) e.push(`parts[${i}].chapters: chương đầu lớn hơn chương cuối`);
-      if (!filled(part?.hook)) e.push(`parts[${i}].hook đang trống`);
     });
     if (p.part != null && !(Number.isInteger(p.part) && p.part >= 0 && p.part <= p.parts.length)) e.push(`"part" phải từ 0 đến ${p.parts.length}`);
   }

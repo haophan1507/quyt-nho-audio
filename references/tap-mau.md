@@ -14,14 +14,14 @@
 | Thể loại | |
 | Điểm: hook / twist / độ dài / dễ nghe / hợp gu (≥ 15/25) | |
 | Hook cả truyện (một câu) | |
-| Tiêu đề YouTube (một câu) | |
+| Tên truyện = hook tiêu đề YouTube (một câu, dùng cho mọi bìa và caption) | |
 | Nhân vật: tên → cách gọi cố định | |
 | Bối cảnh | |
 | Độ dài: số chương, phút; cách đủ độ dài | |
 | Chia phần TikTok | |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
-| Ảnh bìa: ảnh nhân vật (link nguồn); chữ trùng tiêu đề | |
+| Ảnh bìa: ảnh nhân vật (link nguồn); chữ trùng tên truyện | |
 | Teaser TikTok 60–90 giây | |
 
 ## Tiến độ

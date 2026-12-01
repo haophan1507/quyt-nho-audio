@@ -16,6 +16,11 @@ export const videoBox = (width: number, height: number) =>
 // Bán kính bo góc ô video ở khung ngang. Chỉ bo clip phủ kín ô; clip hiện trọn (dọc, vuông, 4:3) giữ góc vuông.
 export const VIDEO_RADIUS = 28; // số chẵn để mảnh góc hợp yuv420p
 
+// Lớp cánh hoa rơi phủ toàn khung, dưới logo (references/edit-yeu-cau.md). File lặp liền mạch trong public/,
+// tạo bằng scripts/make-petals.mjs.
+export const PETALS_SEC = 40;
+export const petalsSrc = (portrait: boolean) => `brand/petals-${portrait ? 'portrait' : 'landscape'}.webm`;
+
 export type Rect = {left: number; top: number; width: number; height: number};
 
 export type PlannedClip = {
