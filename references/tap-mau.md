@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | |
 | Bối cảnh | |
 | Độ dài: số chương, phút; cách đủ độ dài | |
-| Chia phần TikTok | |
+| Điểm cắt TikTok (1 video, ~50% truyện, chương cuối + cú treo) | |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
 | Ảnh bìa: ảnh nhân vật (link nguồn); chữ trùng tên truyện | |

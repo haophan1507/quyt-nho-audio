@@ -165,7 +165,7 @@ Vùng crop: bỏ góc logo, chữ chìm, phụ đề; clip có chữ nằm giữ
 | `captionsSrc` | `""` = tắt phụ đề; `<mã>/captions.json` khi bật |
 | `footageTag`, `dim` | Tag footage (footage chạy liền từng clip, xem `edit-yeu-cau.md`), độ tối nền |
 | `chapters[].title` | Tên chương (thành timestamp YouTube). `startSec` do script điền |
-| `parts[]` | `{"chapters": [đầu, cuối]}` theo bảng chia phần trong `outline.md` |
+| `parts[]` | `{"chapters": [đầu, cuối]}`, đúng một phần (video TikTok duy nhất) theo bảng điểm cắt trong `outline.md` |
 | `thumbText`, `thumbBg`, `thumbFace`, `thumbFocus`, `thumbTag` | Ảnh bìa: chữ trùng hook tiêu đề, dùng cho bìa YouTube và mọi bìa phần TikTok (`*cụm*` tô màu nhấn, `\|` ngắt dòng khi cần), ảnh nhân vật `<mã>/thumb-bg.jpg` (tạo bằng `prep-thumb`; `coverBg` khi bìa TikTok cần ảnh riêng), khung ảnh, nhãn "Audio Full" |
 | `introSec` | Do `build-audio` điền |
 | `intro` | `true` = chèn `channel/intro.mp3` trước chương 1 (mặc định không chào ở giây 0) |
@@ -181,7 +181,7 @@ node scripts/render-episode.mjs tc005     # youtube.mp4, tiktok-NN.mp4, thumb.pn
 | Đầu ra | Composition | Khung |
 |---|---|---|
 | `out/youtube.mp4` | `Episode` | Ngang 1920×1080; clip ngang trong ô 1600×900 chính giữa, viền nền kem, clip dọc giữa khung cao đủ 1080; logo góc trái trên |
-| `out/tiktok-NN.mp4` | `Clip` | Dọc 1080×1920; watermark logo + nhãn "Phần n/N"; không câu chào |
+| `out/tiktok-NN.mp4` | `Clip` | Dọc 1080×1920; watermark logo (nhãn "Phần n/N" chỉ khi tập có ≥ 2 phần); không câu chào |
 | `out/tiktok-NN-cover.png` | `TikTokCover` | 1080×1920; bìa phần (`--only=cover` để render riêng) |
 | `out/thumb.png` | `Thumbnail` | 1280×720 |
 

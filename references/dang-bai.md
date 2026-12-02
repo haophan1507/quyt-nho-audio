@@ -150,22 +150,22 @@ Công thức cho mọi tập (chuẩn từ 2026-11-24). Ghi vào `dang-bai.md` t
 
 ## 4. TikTok
 
-**Bìa từng phần** (`tiktok-NN-cover.png`, 1080×1920, composition `TikTokCover`): cùng mẫu với bìa YouTube (mục 2) ở khung dọc: nền kem có hình vẽ mờ; từ trên xuống: dải cọ cam, logo kênh cao 210 px, nút đỏ "PHẦN n/N" (thay nút Subscribe), tên truyện (y 575–1.045, cỡ tối đa 130 px); ảnh trong vòm tròn (đường kính 1.800 px, tâm (540, 1.990)) đỉnh ở y = 1.090, phủ kín phần dưới tới mép trái, phải, dưới; viền cọ khô dọc đỉnh vòm (chữ lấy từ `thumbText`, trùng bìa YouTube). Mọi phần cùng ảnh, cùng chữ, chỉ đổi số phần, để lưới hồ sơ thành một bộ.
+**Bìa TikTok** (`tiktok-NN-cover.png`, 1080×1920, composition `TikTokCover`): cùng mẫu với bìa YouTube (mục 2) ở khung dọc: nền kem có hình vẽ mờ; từ trên xuống: dải cọ cam, logo kênh cao 210 px, nút đỏ "PHẦN n/N" (chỉ khi tập có ≥ 2 phần; một video thì bỏ nút, 2026-12-02), tên truyện (y 575–1.045, cỡ tối đa 130 px); ảnh trong vòm tròn (đường kính 1.800 px, tâm (540, 1.990)) đỉnh ở y = 1.090, phủ kín phần dưới tới mép trái, phải, dưới; viền cọ khô dọc đỉnh vòm (chữ lấy từ `thumbText`, trùng bìa YouTube). Mọi phần cùng ảnh, cùng chữ, chỉ đổi số phần, để lưới hồ sơ thành một bộ.
 - Chữ nằm trong dải giữa y ~240–1.680: lưới hồ sơ cắt bìa còn khoảng 3:4 (ước đoán, kiểm lại sau tập đầu). Khung ảnh dọc chỉnh bằng `coverFocus` (mặc định theo `thumbFocus`).
 - Render cùng các phần TikTok, hoặc riêng: `node scripts/render-episode.mjs <mã> --only=cover [--parts=1,3]`.
 - Khi đăng: tải ảnh lên làm bìa tùy chỉnh. Nếu nơi đăng chỉ cho chọn khung từ video, chọn khung đầu (chưa kiểm chứng tùy chọn tải ảnh trên từng phiên bản app).
 
 ```
-<tên truyện> (Phần n/N)
+<tên truyện> | Quýt Nhỏ Audio <số>
 #truyenaudio #truyenngan #quytnhoaudio #<thể loại> #<motif> #xuhuong
 Nghe trọn truyện trên YouTube: <Tên kênh>
 ```
 
-- Câu đầu caption là tên truyện, chép từ tiêu đề YouTube (bỏ đuôi ` | Quýt Nhỏ Audio <số>`). Caption các phần giống hệt nhau, chỉ khác "Phần n/N"; 6 hashtag: 4 hashtag cụ thể cộng hashtag kênh `#quytnhoaudio` và `#xuhuong` (cả hai bắt buộc, 2026-12-01); không dồn thêm #fyp #viral.
+- Câu đầu caption là tên truyện, chép từ tiêu đề YouTube (bỏ đuôi ` | Quýt Nhỏ Audio <số>`). Tập cũ nhiều phần thì caption chỉ khác "(Phần n/N)"; 6 hashtag: 4 hashtag cụ thể cộng hashtag kênh `#quytnhoaudio` và `#xuhuong` (cả hai bắt buộc, 2026-12-01); không dồn thêm #fyp #viral.
 - Dòng dẫn về YouTube nêu lý do cụ thể; mỗi phần **một** lời kêu gọi. Link YouTube để ở bio.
 - Dùng audio gốc (giọng kể), không gắn nhạc trend.
-- TikTok chỉ có 3 phần (~50–60% truyện, dừng ở cú treo gây tò mò; chuẩn ở `edit-yeu-cau.md` mục Khung hình). Phần 3 là lời mời sang YouTube: bình luận ghim nêu đúng điều người xem đang tò mò (ví dụ "Đoạn camera quay được gì?").
-- Đăng theo thứ tự, mỗi ngày một phần hoặc cách vài giờ; ghim bình luận dẫn tới phần tiếp; gom playlist nếu có.
+- TikTok chỉ có một video (~50% truyện, dừng ở cú treo gây tò mò; chuẩn ở `edit-yeu-cau.md` mục Khung hình), là lời mời sang YouTube: bình luận ghim nêu đúng điều người xem đang tò mò (ví dụ "Đoạn camera quay được gì?").
+- Mỗi truyện một video, đăng cùng giờ với tập YouTube hoặc ngay sau đó; ghim bình luận dẫn về YouTube.
 - Phần dài hơn 1 phút mới đủ điều kiện Creator Rewards (kiểm tra điều kiện hiện hành). Phần dưới 3 phút đăng lại được làm YouTube Shorts.
 - Khai báo AI của TikTok: kiểm tra mục khai báo trước khi đăng (chưa kiểm chứng).
 
@@ -186,7 +186,7 @@ Kênh nhỏ cùng thể loại đăng gần mỗi ngày, kênh lớn 2–5 ngày
 - [ ] Bìa qua checklist mục 2, chữ trùng hook tiêu đề (cả bìa YouTube lẫn bìa các phần TikTok), nhãn "Audio Full".
 - [ ] Mô tả riêng cho tập, không kèm mốc chương, 3–5 hashtag cuối.
 - [ ] Mục "AI use" trong Studio đúng với nội dung.
-- [ ] Lịch đăng TikTok các phần và ghim bình luận dẫn về YouTube.
+- [ ] Lịch đăng video TikTok và ghim bình luận dẫn về YouTube.
 
 ## 8. Đo và sửa
 

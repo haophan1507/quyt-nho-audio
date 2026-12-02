@@ -7,16 +7,16 @@ Giọng kể dài chạy trên nền footage dễ xem, dựng bằng Remotion. N
 - **Tên kênh và chữ cố định**: một nơi duy nhất là `channel/channel.json` (`name`, câu chào `introText`, nhãn `partLabel` `chapterLabel`, màu nhấn `accent`, `voice.speed` của câu chào). Mọi chỗ ghi `<Tên kênh>` trong hướng dẫn lấy `name`. Đổi tên hoặc câu chào: sửa file đó, chạy `node scripts/gen-voice.mjs channel` (tự nhận ra chữ đổi), rồi `build-audio` lại từng tập (`references/san-xuat.md` mục 3).
 - Giọng đọc và footage chọn riêng cho từng tập: giọng ghi ở `voice` trong `episode.json` (nguồn chính để gen lại y hệt), cả hai tóm tắt trong `tap.md`. Thiết lập hình và giọng đang dùng nằm ở `references/edit-yeu-cau.md`.
 
-Mỗi truyện thành **một video dài khung ngang** cho YouTube và **nhiều phần khung dọc** cho TikTok, render riêng từ cùng audio và mốc chương. **Chương** là đơn vị chung: viết, gen giọng, timestamp YouTube và phần TikTok đều theo chương.
+Mỗi truyện thành **một video dài khung ngang** cho YouTube và **một video khung dọc** cho TikTok, render riêng từ cùng audio và mốc chương. **Chương** là đơn vị chung: viết, gen giọng, timestamp YouTube và phần TikTok đều theo chương.
 
 | | YouTube (bản dài) | TikTok (theo chương) |
 |---|---|---|
 | Khung | Ngang 1920×1080, 30 fps, H.264; clip ngang trong ô 1600×900 chính giữa, viền nền kem (hai bên 160 px, trên dưới 90 px); clip dọc, vuông cao đủ khung, nằm giữa, nền kem hai bên | Dọc 1080×1920, 30 fps, H.264 |
-| Độ dài | 25–60 phút ≈ 7.300–17.400 chữ (~290 chữ/phút ở tốc độ 1,2), lệch nhẹ hai đầu được; độ dài theo truyện, không phải chỉ tiêu (2026-11-21); truyện nguồn có base ≥ 15 phút | Chỉ đăng 50–60% truyện, mặc định **3 phần** (mỗi phần 1–2 chương, ~5–9 phút), dừng ở chỗ treo trước cao trào (2026-11-21) |
-| Cấu trúc | 8–12 chương, mỗi chương 900–1.400 chữ | Mở bằng hook chương, kết bằng cliffhanger; phần cuối kết bằng cú treo mạnh, dẫn về YouTube |
-| Tên truyện | Một tên mỗi truyện (hook của tiêu đề), trùng chữ bìa (2026-12-01) | Cùng tên đó trên bìa và caption mọi phần; chỉ khác nhãn "Phần n/N" |
-| Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), logo ở góc trái trên khung nền; không thẻ chữ | Watermark logo, nhãn "Phần n/N"; không thẻ chữ |
-| Ảnh bìa | 1280×720 render từ Remotion: nền kem, logo + hook + nút Subscribe bên trái, ảnh nhân vật khung tròn bên phải (`dang-bai.md` mục 2) | 1080×1920 mỗi phần, cùng mẫu: logo, nút "PHẦN n/N", tên truyện ở trên, ảnh tròn ở dưới (`dang-bai.md` mục 4) |
+| Độ dài | 25–60 phút ≈ 7.300–17.400 chữ (~290 chữ/phút ở tốc độ 1,2), lệch nhẹ hai đầu được; độ dài theo truyện, không phải chỉ tiêu (2026-11-21); truyện nguồn có base ≥ 15 phút | **Một video mỗi truyện**, khoảng 50% truyện (thường 15–20 phút), dừng ở cú treo trước cao trào (2026-12-02) |
+| Cấu trúc | 8–12 chương, mỗi chương 900–1.400 chữ | Mở bằng hook cả truyện, kết bằng cú treo mạnh nhất quanh 50%, dẫn về YouTube |
+| Tên truyện | Một tên mỗi truyện (hook của tiêu đề), trùng chữ bìa (2026-12-01) | Cùng tên đó trên bìa và caption; không nhãn phần |
+| Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), logo ở góc trái trên khung nền; không thẻ chữ | Watermark logo; không nhãn, không thẻ chữ |
+| Ảnh bìa | 1280×720 render từ Remotion: nền kem, logo + hook + nút Subscribe bên trái, ảnh nhân vật khung tròn bên phải (`dang-bai.md` mục 2) | 1080×1920, cùng mẫu: logo, tên truyện ở trên, ảnh tròn ở dưới, không nút "PHẦN" (`dang-bai.md` mục 4) |
 
 Bảng này tóm tắt định dạng; thông số hình, độ tối, footage, giọng lấy theo `references/edit-yeu-cau.md`; độ dài, nhịp và cấu trúc chương lấy theo `references/truyen.md` và `references/van-phong.md`.
 
@@ -34,9 +34,9 @@ Khi người dùng nói "làm truyện số N", "tiếp tục tập X", "tập n
 | # | Bước | Đầu ra | Xong khi | Hỏi người dùng | Đọc |
 |---|---|---|---|---|---|
 | 1 | Chọn truyện | Mục Quyết định trong `tap.md` | Có truyện nguồn, thể loại, điểm ≥ 15/25 | Truyện nào | `truyen.md` 1–2 |
-| 2 | Dàn ý | `episodes/<thể-loại>/<mã>-*/outline.md` | 8–12 chương, mỗi chương có hook mở và cliffhanger; có bảng tên, chia phần TikTok, tổng chữ quanh 7.300–17.400; có mục "Khác nguồn ở đâu" đủ 4 dòng, phần giống nguồn < 40% (`nguyen-ban.md` 3) | Duyệt dàn ý, tên, tiêu đề | `truyen.md` 3–5; `nguyen-ban.md` 3; `dang-bai.md` 1 |
+| 2 | Dàn ý | `episodes/<thể-loại>/<mã>-*/outline.md` | 8–12 chương, mỗi chương có hook mở và cliffhanger; có bảng tên, chia phần TikTok, tổng chữ quanh 7.300–17.400 | Duyệt dàn ý, tên, tiêu đề | `truyen.md` 3–5; `dang-bai.md` 1 |
 | 3 | Viết chương | `chNN.tts.txt` (một file mỗi chương, viết sẵn dạng máy đọc được: số, tiền, viết tắt thành chữ) | Đủ chương, mỗi chương 900–1.400 chữ, qua bảng soát | Duyệt chương 1 trước khi viết tiếp | `van-phong.md` |
-| 4 | Soát TTS và đọc lướt | 4A báo cáo `normalize-vi.mjs` sạch; 4B báo cáo `soat-doc.mjs` và một lượt đọc lướt bắt lỗi ngớ ngẩn (sửa trực tiếp `chNN.tts.txt`) | Hết chữ số, ngoặc, câu dài; đã đọc lướt hết các chương, không còn lỗi ngớ ngẩn (lẫn tên, sai số, mâu thuẫn rõ, chính tả), trả lời đủ 5 câu soát nguyên bản (`nguyen-ban.md` 4), `tap.md` ghi nhật ký | — | `san-xuat.md` 1; `nguyen-ban.md` 4 |
+| 4 | Soát TTS và đọc lướt | 4A báo cáo `normalize-vi.mjs` sạch; 4B báo cáo `soat-doc.mjs` và một lượt đọc lướt bắt lỗi ngớ ngẩn (sửa trực tiếp `chNN.tts.txt`) | Hết chữ số, ngoặc, câu dài; đã đọc lướt hết các chương, không còn lỗi ngớ ngẩn (lẫn tên, sai số, mâu thuẫn rõ, chính tả), `tap.md` ghi nhật ký | — | `san-xuat.md` 1 |
 | 5 | Giọng đọc | `episodes/<thể-loại>/<mã>-*/audio/chNN.mp3` | Mỗi chương một file, cùng giọng và tốc độ; đã nghe thử chương 1 | Dịch vụ, giọng, tốc độ | `san-xuat.md` 2 |
 | 6 | Footage | `public/footage/<tag>/<tag>-NN.mp4`, `sources.txt`, `manifest.json` (kho riêng từng máy, ngoài git) | Tag có trên máy, tổng thời lượng sau tốc độ ≥ độ dài tập, đã chuẩn hóa; clip tải mới lấy từ Bilibili bằng `yt-dlp` | Chủ đề, duyệt danh sách clip trước khi tải | `edit-yeu-cau.md`, `san-xuat.md` 4 |
 | 7 | Dựng, render | `episode.json`; `out/` trong thư mục tập | `status` sạch (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720 và chữ bìa trùng tên truyện trong tiêu đề), đã xem lướt đầu và cuối | Ảnh nhân vật và chữ ảnh bìa (duyệt danh sách ảnh trước khi tải), có teaser không | `edit-yeu-cau.md`, `san-xuat.md` 5 |
@@ -86,7 +86,7 @@ Mỗi chủ đề chỉ có một nơi chi tiết. Chỉ đọc khi tới bướ
 | `stories/README.md` | Quy ước tên, kho truyện, các tập và lựa chọn của từng tập | mọi bước |
 | `references/tap-mau.md` | Mẫu hồ sơ tập | mở tập |
 | `references/truyen.md` | Thể loại, chấm điểm, hook, nhịp, cliffhanger, prompt dàn ý | 1–2 |
-| `references/nguyen-ban.md` | Tránh bị tắt kiếm tiền (nội dung chung chung/lặp lại): bảng "Khác nguồn ở đâu", soát nguyên bản, giữ kênh sạch | 2, 4 |
+| `references/nguyen-ban.md` | Tham khảo: tránh bị tắt kiếm tiền (nội dung chung chung/lặp lại, giống nhau giữa các tập và giữa kênh với kênh khác), gợi ý "Điểm riêng của tập" và câu tự soát | 2, 4 (không bắt buộc) |
 | `references/van-phong.md` | Tên, xưng hô, giọng kể, prompt viết chương, bảng soát | 3 |
 | `references/kich-ban-hang-loat.md` | Sinh sẵn bước 1–4 cho nhiều truyện bằng agent, brief cho từng agent | 1–4 |
 | `references/san-xuat.md` | Soát TTS, giọng, footage, dựng, render, quy tắc code Remotion | 4–7 |

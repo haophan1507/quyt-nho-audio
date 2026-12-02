@@ -8,5 +8,5 @@ const fill = (tpl: string, vars: Record<string, string | number>) =>
 export const brand = {
   watermark: channel.watermark,     // ảnh logo góc trên trái (trong public/)
   accent: channel.accent,           // màu nhấn: chấm nhãn góc, chữ nhấn ảnh bìa
-  partLabel: (n: number, total: number) => fill(channel.partLabel, {n, total}), // nhãn góc bản TikTok
+  partLabel: (n: number, total: number) => (total > 1 ? fill(channel.partLabel, {n, total}) : ''), // nhãn góc bản TikTok; một video duy nhất thì không nhãn (2026-12-02)
 };

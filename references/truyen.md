@@ -44,8 +44,8 @@ Nguồn nguyên liệu khi kho hết: bảng xếp hạng truyện ngắn Trung 
 
 ## 4. Hook, nhịp, cliffhanger
 
-**Hai tầng hook** (vì mỗi phần TikTok bắt đầu ở đầu một chương):
-- **Hook cả truyện** (0:00–0:30, cũng là mở Phần 1): khoảnh khắc đỉnh của truyện bẻ thành một câu, rồi quay về kể từ đầu. "Ngày chồng tôi đưa nhân tình về nhà, tôi đã chuẩn bị sẵn đơn ly hôn." → "Chuyện bắt đầu từ ba năm trước…"
+**Hai tầng hook** (video TikTok bắt đầu bằng hook cả truyện):
+- **Hook cả truyện** (0:00–0:30, cũng là mở video TikTok): khoảnh khắc đỉnh của truyện bẻ thành một câu, rồi quay về kể từ đầu. "Ngày chồng tôi đưa nhân tình về nhà, tôi đã chuẩn bị sẵn đơn ly hôn." → "Chuyện bắt đầu từ ba năm trước…"
 - **Hook chương**: câu đầu mỗi chương đứng một mình được với người chưa nghe phần trước. Nhắc xung đột trong một câu rồi vào thẳng: "Bị mẹ chồng đuổi giữa đêm, tôi chỉ mang theo đúng một chiếc USB."
 
 **Mở bản YouTube** (2026-11-27, cấu trúc ở `edit-yeu-cau.md` mục Đoạn mở): văn án 80–150 chữ, rồi một cảnh có hành động; câu tên kênh đặt ở cuối chương 1. Trong 15 giây đầu phải nói ra xung đột của tiêu đề; đến giây 30 người nghe biết truyện đi về đâu. Không đọc lý lịch nhân vật trong phút đầu.
@@ -71,11 +71,11 @@ Câu đầu tránh: lời chào, giới thiệu kênh, giải thích bối cản
 3. Một **đồ vật** xuất hiện ở chương 1 trở lại ở câu kết truyện, nghĩa đã đổi.
 
 **Trong mỗi chương**:
-- Mở bằng hook chương; kết bằng **cliffhanger**: câu hỏi chưa trả lời hoặc thông tin gây sốc, không kết phẳng. Chương kết phẳng thì phần TikTok đó mất người xem.
+- Mở bằng hook chương; kết bằng **cliffhanger**: câu hỏi chưa trả lời hoặc thông tin gây sốc, không kết phẳng. Chương kết phẳng thì người xem TikTok rời đi.
 - Ít nhất một điểm ngoặt nhỏ; cứ 45–60 giây có một nhịp mới (thông tin mới, cảm xúc đổi chiều).
 - Chia theo điểm ngoặt, chấp nhận chương lệch nhau 1–2 phút; không cắt giữa cảnh cho đều.
 
-**Phần TikTok 5–9 phút** (ước đoán từ hướng dẫn nội dung ngắn; số liệu gốc không công bố): giây 0–3 là toàn bộ hook bằng lời kể, nêu thẳng xung đột hoặc cái giá, không chào hỏi, không khoảng lặng đầu; cứ ~30–45 giây có một nhịp mới (thông tin lạ, đổi cảnh, đổi cảm xúc); nối các vế bằng "nhưng / vì vậy", không "rồi thì"; phần kết là cliffhanger dẫn sang phần sau; đừng kéo dài một chương ngắn cho đủ phút.
+**Video TikTok ~50% truyện (15–20 phút)** (ước đoán từ hướng dẫn nội dung ngắn; số liệu gốc không công bố): giây 0–3 là toàn bộ hook bằng lời kể, nêu thẳng xung đột hoặc cái giá, không chào hỏi, không khoảng lặng đầu; cứ ~30–45 giây có một nhịp mới (thông tin lạ, đổi cảnh, đổi cảm xúc); nối các vế bằng "nhưng / vì vậy", không "rồi thì"; phần kết là cliffhanger dẫn sang YouTube; đừng kéo dài một chương ngắn cho đủ phút.
 
 **Kéo bình luận**: để nhân vật có một lỗi nhỏ gây tranh cãi; câu thoại đắt viết ngắn để dễ quay màn hình chia sẻ.
 
@@ -91,7 +91,7 @@ Khung: [muốn gì / cản trở / ngoặt 1-2-3 / kết].
 Nếu hợp truyện: cảnh kẻ phản bội hối hận một mình; vả mặt công khai có con số; một đồ vật ở chương 1 trở lại câu kết.
 Nhịp: văn án ở đầu chương 1; điểm ngoặt lớn ở chương giữa; cao trào ở chương áp chót.
 Mỗi chương là một vòng vả mặt. Mỗi chương ghi: tiêu đề ngắn, câu hook mở (đứng một mình được), chiêu của kẻ xấu, cách nữ chính phản đòn, ai phản ứng, câu cliffhanger kết.
-Cuối dàn ý: chia chương thành các phần TikTok (mỗi phần 1–2 chương liền nhau, 5–9 phút).
+Cuối dàn ý: chọn điểm cắt TikTok: một video từ chương 1 đến chương có cú treo mạnh nhất gần 50% số chữ.
 ```
 
-`outline.md` gồm: tổng chữ và phút dự kiến; bảng tên và cách gọi cố định; từng chương (tiêu đề, số chữ, hook mở, nội dung, cliffhanger); bảng chia phần TikTok; một tiêu đề YouTube (`dang-bai.md` mục 1); nếu dùng kiểu cảnh nào ở mục 4 thì ghi ở chương nào; mục "Khác nguồn ở đâu" theo `nguyen-ban.md` mục 3.
+`outline.md` gồm: tổng chữ và phút dự kiến; bảng tên và cách gọi cố định; từng chương (tiêu đề, số chữ, hook mở, nội dung, cliffhanger); bảng điểm cắt TikTok; một tiêu đề YouTube (`dang-bai.md` mục 1); nếu dùng kiểu cảnh nào ở mục 4 thì ghi ở chương nào. Tham khảo thêm `nguyen-ban.md` mục 3 để dàn ý không giống các tập gần nhất của kênh và không giống bản của kênh khác.

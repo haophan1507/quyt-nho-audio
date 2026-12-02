@@ -1,7 +1,8 @@
 {
   "title": "Con nuôi hại chết con gái, vứt tôi chết trong nhà tranh, trọng sinh tôi rút vạt áo khỏi tay nó",
-  "footageTag": "cook",
+  "footageTag": "bep",
   "dim": 0.15,
+  "footageOffset": 7,
   "captionsSrc": "",
   "voice": {
     "provider": "minimax",

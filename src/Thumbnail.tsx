@@ -347,7 +347,7 @@ export const TikTokCover = (p: EpisodeProps) => {
       <RoundPhoto src={p.coverBg || p.thumbBg} focus={p.coverFocus || p.thumbFocus || '50% 30%'} cx={cx} cy={cy} r={r} facing={270} span={86}
         anchor={{face: p.coverFace ?? p.thumbFace, zoom: p.coverZoom ?? 0.72, at: [540 - (cx - r), 1350 - (cy - r)]}} />
       <Logo cx={W / 2} top={240} h={200} />
-      <RedButton label={brand.partLabel(Math.max(1, p.part), p.parts.length)} cx={W / 2} top={462} h={84} hand={false} />
+      {p.parts.length > 1 && <RedButton label={brand.partLabel(Math.max(1, p.part), p.parts.length)} cx={W / 2} top={462} h={84} hand={false} />}
       <Hook text={p.thumbText} box={{left: 70, width: W - 140, top: 575, height: 470}} maxFont={130} />
     </AbsoluteFill>
   );
