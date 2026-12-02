@@ -94,4 +94,4 @@ Mỗi chương là một vòng vả mặt. Mỗi chương ghi: tiêu đề ngắ
 Cuối dàn ý: chia chương thành các phần TikTok (mỗi phần 1–2 chương liền nhau, 5–9 phút).
 ```
 
-`outline.md` gồm: tổng chữ và phút dự kiến; bảng tên và cách gọi cố định; từng chương (tiêu đề, số chữ, hook mở, nội dung, cliffhanger); bảng chia phần TikTok; một tiêu đề YouTube (`dang-bai.md` mục 1); nếu dùng kiểu cảnh nào ở mục 4 thì ghi ở chương nào.
+`outline.md` gồm: tổng chữ và phút dự kiến; bảng tên và cách gọi cố định; từng chương (tiêu đề, số chữ, hook mở, nội dung, cliffhanger); bảng chia phần TikTok; một tiêu đề YouTube (`dang-bai.md` mục 1); nếu dùng kiểu cảnh nào ở mục 4 thì ghi ở chương nào; mục "Khác nguồn ở đâu" theo `nguyen-ban.md` mục 3.

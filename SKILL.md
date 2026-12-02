@@ -34,9 +34,9 @@ Khi người dùng nói "làm truyện số N", "tiếp tục tập X", "tập n
 | # | Bước | Đầu ra | Xong khi | Hỏi người dùng | Đọc |
 |---|---|---|---|---|---|
 | 1 | Chọn truyện | Mục Quyết định trong `tap.md` | Có truyện nguồn, thể loại, điểm ≥ 15/25 | Truyện nào | `truyen.md` 1–2 |
-| 2 | Dàn ý | `episodes/<thể-loại>/<mã>-*/outline.md` | 8–12 chương, mỗi chương có hook mở và cliffhanger; có bảng tên, chia phần TikTok, tổng chữ quanh 7.300–17.400 | Duyệt dàn ý, tên, tiêu đề | `truyen.md` 3–5; `dang-bai.md` 1 |
+| 2 | Dàn ý | `episodes/<thể-loại>/<mã>-*/outline.md` | 8–12 chương, mỗi chương có hook mở và cliffhanger; có bảng tên, chia phần TikTok, tổng chữ quanh 7.300–17.400; có mục "Khác nguồn ở đâu" đủ 4 dòng, phần giống nguồn < 40% (`nguyen-ban.md` 3) | Duyệt dàn ý, tên, tiêu đề | `truyen.md` 3–5; `nguyen-ban.md` 3; `dang-bai.md` 1 |
 | 3 | Viết chương | `chNN.tts.txt` (một file mỗi chương, viết sẵn dạng máy đọc được: số, tiền, viết tắt thành chữ) | Đủ chương, mỗi chương 900–1.400 chữ, qua bảng soát | Duyệt chương 1 trước khi viết tiếp | `van-phong.md` |
-| 4 | Soát TTS và đọc lướt | 4A báo cáo `normalize-vi.mjs` sạch; 4B báo cáo `soat-doc.mjs` và một lượt đọc lướt bắt lỗi ngớ ngẩn (sửa trực tiếp `chNN.tts.txt`) | Hết chữ số, ngoặc, câu dài; đã đọc lướt hết các chương, không còn lỗi ngớ ngẩn (lẫn tên, sai số, mâu thuẫn rõ, chính tả), `tap.md` ghi nhật ký | — | `san-xuat.md` 1 |
+| 4 | Soát TTS và đọc lướt | 4A báo cáo `normalize-vi.mjs` sạch; 4B báo cáo `soat-doc.mjs` và một lượt đọc lướt bắt lỗi ngớ ngẩn (sửa trực tiếp `chNN.tts.txt`) | Hết chữ số, ngoặc, câu dài; đã đọc lướt hết các chương, không còn lỗi ngớ ngẩn (lẫn tên, sai số, mâu thuẫn rõ, chính tả), trả lời đủ 5 câu soát nguyên bản (`nguyen-ban.md` 4), `tap.md` ghi nhật ký | — | `san-xuat.md` 1; `nguyen-ban.md` 4 |
 | 5 | Giọng đọc | `episodes/<thể-loại>/<mã>-*/audio/chNN.mp3` | Mỗi chương một file, cùng giọng và tốc độ; đã nghe thử chương 1 | Dịch vụ, giọng, tốc độ | `san-xuat.md` 2 |
 | 6 | Footage | `public/footage/<tag>/<tag>-NN.mp4`, `sources.txt`, `manifest.json` (kho riêng từng máy, ngoài git) | Tag có trên máy, tổng thời lượng sau tốc độ ≥ độ dài tập, đã chuẩn hóa; clip tải mới lấy từ Bilibili bằng `yt-dlp` | Chủ đề, duyệt danh sách clip trước khi tải | `edit-yeu-cau.md`, `san-xuat.md` 4 |
 | 7 | Dựng, render | `episode.json`; `out/` trong thư mục tập | `status` sạch (audio khớp tổng chương, tiêu đề ≤ 100 ký tự, bìa 1280×720 và chữ bìa trùng tên truyện trong tiêu đề), đã xem lướt đầu và cuối | Ảnh nhân vật và chữ ảnh bìa (duyệt danh sách ảnh trước khi tải), có teaser không | `edit-yeu-cau.md`, `san-xuat.md` 5 |
@@ -86,6 +86,7 @@ Mỗi chủ đề chỉ có một nơi chi tiết. Chỉ đọc khi tới bướ
 | `stories/README.md` | Quy ước tên, kho truyện, các tập và lựa chọn của từng tập | mọi bước |
 | `references/tap-mau.md` | Mẫu hồ sơ tập | mở tập |
 | `references/truyen.md` | Thể loại, chấm điểm, hook, nhịp, cliffhanger, prompt dàn ý | 1–2 |
+| `references/nguyen-ban.md` | Tránh bị tắt kiếm tiền (nội dung chung chung/lặp lại): bảng "Khác nguồn ở đâu", soát nguyên bản, giữ kênh sạch | 2, 4 |
 | `references/van-phong.md` | Tên, xưng hô, giọng kể, prompt viết chương, bảng soát | 3 |
 | `references/kich-ban-hang-loat.md` | Sinh sẵn bước 1–4 cho nhiều truyện bằng agent, brief cho từng agent | 1–4 |
 | `references/san-xuat.md` | Soát TTS, giọng, footage, dựng, render, quy tắc code Remotion | 4–7 |
