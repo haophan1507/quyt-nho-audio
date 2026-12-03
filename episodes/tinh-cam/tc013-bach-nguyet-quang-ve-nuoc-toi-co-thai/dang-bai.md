@@ -26,20 +26,22 @@ Nếu là Viên Sơ, khi cầm tờ giấy báo có thai ba tuần trong tay, b�
 
 ## Caption TikTok
 
-```
-Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (14:14), phần 2 = ch.6–10 (15:41). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 2/3)
+Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 1/2) | Quýt Nhỏ Audio 0024
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Thành Đô không có biển, vậy Thường Dự đang ở đâu, với ai? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 3/3)
+Chồng tháo nhẫn cưới đi đón bạch nguyệt quang, tôi cầm giấy báo thai dưới mưa (Phần 2/2) | Quýt Nhỏ Audio 0024
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Hùng Thanh Dao (tôi; Từ Mặc gọi "Dao Dao"); Tiết Khải (chồng cũ, "anh ta"); Từ Mặc (nam chính, chú kết nghĩa của Tiết Khải, "anh"); Kiều Lộ Lộ (tình đầu, diễn viên, "cô ta"); Kha Bối Bối (bạn thân hóng hớt, "Bối Bối"). Bản nguồn: Quý Thính Nhiên, Tiêu Thuật, Tiêu Thừa Kỷ, Đoạn Khả, Mạnh Xảo Xảo |
 | Bối cảnh | Giang Thành hiện đại; biệt thự, tiệc từ thiện quỹ Tinh Hỏa, bệnh viện tư, khách sạn; một đoạn ở vũ hội mặt nạ tại Pa-ri; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 11 chương, ~10.900 chữ ≈ 60 phút (180 chữ/phút; ở tốc độ giọng 1,2 thực tế ngắn hơn). Cắt từ ~78 phút: tuần du lịch, cảnh nấu ăn lặp, phần lớn ngoại truyện chồng cũ. Thêm: gieo câu "tiền mua được mọi thứ" ở ch.1 và manh mối logo quỹ ở ch.4, twist khoản chuyển tiền lên ch.10; Từ Mặc xuất hiện từ cuối ch.2; nữ chính quyết định giữ con ba ngày trước khi mất con (kể nhẹ); chú cháu đổi thành kết nghĩa, khác họ |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~55% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–6 (20:33), ch.7–11 (16:40); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | minimax, speech-2.8-hd, tốc độ 1,2 (chi tiết ở `voice` trong `episode.json`) |
 | Footage: chủ đề, nguồn, tag | tag `sticker-c` (một nguồn, chạy liền), `dim` 0,15, `footageOffset` 0 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -42,3 +42,4 @@
 - 2026-11-24: render lại YouTube và 3 phần TikTok với tag `sticker-c`, `dim` 0,15; sửa lỗi tràn RAM ffmpeg ở nền footage dọc; thời lượng khớp audio, độ sáng đã kiểm.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–6 (20:33), ch.7–11 (16:40); caption mới trong dang-bai.md; video TikTok chưa render lại.

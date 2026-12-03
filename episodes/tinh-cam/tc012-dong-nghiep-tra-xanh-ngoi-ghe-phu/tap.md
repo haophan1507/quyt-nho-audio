@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Yến Nghi (tôi; mẹ anh ta gọi "tiểu Nghi", Sở Sở gọi "chị Nghi"); Vương Phong (bạn trai bảy năm, "Vương Phong", sau chia tay "anh ta"); Doãn Sở Sở (trà xanh, "Sở Sở", "cô ta"); Tống Miên (bạn thân hóng hớt, "Miên"); phu nhân Thạch (vợ đại gia, "phu nhân Thạch"/"bà Thạch"); mẹ Vương Phong (không tên, "bà Vương"). Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: Thành Đô (công ty, khách sạn Cẩm Thành, tòa nhà Thiên Phủ, quán trà khu Cẩm Giang); tiền là tệ; không ghi năm bằng số |
 | Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.370 chữ, ~41 phút. Gần sát bản nguồn; thêm vòng khổ nhục kế ở sảnh công ty (ch.5), đòn kết ở trại tạm giam (ch.8), nhân vật Tống Miên; câu "gà phải bỏ vào cốp" gieo từ hai con gà quê của mẹ anh ta; làm sạch lời thoại tục, thay bạo lực nặng bằng cảnh xô ngã và bản án |
-| Chia phần TikTok | 3 phần: ch.1, ch.2–3, ch.4 (~50% chữ, dừng cuối ch.4); chi tiết outline.md |
+| Chia phần TikTok | 1 video trọn truyện; trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, giọng d99082f8 (như tc001–tc008), tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | `acrylic`, footageOffset 9: vào ở clip acrylic-10, khác điểm vào của các tập khác cùng tag |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -43,3 +43,4 @@
 - 2026-11-24: thêm ảnh nhân vật bìa (`public/tc012/thumb-bg.jpg`), render thumb.png; bìa TikTok render tự động sau build-audio.
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.

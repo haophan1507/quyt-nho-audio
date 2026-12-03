@@ -15,7 +15,7 @@
 | Nhân vật: tên → cách gọi cố định | Giang Niệm Chi (tôi / "Niệm Chi"), Kiều Ngạn An ("Ngạn An"; ngôi ba "anh"), Tiêu Uyển Uyển ("Uyển Uyển"), Mạc Chi Linh ("Chi Linh"), Thạch Vĩ Hào ("Vĩ Hào"), Kiều Vân Ninh (em gái Ngạn An), Lý Mục (anh họ); bố tôi không đặt tên riêng; chi tiết outline.md |
 | Bối cảnh | Trung Quốc hiện đại, thành phố Bình Châu, trường nội trú quốc tế, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~58 phút (~10.363 chữ); nguồn ~105 phút nên cắt gần một nửa, thêm vòng Chi Linh gây sóng gió, vòng Vĩ Hào và cảnh Lý Mục gặp Chi Linh (xem outline.md) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5 (~50% chữ, dừng ở cú treo); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (18:24), ch.6–10 (17:35); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `acrylic`, `footageOffset` 24 (clip 25–27, đoạn chưa tập nào dùng) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: do bạn gửi 2026-11-25 (cô gái ôm bó hoa), `raw/ts011-thumb.webp` → `public/ts011/thumb-bg.jpg`; chưa có A/B |
@@ -41,3 +41,4 @@
 - 2026-11-25: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ duyệt bìa, render video.
 - 2026-11-26: render xong bản ngang (35:58) và 3 phần TikTok; đã xem khung đầu, giữa, cuối; chưa nghe thử, chưa đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (18:24), ch.6–10 (17:35); caption mới trong dang-bai.md; video TikTok chưa render lại.

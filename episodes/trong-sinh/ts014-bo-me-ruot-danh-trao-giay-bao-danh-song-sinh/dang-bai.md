@@ -26,20 +26,22 @@ Nếu là Cát Khuê, bạn có tha thứ cho bố mẹ ruột đã tráo giấy
 
 ## Caption TikTok
 
-```
-Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (14:56), phần 2 = ch.6–10 (14:57). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 2/3)
+Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 1/2) | Quýt Nhỏ Audio 0029
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Vì sao em gái song sinh bị xe đâm đúng lúc này? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 3/3)
+Chết trên bàn mổ vì em gái song sinh, tôi trọng sinh trên xe về nhà bố mẹ ruột (Phần 2/2) | Quýt Nhỏ Audio 0029
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

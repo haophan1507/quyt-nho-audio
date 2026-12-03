@@ -1,6 +1,6 @@
 {
   "title": "Chồng tăng ca, tôi thấy anh ôm thực tập sinh vào căn hộ đứng tên tôi",
-  "footageTag": "acrylic",
+  "footageTag": "bep",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -56,19 +56,13 @@
     {
       "chapters": [
         1,
-        2
+        5
       ]
     },
     {
       "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5,
-        6
+        6,
+        10
       ]
     }
   ],
@@ -76,7 +70,7 @@
   "thumbTag": "Trọn bộ",
   "thumbBg": "tc010/thumb-bg.jpg",
   "introSec": 3.99,
-  "footageOffset": 3,
+  "footageOffset": 8,
   "thumbFace": "40% 38%",
   "coverFace": "42% 38%",
   "audioSrc": "tc010/audio.mp3",

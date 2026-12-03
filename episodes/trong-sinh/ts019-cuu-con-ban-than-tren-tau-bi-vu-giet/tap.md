@@ -15,7 +15,7 @@
 | Nhân vật: tên → cách gọi cố định | Thang Tố Vân (tôi), Sử Chiêm Hoài (chồng), Khương Diễm Uyển (bạn thân), Mạnh Triệt Vĩ (chồng Diễm Uyển), bé Việt Nhi, bác sĩ Địch Hương; chi tiết outline.md |
 | Bối cảnh | Trung Quốc hiện đại, bối cảnh chính là một chuyến tàu xanh (tàu chậm) đi Thiên Tân về Vân Châu; tiền là tệ, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~6.748 chữ ≈ 37 phút; giữ nhịp phá án trên tàu, đứa bé được cứu (xem outline.md) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5 (~55% chữ, dừng ở cú treo); chi tiết outline.md |
+| Chia phần TikTok | 1 video trọn truyện; trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `cake`, `footageOffset` 1 (mở từ clip 02, khác điểm vào các tập cùng tag); dim 0.15 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` "Cứu con bạn thân,|tôi bị cô ta|*vu giết người*|ngay trên tàu"; ảnh: do bạn gửi 2026-11-26 (phụ nữ, mặt 41% 39%), `raw/ts019-thumb.webp` → `public/ts019/thumb-bg.jpg`, thumbZoom 0.66, coverZoom 0.76; chưa có A/B |
@@ -38,3 +38,4 @@
 - 2026-11-23: viết lại toàn bộ 9 chương (đơn giản hóa văn, logic xương sườn và hộp sữa, Triệt Vĩ lỡ miệng, bé được cứu), normalize sạch, cập nhật outline, episode.json.
 - 2026-11-27: gen giọng, footage `cake` từ clip 02, ảnh bìa; render xong YouTube (23:06), 3 phần TikTok + bìa, thumb; đã xem lướt khung đầu, giữa, cuối.
 - 2026-11-27: đã đăng YouTube (lên lịch); TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.

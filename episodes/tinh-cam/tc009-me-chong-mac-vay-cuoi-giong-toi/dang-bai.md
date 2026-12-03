@@ -26,20 +26,22 @@ Nếu là bạn, ngay lúc mẹ chồng mặc váy cưới giống hệt mình b
 
 ## Caption TikTok
 
-```
-Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (15:54), phần 2 = ch.6–10 (17:15). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 2/3)
+Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 1/2) | Quýt Nhỏ Audio 0016
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Vì sao con gái bị cả xóm vây lại giữa chợ? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 3/3)
+Ngày cưới, mẹ chồng mặc váy cưới giống hệt tôi, tôi ngã, tỉnh dậy thành mẹ bà (Phần 2/2) | Quýt Nhỏ Audio 0016
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

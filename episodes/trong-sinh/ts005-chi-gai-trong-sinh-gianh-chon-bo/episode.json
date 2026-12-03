@@ -1,6 +1,6 @@
 {
   "title": "Chị gái đâm tôi ngày đính hôn, sống lại tôi chọn theo mẹ đi học",
-  "footageTag": "anime",
+  "footageTag": "mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -60,19 +60,13 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5,
         6
+      ]
+    },
+    {
+      "chapters": [
+        7,
+        11
       ]
     }
   ],
@@ -82,5 +76,6 @@
   "thumbBg": "ts005/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "ts005/audio.mp3",
-  "thumbFace": "54% 35%"
+  "thumbFace": "54% 35%",
+  "footageOffset": 15
 }

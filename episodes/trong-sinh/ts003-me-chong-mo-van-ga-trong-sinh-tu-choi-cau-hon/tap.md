@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Hạ Vy (tôi), Tạ Hoài (hắn; gọi tôi "Tiểu Vy"), Đào Yên, mẹ Tạ Hoài (bà ta), Mộ Châu, chú Lưu (tài xế, gọi "tiểu thư"), bố Hạ Viễn Sơn ("bố"); chi tiết trong outline.md |
 | Bối cảnh | Giang Thành, hiện đại, tập đoàn Hạ thị; tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~50 phút (~8.980 chữ); cắt đoạn bình luận, chuyện nghề, làm nhẹ chi tiết bị liệt; thêm vòng bán thảm trên mạng bị Đào Yên đăng ảnh lật kèo (ch.5–6), câu "lần này tôi không ký" (ch.8), ngày giỗ kiếp trước của bố trôi qua bình an |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~59% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (0:00–15:22, dừng ở tấm ảnh ba người), ch.6–10 (~15:30); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8 (cùng giọng câu chào kênh), Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | Tô màu marker tranh khu rừng, cận cảnh tay; tag `paint` (2026-11-22, thay `bake` vì crop quá sâu, không rõ chủ thể) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: thumbText trong episode.json (sửa và duyệt 2026-11-22); ảnh: do bạn gửi 2026-11-22 (`raw/ts003-thumb.webp` → `public/ts003/thumb-bg.jpg`), neo mặt `thumbFace`; chưa có A/B |
@@ -45,3 +45,4 @@
 - 2026-11-22: render xong youtube.mp4 (30:51), tiktok-01..03, bìa YouTube và 3 bìa TikTok; footage `bake` chạy liền.
 - 2026-11-22: đổi footage `bake` → `paint` (bake crop còn 38% diện tích, không rõ chủ thể; đã loại khỏi kho); `paint` bỏ 9 giây đầu có chữ kênh gốc; render lại youtube.mp4, tiktok-01..03 bằng ffmpeg, nền 0,15; bìa giữ nguyên.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện, chia ch.1–5 / ch.6–10; render lại tiktok-01, tiktok-02 và hai bìa.

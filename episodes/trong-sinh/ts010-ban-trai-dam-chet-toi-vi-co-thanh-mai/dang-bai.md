@@ -26,20 +26,22 @@ Nếu là Khấu Vọng Tinh, bạn có cản Lộ Nghị về lấy giấy báo
 
 ## Caption TikTok
 
-```
-Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–4 (13:16), phần 2 = ch.5–8 (13:02). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 2/3)
+Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 1/2) | Quýt Nhỏ Audio 0021
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Điềm Điềm mười tám tuổi có bầu với ai? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 3/3)
+Trọng sinh trước giờ thi, bạn trai lấy báo danh hộ thanh mai, tôi cười: Đi đi (Phần 2/2) | Quýt Nhỏ Audio 0021
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

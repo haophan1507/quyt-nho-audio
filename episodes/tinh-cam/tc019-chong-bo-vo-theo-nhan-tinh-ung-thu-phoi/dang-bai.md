@@ -26,20 +26,22 @@ Nếu là Diêu Mạn, biết chồng sắp ung thư ngay lúc anh ta đòi ly h
 
 ## Caption TikTok
 
-```
-Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (13:46), phần 2 = ch.6–10 (14:19). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 2/3)
+Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 1/2) | Quýt Nhỏ Audio 0036
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Ai đến đập cửa nhà cô như muốn phá cả khung? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 3/3)
+Chồng ngoại tình đòi ly hôn, xong thủ tục tôi đưa anh giấy khám: Ung thư phổi (Phần 2/2) | Quýt Nhỏ Audio 0036
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

@@ -26,20 +26,11 @@ Nếu là bạn, khi phát hiện Vương Phong không thể có con, bạn sẽ
 
 ## Caption TikTok
 
-```
-Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #traxanh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-03): ch.1–8 (25:27). Bìa: `out/tiktok-01-cover.png` (cần render lại).
 
 ```
-Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! (Phần 2/3)
+Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! | Quýt Nhỏ Audio 0022
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #traxanh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Bạn trai cho trà xanh ngồi ghế phụ xe tôi mua, tôi tát: Gà phải bỏ vào cốp! (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #traxanh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

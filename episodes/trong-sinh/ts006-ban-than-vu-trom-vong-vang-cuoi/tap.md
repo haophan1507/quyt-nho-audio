@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Kha Dao (tôi); Phù Tố Nhi (bạn thân, cô dâu, "Tố Nhi"/"cô ta"); Nhậm Quế Lan (mẹ chồng, "bà Nhậm"); Nhậm Bình (chú rể, "Bình"); Phù Hào (em trai, "Hào"); Quan Cẩn (bạn từ nhỏ, ngôi ba "anh"). Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại, Hải Thành: khách sạn Duyệt Lai, tiệm vàng Hằng Phúc, công ty Ngân Hà; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~8.300 chữ, ~46 phút. Bỏ cảnh hack ngân hàng; thêm vòng giả có thai bị lật bằng ảnh tiệc độc thân (ch.6), vòng thư nặc danh ở công ty (ch.7), cảnh kết ngày xe tải đi qua (ch.9) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5 (~55% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (16:24), ch.6–9 (12:59); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8 (cùng giọng câu chào kênh), Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | Tuyển tập bento, nấu ăn nhìn từ trên xuống; tag `bento` (một nguồn, chạy liền từng clip) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: thumbText trong episode.json (viết lại và duyệt 2026-11-22); ảnh: do bạn gửi 2026-11-22 (`raw/ts006-thumb.webp` → `public/ts006/thumb-bg.jpg`), neo mặt `thumbFace`; chưa có A/B |
@@ -45,3 +45,4 @@
 - 2026-11-22: render xong youtube.mp4 (29:22), tiktok-01..03, bìa YouTube và 3 bìa TikTok; footage `bento` chạy liền.
 - 2026-11-22: render lại youtube.mp4, tiktok-01..03 bằng ffmpeg, nền 0,15; footage `bento` bỏ 40 giây đầu có phụ đề tiếng Hàn; bìa giữ nguyên.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (16:24), ch.6–9 (12:59); caption mới trong dang-bai.md; video TikTok chưa render lại.

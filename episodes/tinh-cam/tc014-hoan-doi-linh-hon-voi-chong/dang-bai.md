@@ -26,20 +26,22 @@ Nếu là Dương Nhược Hi, bạn có nhân lúc đang mang thân xác chồn
 
 ## Caption TikTok
 
-```
-Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #hoandoithanxac #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (13:51), phần 2 = ch.6–9 (12:30). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 2/3)
+Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 1/2) | Quýt Nhỏ Audio 0026
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #hoandoithanxac #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Trong thân xác chồng, cô sẽ xử lý màn ăn vạ của Vân Thanh Thanh ra sao? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 3/3)
+Vừa đòi ly hôn, tôi cùng chồng rơi xuống hồ bơi, tỉnh dậy trong thân xác anh (Phần 2/2) | Quýt Nhỏ Audio 0026
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #hoandoithanxac #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

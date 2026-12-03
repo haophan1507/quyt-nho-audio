@@ -26,20 +26,22 @@ Nếu là Kha Dao, bạn có gọi mẹ chồng Tố Nhi đến đếm vàng tr�
 
 ## Caption TikTok
 
-```
-Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (16:24), phần 2 = ch.6–9 (12:59). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 2/3)
+Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 1/2) | Quýt Nhỏ Audio 0013
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Cái thai của Tố Nhi là thật hay giả? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 3/3)
+Bạn thân vu tôi trộm vàng cưới, trọng sinh, tôi gọi mẹ chồng cô ta đến đếm (Phần 2/2) | Quýt Nhỏ Audio 0013
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

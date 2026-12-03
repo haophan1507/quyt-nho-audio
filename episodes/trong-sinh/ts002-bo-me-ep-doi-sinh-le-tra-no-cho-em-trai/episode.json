@@ -1,6 +1,6 @@
 {
   "title": "Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn, tôi đá thẳng em trai",
-  "footageTag": "scene",
+  "footageTag": "dan",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -56,19 +56,13 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5,
         6
+      ]
+    },
+    {
+      "chapters": [
+        7,
+        10
       ]
     }
   ],
@@ -78,5 +72,6 @@
   "thumbBg": "ts002/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "ts002/audio.mp3",
-  "thumbFace": "55% 42%"
+  "thumbFace": "55% 42%",
+  "footageOffset": 4
 }

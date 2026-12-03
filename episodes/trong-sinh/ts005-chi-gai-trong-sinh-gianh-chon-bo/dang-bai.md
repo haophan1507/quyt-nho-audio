@@ -26,20 +26,22 @@ Nếu là Thư Ý, đứng trước câu hỏi “Vì sao con thay đổi?” c�
 
 ## Caption TikTok
 
-```
-Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–6 (17:50), phần 2 = ch.7–11 (16:27). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 2/3)
+Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 1/2) | Quýt Nhỏ Audio 0011
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Cô gái đeo khẩu trang đứng chờ ngoài phòng thí nghiệm là ai? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 3/3)
+Chị sinh đôi đâm tôi ngày đính hôn, trọng sinh lúc bố mẹ ly hôn, tôi theo mẹ (Phần 2/2) | Quýt Nhỏ Audio 0011
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

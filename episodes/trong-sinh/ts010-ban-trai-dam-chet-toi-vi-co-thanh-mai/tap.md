@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Khấu Vọng Tinh (tôi; mọi người gọi "Tinh"); Lộ Nghị (bạn trai cũ, sau gọi "hắn"); Hoa Điềm Điềm (thanh mai, sau gọi "cô ta"); Chương Bội (bạn thân hóng hớt, "Bội"); Phó Sâm (nam chính người Hoa du học, ngôi ba "anh", tôi gọi "anh Sâm"). Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: Hải Thành (cổng trường cũ, khách sạn tiệc tạ ơn thầy cô), Bắc Kinh (Thanh Hoa, công ty công nghệ); tiền là tệ; không ghi năm bằng số |
 | Độ dài: số chương, phút; cách đủ độ dài | 8 chương, 7.450 chữ, ~41 phút. Viết dày từng cảnh (nguồn kể lướt cả năm trong vài dòng) và thêm: gợi ý ngầm nhà Điềm Điềm có tài xế (ch.1, 5) để twist cuối; nam chính Phó Sâm thay nam phụ ngoại quốc (ch.4 trở đi); vòng bài đăng đòi tuổi xuân bị video tiệc tạ ơn vả lại (ch.7); cảnh cuối: Điềm Điềm thú nhận cố tình quên giấy báo danh, Lộ Nghị cầm dao đúng ngày mưa dông và bị ngăn (ch.8) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3, ch.4 (~51% chữ, dừng cuối ch.4); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–4 (13:16), ch.5–8 (13:02); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `cook` (kho có sẵn trên máy, không tải thêm) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json; ảnh: do bạn gửi 2026-11-23 (ảnh nữ sinh áo trắng dưới tán cây, `raw/ts010-thumb.png` → `public/ts010/thumb-bg.jpg`, đã cắt watermark ở đáy), `thumbFace` 56% 45%; chưa có A/B |
@@ -43,3 +43,4 @@
 - 2026-11-23: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ render video.
 - 2026-11-23: render xong youtube.mp4 (26:17), tiktok-01..03, bìa YouTube và 3 bìa TikTok; đã xem khung đầu và cuối.
 - 2026-11-25: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–4 (13:16), ch.5–8 (13:02); caption mới trong dang-bai.md; video TikTok chưa render lại.

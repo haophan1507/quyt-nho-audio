@@ -15,7 +15,7 @@
 | Nhân vật: tên → cách gọi cố định | Hàn Vân Chi (tôi; mẹ gọi "Vân Chi"; con gọi "mẹ"), Quách Tần Vũ (chồng; "Tần Vũ"; ngôi ba "anh"), Đường Mộng Nhi (nhân tình; "Mộng Nhi"; "cô ta"), Hàn Uyên Hành (cha; "bố"; ngôi ba "ông"), Quách Phong (con trai mười tuổi; "Phong"); mẹ tôi, dì giúp việc, luật sư không đặt tên riêng; chi tiết outline.md |
 | Bối cảnh | Trung Quốc hiện đại, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~56 phút (~9.993 chữ); nguồn ~126 phút nên cắt khoảng một nửa, bỏ cảnh nằm viện, nhân tình chỉ bị hất cà phê (xem outline.md) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~59% chữ, dừng ở cú treo); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (17:01), ch.6–10 (17:33); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `cake`, `footageOffset` 0 (mở từ clip 01, khác điểm vào các tập cùng tag); dim 0.15 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` "Nhân tình quỳ xin|tôi *nhường chồng*.|Tôi gật đầu,|rồi *mang con đi*."; ảnh: do bạn gửi 2026-11-26 (phụ nữ, mặt 46% 36%), `raw/ts016-thumb.webp` → `public/ts016/thumb-bg.jpg`, thumbZoom 0.75, coverZoom 0.68; chưa có A/B |
@@ -38,3 +38,4 @@
 - 2026-11-23: viết lại toàn bộ outline và 10 chương sau khi soát (bản đầu nhầm vai, cốt truyện rối, lời kể gián tiếp, 11 chương). Đổi họ con thành Quách (theo cha). `normalize-vi` sạch; chưa nghe thử, chưa duyệt.
 - 2026-11-27: gen giọng, footage `cake` từ clip 01, ảnh bìa; render xong YouTube (34:33), 3 phần TikTok + bìa, thumb; đã xem lướt khung đầu, giữa, cuối.
 - 2026-11-27: đã đăng YouTube (lên lịch); TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (17:01), ch.6–10 (17:33); caption mới trong dang-bai.md; video TikTok chưa render lại.

@@ -28,20 +28,22 @@ Nếu là Hàn Vân Chi, bạn có tắt máy sau cuộc gọi thứ năm để 
 
 ## Caption TikTok
 
-```
-Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (17:01), phần 2 = ch.6–10 (17:33). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 2/3)
+Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 1/2) | Quýt Nhỏ Audio 0033
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Vì sao hôm nay Tần Vũ về sớm một cách bất thường? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 3/3)
+Nhân tình của chồng quỳ xin thành toàn, tôi trọng sinh rồi nên cười nhạt: Được (Phần 2/2) | Quýt Nhỏ Audio 0033
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

@@ -26,20 +26,22 @@ Nếu là Ngũ Tố Hà, khi đứa bé từng mang đầy vết roi tre đến 
 
 ## Caption TikTok
 
-```
-Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (15:19), phần 2 = ch.6–10 (13:38). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 2/3)
+Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 1/2) | Quýt Nhỏ Audio 0009
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Người đàn ông vụng về dưới đèn đường ấy là ai? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 3/3)
+Nuôi con nuôi lớn, cuối đời bị nó vứt vào nhà tranh; sống lại, tôi rút tay (Phần 2/2) | Quýt Nhỏ Audio 0009
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

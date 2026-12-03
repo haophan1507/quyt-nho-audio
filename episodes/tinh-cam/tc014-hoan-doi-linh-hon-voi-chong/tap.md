@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Dương Nhược Hi (tôi; Hoài Châu gọi "Hi Hi"); Giản Hoài Châu (chồng, ngôi ba "anh"); Vân Thanh Thanh (em họ trà xanh, hơn tôi một tuổi); Phùng Đại Hải (cậu của Thanh Thanh, "ông Phùng"); Mục Đồng (bạn thân, chỉ ch.1); mẹ chồng và bé Gạo (không tên). Quy ước "thân tôi/thân anh". Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: biệt thự nhà họ Giản, tập đoàn Giản thị ở Hải Thành; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~7.600 chữ, ~42 phút. Tách bữa sáng và cái tát qua camera; thêm tờ sao kê "học phí" (ch.5) và lời điện thoại của Thanh Thanh (ch.6); twist mẹ chồng nhận ra con trai trong thân con dâu (ch.8); cảnh cửa phòng sinh và tờ đơn ly hôn đóng khung (ch.9) |
-| Chia phần TikTok | 3 phần: ch.1, ch.2–3, ch.4–5 (~53% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (13:51), ch.6–9 (12:30); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, giọng d99082f8 (như tc001–tc008), tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | `acrylic`, footageOffset 14: vào ở clip acrylic-15, khác điểm vào của các tập khác cùng tag |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -43,3 +43,4 @@
 - 2026-11-24: thêm ảnh nhân vật bìa (`public/tc014/thumb-bg.jpg`), render thumb.png; bìa TikTok render tự động sau build-audio.
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (13:51), ch.6–9 (12:30); caption mới trong dang-bai.md; video TikTok chưa render lại.

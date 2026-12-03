@@ -26,20 +26,22 @@ Nếu là Diệp Khê, bạn có dám cưới một người lạ ngay trước 
 
 ## Caption TikTok
 
-```
-Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–4 (13:03), phần 2 = ch.5–9 (15:38). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 2/3)
+Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 1/2) | Quýt Nhỏ Audio 0008
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Anh thợ sửa xe cô vừa cưới thật ra là ai? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 3/3)
+Bạn trai đá tôi để cưới bạn thân, tối đó tôi cưới chớp nhoáng anh thợ sửa xe (Phần 2/2) | Quýt Nhỏ Audio 0008
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #cuoitruocyeusau #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

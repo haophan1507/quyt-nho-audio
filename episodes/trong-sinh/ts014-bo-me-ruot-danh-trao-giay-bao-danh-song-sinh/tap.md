@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Cát Khuê (tôi; Khuê Khuê); Cát Lệ Châu (Lệ Châu); ông Tịch (bố nuôi, câm); Bùi Hành (anh); gã Sẹo; bố, mẹ, bà nội không tên |
 | Bối cảnh | Ngọc Thành, đại học Sơn Thành, quê ông Tịch, Nhĩ Hải; hiện đại, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~8.500 chữ ≈ 47 phút; kiếp trước tôi thi hộ dưới tên em, em nhận thủ khoa qua đơn đính chính, bài mẫu thủ khoa nhận ra nét chữ, bố cầm thẻ mười vạn tệ |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~59% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (14:56), ch.6–10 (14:57); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `acrylic`, `footageOffset` 28 (clip 29–31, đoạn chưa tập nào dùng) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: do bạn gửi 2026-11-25 (tranh hai cô gái trắng/đỏ (cắt 11% đáy bỏ watermark)), `raw/ts014-thumb.webp` → `public/ts014/thumb-bg.jpg`; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-25: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ duyệt bìa, render video.
 - 2026-11-26: render xong bản ngang (29:53) và 3 phần TikTok; đã xem khung đầu, giữa, cuối; chưa nghe thử, chưa đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (14:56), ch.6–10 (14:57); caption mới trong dang-bai.md; video TikTok chưa render lại.

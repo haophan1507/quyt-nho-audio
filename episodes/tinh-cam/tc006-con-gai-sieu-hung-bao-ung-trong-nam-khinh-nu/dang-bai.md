@@ -26,20 +26,22 @@ Nếu là Tào Phán Đệ, bạn có xúi anh trai đốt nhà và đẩy anh �
 
 ## Caption TikTok
 
-```
-Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–4 (13:14), phần 2 = ch.5–8 (13:57). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 2/3)
+Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 1/2) | Quýt Nhỏ Audio 0010
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Lão Quách nhìn Kim Bảo như nhìn trâu, và cô bé vừa nghĩ ra bài toán gì? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 3/3)
+Trọng nam khinh nữ, ông bán tôi 3.000 tệ, người bị dắt đi lại là cháu đích tôn (Phần 2/2) | Quýt Nhỏ Audio 0010
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

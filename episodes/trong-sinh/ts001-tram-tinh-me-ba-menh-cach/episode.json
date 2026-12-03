@@ -1,6 +1,6 @@
 {
   "title": "Muội muội hỏi có cần bổ thêm một nhát nữa không, ta sống lại ba ngày trước buổi hiến tế",
-  "footageTag": "craft",
+  "footageTag": "mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -52,19 +52,7 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5,
-        5
+        9
       ]
     }
   ],
@@ -74,5 +62,6 @@
   "thumbBg": "ts001/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "ts001/audio.mp3",
-  "thumbFace": "46% 36%"
+  "thumbFace": "46% 36%",
+  "footageOffset": 12
 }

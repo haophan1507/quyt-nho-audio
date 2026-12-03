@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Chung Hạnh (tôi); Khâu Thừa Dự (nam chính, ngôi ba "anh", giáo sư Khâu); Ninh Vi (bạn thân, "Vi"); Bành Gia Trạch (người cũ, "anh ta"); Đinh Doanh (cháu và học trò, "Doanh Doanh", gọi tôi "mợ út"); mẹ chồng, bà nội, bố mẹ tôi, chó Tiểu Hoa không tên riêng. Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: Thành Đô (căn hộ giáo viên trong trường đại học, nhà bố mẹ) và Trường Sa (công tác); tiền là tệ; đã làm sạch cảnh người lớn của bản gốc |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~8.260 chữ, ~46 phút. Viết dày từng cảnh; thêm cuốn sổ và lời từ chối năm xưa (twist), Bành Gia Trạch cố tình xen vào, cảnh bố mẹ ở ch.2; kết bằng chiếc gối làm đường biên thay cảnh đêm cuối |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~59% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (14:31), ch.6–10 (14:38); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, giọng d99082f8 (như tc001–tc008), tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | `anime`, footageOffset 3: vào ở clip anime-04, khác điểm vào của các tập khác cùng tag |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -43,3 +43,4 @@
 - 2026-11-24: thêm ảnh nhân vật bìa (`public/tc018/thumb-bg.jpg`), render thumb.png; bìa TikTok render tự động sau build-audio.
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (14:31), ch.6–10 (14:38); caption mới trong dang-bai.md; video TikTok chưa render lại.

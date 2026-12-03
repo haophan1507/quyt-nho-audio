@@ -26,20 +26,22 @@ Nếu là Mâu Ngọc Tịnh, bạn có nói câu “con tha thứ cho mẹ” n
 
 ## Caption TikTok
 
-```
-Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–6 (18:01), phần 2 = ch.7–10 (13:25). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
+
+Phần 1:
 
 ```
-Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 2/3)
+Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 1/2) | Quýt Nhỏ Audio 0003
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Giọng nói đó Tịnh từng nghe đúng ngày cô chết. Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 3/3)
+Ngày rước dâu, mẹ bắt tôi lấy cái thai đòi thêm năm mươi vạn! (Phần 2/2) | Quýt Nhỏ Audio 0003
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: Tha thứ mà không ký giấy bãi nại, theo bạn là quá nhẹ hay vừa đủ?

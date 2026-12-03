@@ -26,20 +26,11 @@ Bà Cốc mắng Quế Chi là đồ không có giáo dục, rồi hắt phân l
 
 ## Caption TikTok
 
-```
-Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-03): ch.1–8 (24:04). Bìa: `out/tiktok-01-cover.png` (cần render lại).
 
 ```
-Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm (Phần 2/3)
+Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm | Quýt Nhỏ Audio 0015
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Trọng sinh đêm tân hôn năm 1986, sáng hôm sau tôi đặt đơn ly hôn lên mâm cơm (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

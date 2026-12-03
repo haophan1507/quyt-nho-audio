@@ -1,6 +1,6 @@
 {
   "title": "Mẹ chồng mở van ga giết tôi và con gái, trọng sinh về ngày cầu hôn tôi hét: Không cưới!",
-  "footageTag": "paint",
+  "footageTag": "bep",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -56,19 +56,13 @@
     {
       "chapters": [
         1,
-        2
+        5
       ]
     },
     {
       "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5,
-        6
+        6,
+        10
       ]
     }
   ],
@@ -78,5 +72,6 @@
   "thumbBg": "ts003/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "ts003/audio.mp3",
-  "thumbFace": "64% 36%"
+  "thumbFace": "64% 36%",
+  "footageOffset": 2
 }

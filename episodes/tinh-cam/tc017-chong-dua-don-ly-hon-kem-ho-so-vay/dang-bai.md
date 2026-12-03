@@ -26,20 +26,22 @@ Nếu là bạn, khi chồng đưa đơn ly hôn kèm tờ bảo lãnh hai nghì
 
 ## Caption TikTok
 
-```
-Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–6 (20:01), phần 2 = ch.7–11 (17:22). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 2/3)
+Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 1/2) | Quýt Nhỏ Audio 0032
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Phan Nghi gọi cho ai, và vì sao nói: Chị ta nói đúng? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 3/3)
+Chồng đặt đơn ly hôn cạnh hồ sơ vay, trang cuối ghi tôi bảo lãnh 2.834 vạn tệ (Phần 2/2) | Quýt Nhỏ Audio 0032
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

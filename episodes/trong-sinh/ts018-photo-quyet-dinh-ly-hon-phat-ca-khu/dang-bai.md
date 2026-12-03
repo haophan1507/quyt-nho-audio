@@ -28,20 +28,22 @@ Nếu là Thái Tử Lam, bạn có photo biên bản hòa giải phát cho cả
 
 ## Caption TikTok
 
-```
-Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (15:32), phần 2 = ch.6–10 (14:45). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 2/3)
+Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 1/2) | Quýt Nhỏ Audio 0037
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Ở phòng hòa giải, cô sẽ đặt lên bàn thứ gì? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 3/3)
+Trọng sinh, tôi photo 200 bản biên bản ly hôn, gạch đỏ 1 dòng, phát cho cả khu (Phần 2/2) | Quýt Nhỏ Audio 0037
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

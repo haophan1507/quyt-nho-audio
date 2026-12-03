@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Tô Nhiên (tôi), Cố Dịch, Bạch Uyển Uyển, chú Lục (Lục Thâm), Chu Hân; chi tiết trong outline.md |
 | Bối cảnh | Hải Thành, hiện đại, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~39 phút (~7.090 chữ); viết dày + 4 vòng mới (đã duyệt 2026-11-20) |
-| Chia phần TikTok | 3 phần, ch.1–6 (~63% truyện, 2026-11-21): P1 ch.1–2 (treo: dòng tin cũ bỏ qua bảy năm), P2 ch.3–4 (treo: cả nhóm bàn chuyện chú Lục), P3 ch.5–6 (treo: "camera hành lang đã quay lại tất cả"). Ch.7–9 chỉ ở YouTube. |
+| Chia phần TikTok | 1 video trọn truyện; trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | minimax, speech-2.8-hd, tốc độ 1,2 (chi tiết ở `voice` trong `episode.json`) |
 | Footage: chủ đề, nguồn, tag | Vẽ acrylic lên đĩa tròn, cận cảnh tay; tag `paint-d` (`public/footage/paint-d/`), cắt từ video painting 2 giờ, đoạn 61:40–98:20; `dim` 0,15, `footageOffset` 0 |
 | Teaser TikTok 60–90 giây | |
@@ -49,3 +49,4 @@
 - 2026-11-24: render lại YouTube và 3 phần TikTok với tag `paint-d`, `dim` 0,15; sửa lỗi tràn RAM ffmpeg ở nền footage dọc; thời lượng khớp audio, độ sáng đã kiểm.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.

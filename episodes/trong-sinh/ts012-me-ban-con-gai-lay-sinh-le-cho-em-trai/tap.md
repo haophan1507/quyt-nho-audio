@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Cố Tịch (tôi); mẹ ruột (không tên: "mẹ" ch.1–2, sau đó "bà ta"); Cố Bảo (em trai); Chương Vĩ Khang và vợ (chú dì Chương, từ ch.3 gọi bố mẹ); Lỗ Doanh (cô ta); Ân Hạo (anh) |
 | Bối cảnh | Thôn Hòe Thụ và huyện thành, Trung Quốc hiện đại, tiền là tệ; trọng sinh ở đầu ch.1 lúc mười lăm tuổi |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~7.250 chữ ≈ 40 phút; thêm cảnh nhà họ Chương, lý lịch Lỗ Doanh, cuốn sổ tiết kiệm của bố (twist riêng), đổi kết mẹ ruột từ thực vật thành gãy chân |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3, ch.4–5 (~55% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 1 video trọn truyện; trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `puzzle`, `footageOffset` 0 (tag chưa tập nào dùng; 25:03, chỉ vừa đủ) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: do bạn gửi 2026-11-25 (tranh cô gái ôm sách (thay ảnh cô gái tết tóc)), `raw/ts012-thumb.webp` → `public/ts012/thumb-bg.jpg`; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-25: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ duyệt bìa, render video.
 - 2026-11-26: render xong bản ngang (24:53) và 3 phần TikTok; đã xem khung đầu, giữa, cuối; chưa nghe thử, chưa đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.

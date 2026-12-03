@@ -26,20 +26,22 @@ Nếu là bạn, khi những hàng chữ báo trước rằng mình sẽ mất c
 
 ## Caption TikTok
 
-```
-Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–6 (16:44), phần 2 = ch.7–11 (16:16). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 2/3)
+Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 1/2) | Quýt Nhỏ Audio 0020
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Thịnh Duệ đã thích cô từ bao giờ? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 3/3)
+Vừa ôm cổ chồng, trước mắt tôi hiện chữ: Nữ phụ sắp sảy thai, bị chồng đuổi đi (Phần 2/2) | Quýt Nhỏ Audio 0020
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

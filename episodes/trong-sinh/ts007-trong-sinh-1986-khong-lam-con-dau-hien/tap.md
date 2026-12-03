@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Hồng Quế Chi (tôi); Cốc Đạt (hắn); Kỳ Yên; Lỗ Tiểu Tuệ; Tất Hạo; ông Cốc, bà Cốc; anh Hoàng |
 | Bối cảnh | Trung Quốc 1986 đến năm 2000: thành phố công nghiệp, rồi Thượng Hải; mốc trọng sinh nêu ở ch.1 |
 | Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.000 chữ, ~39 phút; viết dày cảnh, khép vòng câu "xứng sao?", không kéo thêm |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5 (~62% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 1 video trọn truyện; trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8 (cùng giọng câu chào kênh), Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | Hoạt hình Ghibli đêm mưa, tiệm bánh, phố đèn; ấm tối (hợp không khí hoài cổ 1986); tag `night` (kho có sẵn trên máy, không tải thêm) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: thumbText trong episode.json (viết lại và duyệt 2026-11-22); ảnh: do bạn gửi 2026-11-22 (`raw/ts007-thumb.webp` → `public/ts007/thumb-bg.jpg`), neo mặt `thumbFace`; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-22: render xong youtube.mp4 (24:03), tiktok-01..03, bìa YouTube và 3 bìa TikTok; footage `night` chạy liền.
 - 2026-11-22: render lại youtube.mp4, tiktok-01..03 bằng ffmpeg, nền 0,15; bìa giữ nguyên.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.

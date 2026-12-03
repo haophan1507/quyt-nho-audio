@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Bành Tuyết Dao (tôi); Phạm Đình Vỹ (Vỹ); Phạm Tiểu Sa (Tiểu Sa); Mễ Tráng (hắn); Chúc Nhàn (Nhàn); bố mẹ chồng không tên |
 | Bối cảnh | Tế Nam hiện đại, nhà tập thể cũ sắp giải tỏa, chi nhánh Tân Gia Ba |
 | Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.360 chữ, ~41 phút; bỏ chuỗi lây bệnh, thêm cảnh ngân hàng, cú lật giải tỏa, tờ cam kết, kết quyên tiền (chi tiết trong `outline.md`) |
-| Chia phần TikTok | 3 phần: ch.1, ch.2, ch.3–4 (~52% chữ, dừng cuối ch.4); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–4 (13:24), ch.5–8 (12:24); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `craft`, `footageOffset` 2 (phát từ clip 03, 2x; ts001 phát từ clip 01) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: do bạn gửi 2026-11-25 (tranh cô gái áo đỏ che khăn (cắt 6% đáy bỏ watermark)), `raw/ts013-thumb.webp` → `public/ts013/thumb-bg.jpg`; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-25: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ duyệt bìa, render video.
 - 2026-11-26: render xong bản ngang (25:48) và 3 phần TikTok; đã xem khung đầu, giữa, cuối; chưa nghe thử, chưa đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–4 (13:24), ch.5–8 (12:24); caption mới trong dang-bai.md; video TikTok chưa render lại.

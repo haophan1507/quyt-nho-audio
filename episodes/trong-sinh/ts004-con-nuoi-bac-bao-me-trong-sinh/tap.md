@@ -15,7 +15,7 @@
 | Nhân vật: tên → cách gọi cố định | Ngũ Tố Hà (tôi), Ngũ Trân Châu ("Châu Châu"), Long Vĩ Khang ("nó"), Thích Bách Xuyên ("cậu"), Biên Chí Viễn ("anh Biên"), Phòng Tiểu Đình, dì Tĩnh, chú Phòng; chi tiết outline.md |
 | Bối cảnh | Nông thôn rồi thành phố Trung Quốc đầu những năm 2000, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~47 phút (~8.450 chữ); nguồn ~111 phút nên cắt gần một nửa (xem outline.md), không thêm vòng |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~63% chữ, dừng cuối ch.6 ở cửa nhà đối diện); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (15:19), ch.6–10 (13:38); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | chưa chốt (gợi ý: GenMax, minimax speech-2.8-hd, voice d99082f8 như các tập trước, tốc độ 1,2; giọng nữ trung niên hợp người mẹ) |
 | Footage: chủ đề, nguồn, tag | `bep` (nấu ăn, làm bánh; nguồn Bilibili), `footageOffset` 7 (2026-12-02). Tag `cook` đã bỏ: footage của kênh Nabong, bị khiếu nại bản quyền, gỡ video 0009 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: chưa có, gợi ý người mẹ trung niên khí chất, hoặc mẹ ôm con gái nhỏ; chưa có A/B |
@@ -37,3 +37,4 @@
 - 2026-11-23: sinh sẵn kịch bản bước 1–4 theo `references/kich-ban-hang-loat.md`; 10 chương, ~8.450 chữ, ~47 phút; dàn ý và chương chưa duyệt. Đổi toàn bộ tên so với nguồn (Lâm Trân Châu → Ngũ Trân Châu, Trần Diệu Dương → Long Vĩ Khang, Chu Húc → Thích Bách Xuyên, lão Dương → Biên Chí Viễn, Cao Đan Đan → Phòng Tiểu Đình, Hiểu Hà → Tố Hà).
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-02: video 0009 bị gỡ do khiếu nại bản quyền footage `cook`. Đổi sang tag `bep`, offset 7; render lại bản YouTube (28:56) và 3 phần TikTok; tải lên và hẹn 14:30 ngày 02/12 (https://youtu.be/N42fGUaEnoo); màn hình kết thúc nhập từ video 0041; kiểm tra bản quyền xong, không có thông báo.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (15:19), ch.6–10 (13:38); caption mới trong dang-bai.md; video TikTok chưa render lại.

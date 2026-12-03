@@ -1,6 +1,6 @@
 {
   "title": "Bạn thân để quên vàng cưới, kiếp này tôi gọi mẹ chồng cô ta đến kiểm trước mặt mọi người",
-  "footageTag": "bento",
+  "footageTag": "dan",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -52,18 +52,13 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
         5
+      ]
+    },
+    {
+      "chapters": [
+        6,
+        9
       ]
     }
   ],
@@ -73,5 +68,6 @@
   "thumbBg": "ts006/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "ts006/audio.mp3",
-  "thumbFace": "54% 38%"
+  "thumbFace": "54% 38%",
+  "footageOffset": 8
 }

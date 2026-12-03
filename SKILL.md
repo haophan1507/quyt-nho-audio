@@ -12,10 +12,10 @@ Mỗi truyện thành **một video dài khung ngang** cho YouTube và **một v
 | | YouTube (bản dài) | TikTok (theo chương) |
 |---|---|---|
 | Khung | Ngang 1920×1080, 30 fps, H.264; clip ngang trong ô 1600×900 chính giữa, viền nền kem (hai bên 160 px, trên dưới 90 px); clip dọc, vuông cao đủ khung, nằm giữa, nền kem hai bên | Dọc 1080×1920, 30 fps, H.264 |
-| Độ dài | 25–60 phút ≈ 7.300–17.400 chữ (~290 chữ/phút ở tốc độ 1,2), lệch nhẹ hai đầu được; độ dài theo truyện, không phải chỉ tiêu (2026-11-21); truyện nguồn có base ≥ 15 phút | **Một video mỗi truyện**, khoảng 50% truyện (thường 15–20 phút), dừng ở cú treo trước cao trào (2026-12-02) |
-| Cấu trúc | 8–12 chương, mỗi chương 900–1.400 chữ | Mở bằng hook cả truyện, kết bằng cú treo mạnh nhất quanh 50%, dẫn về YouTube |
-| Tên truyện | Một tên mỗi truyện (hook của tiêu đề), trùng chữ bìa (2026-12-01) | Cùng tên đó trên bìa và caption; không nhãn phần |
-| Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), logo ở góc trái trên khung nền; không thẻ chữ | Watermark logo; không nhãn, không thẻ chữ |
+| Độ dài | 25–60 phút ≈ 7.300–17.400 chữ (~290 chữ/phút ở tốc độ 1,2), lệch nhẹ hai đầu được; độ dài theo truyện, không phải chỉ tiêu (2026-11-21); truyện nguồn có base ≥ 15 phút | **Đăng trọn truyện**, chia phần 15–20 phút (30 phút: 2 phần, 40 phút: 3 phần), cắt ở cuối chương có cú treo (2026-12-03) |
+| Cấu trúc | 8–12 chương, mỗi chương 900–1.400 chữ | Phần 1 mở bằng hook cả truyện; mỗi phần (trừ phần cuối) kết bằng cú treo; phần cuối kết truyện |
+| Tên truyện | Một tên mỗi truyện (hook của tiêu đề), trùng chữ bìa (2026-12-01) | Cùng tên đó trên bìa và caption, kèm nhãn "Phần n/N" |
+| Chữ trên màn | Tên kênh đọc trong lời kể chương 1 (không chào ở giây 0), logo ở góc trái trên khung nền; không thẻ chữ | Watermark logo và nhãn "Phần n/N"; không thẻ chữ |
 | Ảnh bìa | 1280×720 render từ Remotion: nền kem, logo + hook + nút Subscribe bên trái, ảnh nhân vật khung tròn bên phải (`dang-bai.md` mục 2) | 1080×1920, cùng mẫu: logo, tên truyện ở trên, ảnh tròn ở dưới, không nút "PHẦN" (`dang-bai.md` mục 4) |
 
 Bảng này tóm tắt định dạng; thông số hình, độ tối, footage, giọng lấy theo `references/edit-yeu-cau.md`; độ dài, nhịp và cấu trúc chương lấy theo `references/truyen.md` và `references/van-phong.md`.

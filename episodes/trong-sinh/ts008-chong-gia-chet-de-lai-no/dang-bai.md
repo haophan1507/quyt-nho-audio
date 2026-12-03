@@ -26,20 +26,22 @@ Nếu là Chân Ngâm, ngay giữa tiệc đính hôn, bạn có để Giáp Tĩ
 
 ## Caption TikTok
 
-```
-Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (15:03), phần 2 = ch.6–10 (15:00). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 2/3)
+Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 1/2) | Quýt Nhỏ Audio 0017
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Bàn tay ấy khiến cô nhớ đến ai? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 3/3)
+Chồng giả chết để tôi gánh 300 triệu tệ nợ, trọng sinh, tôi không gánh nữa (Phần 2/2) | Quýt Nhỏ Audio 0017
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #lyhon #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

@@ -26,20 +26,22 @@ Nếu bị đuổi khỏi nhà sau hai mươi bốn năm làm thiên kim, bạn 
 
 ## Caption TikTok
 
-```
-Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thienkimgia #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–4 (12:36), phần 2 = ch.5–8 (14:46). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 2/3)
+Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 1/2) | Quýt Nhỏ Audio 0038
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #thienkimgia #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Gặp lại Sài Dao, kẻ thù từ nhà trẻ, thiên kim giả sẽ làm gì? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 3/3)
+Thiên kim giả bị đuổi khỏi hào môn, đi xin việc tôi nói: Từng làm tổng tài (Phần 2/2) | Quýt Nhỏ Audio 0038
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #thienkimgia #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

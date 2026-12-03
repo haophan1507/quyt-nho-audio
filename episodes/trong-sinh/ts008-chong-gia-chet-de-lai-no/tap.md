@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Chân Ngâm (tôi); Nông Khải (chồng sắp cưới, anh sinh đôi, "Khải"); Nông Việt (em sinh đôi thật, bị nhốt viện; kẻ giả gọi "Việt" ở ch.5–6, từ ch.7 gọi "Khải"); Giáp Tĩnh (bạch nguyệt quang, "Tĩnh", "cô ta"); bà Nông (mẹ chồng, không tên riêng); luật sư không tên. 4 tên riêng. |
 | Bối cảnh | Trung Quốc hiện đại, tập đoàn Nông thị, khách sạn tổ chức tiệc, sơn trang chân núi Trường Bạch (kiếp trước), viện điều dưỡng ở nước ngoài; tiền là tệ; không ghi năm bằng số. Mốc trọng sinh: ch.1, mười năm trước đêm tân hôn kiếp trước. |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, 8.718 chữ, ~48 phút. Dựng lại từ nguồn ~10.150 chữ Hán: thêm tin nhắn lạ (Tĩnh), chiếc đồng hồ của bà Nông, phép thử tay trái/tay phải, ghi âm trốn tìm hai mươi năm; đổi kết thành thế kẹt hai thân phận; bỏ cảnh phụ sơn trang và nhân vật luật sư. |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~59% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (15:03), ch.6–10 (15:00); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `anime` (kho có sẵn trên máy, không tải thêm) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json; ảnh: do bạn gửi 2026-11-23 (ảnh minh họa cô dâu voan trắng, `raw/ts008-thumb.png` → `public/ts008/thumb-bg.jpg`, đã cắt watermark ở đáy), `thumbFace` 55% 39%; chưa có A/B |
@@ -43,3 +43,4 @@
 - 2026-11-23: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ render video.
 - 2026-11-23: render xong youtube.mp4 (30:02), tiktok-01..03, bìa YouTube và 3 bìa TikTok; đã xem khung đầu và cuối.
 - 2026-11-25: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (15:03), ch.6–10 (15:00); caption mới trong dang-bai.md; video TikTok chưa render lại.

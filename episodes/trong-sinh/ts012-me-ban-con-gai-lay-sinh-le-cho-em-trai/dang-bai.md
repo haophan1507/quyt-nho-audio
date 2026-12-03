@@ -26,20 +26,11 @@ Nếu là Cố Tịch, bạn có cắt đứt quan hệ với mẹ ruột và nh
 
 ## Caption TikTok
 
-```
-Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-03): ch.1–9 (24:54). Bìa: `out/tiktok-01-cover.png` (cần render lại).
 
 ```
-Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh (Phần 2/3)
+Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh | Quýt Nhỏ Audio 0025
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Mẹ bán tôi cho lão ế 40 tuổi lấy 20 vạn cho em trai cưới vợ, tôi trọng sinh (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

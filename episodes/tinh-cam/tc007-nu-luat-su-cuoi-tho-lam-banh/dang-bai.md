@@ -26,20 +26,22 @@ Nếu là Ôn Lam, bạn có tha thứ cho Kỷ Diễn sau khi biết anh giấu
 
 ## Caption TikTok
 
-```
-Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #thanphanan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (15:19), phần 2 = ch.6–10 (15:36). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 2/3)
+Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 1/2) | Quýt Nhỏ Audio 0012
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #thanphanan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Người chồng thợ làm bánh đã giấu cô chuyện gì về bố mẹ mình? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 3/3)
+Cưới thợ làm bánh nghèo, nửa đêm tôi thấy chồng một tay ghìm côn đồ vào tường (Phần 2/2) | Quýt Nhỏ Audio 0012
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #thanphanan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

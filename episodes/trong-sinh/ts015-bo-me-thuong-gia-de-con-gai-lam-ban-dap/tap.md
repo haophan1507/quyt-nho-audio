@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Đàm Chiêu Đệ (sau là Đàm Tịnh) → tôi; Đàm Tông Bảo → Bảo; Phạm Doanh → Phạm Doanh; giáo sư Hầu Kiên → thầy Hầu Kiên; bố, mẹ không tên |
 | Bối cảnh | Hải Thành hiện đại, bệnh viện (khoa phụ sản), bãi biển Tam Á; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~6.200 chữ ≈ 35 phút; giữ mạch nguồn, thêm thầy Hầu Kiên và chi tiết lưu phiếu khám (xem `outline.md`) |
-| Chia phần TikTok | 3 phần: ch.1, ch.2–3, ch.4–5 (~61% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 1 video trọn truyện; trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `acrylic`, `footageOffset` 22 (clip 23–24, đoạn chưa tập nào dùng; dừng trước nút Subscribe ở 24@586s) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: do bạn gửi 2026-11-25 (nữ bác sĩ đeo kính), `raw/ts015-thumb.webp` → `public/ts015/thumb-bg.jpg`; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-25: ảnh bìa từ ảnh gửi; render thumb.png và 3 bìa TikTok; chờ duyệt bìa, render video.
 - 2026-11-26: render xong bản ngang (21:49) và 3 phần TikTok; đã xem khung đầu, giữa, cuối; chưa nghe thử, chưa đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.

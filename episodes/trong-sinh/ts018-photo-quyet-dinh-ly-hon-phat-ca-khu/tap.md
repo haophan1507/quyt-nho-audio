@@ -15,7 +15,7 @@
 | Nhân vật: tên → cách gọi cố định | Thái Tử Lam (tôi; "Lam"), Từ Dự Châu (chồng; "Dự Châu"; ngôi ba "anh"), Âu Túy Nhi (nhân tình; "Túy Nhi"; "cô ta"), Từ Quỳnh (mẹ chồng; "mẹ chồng"), thím Mai (hàng xóm); chi tiết outline.md |
 | Bối cảnh | Thành phố cấp tỉnh phía bắc rồi chuyển sang thành phố phương Nam Hải Vân, Trung Quốc hiện đại, tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~48 phút (~8.721 chữ); nguồn ~65 phút nên cắt một phần ba, thêm vòng khổ nhục kế của mẹ chồng và tin nhắn xin lỗi của Túy Nhi (xem outline.md) |
-| Chia phần TikTok | 3 phần: ch.1, ch.2–3, ch.4–5 (~51% chữ, dừng ở cú treo); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (15:32), ch.6–10 (14:45); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `cake`, `footageOffset` 6 (mở từ clip 07, khác điểm vào các tập cùng tag); dim 0.15 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` "Chồng ngoại tình,|tôi photo|*hai trăm bản*|phát cả khu phố"; ảnh: do bạn gửi 2026-11-26 (phụ nữ, mặt 43% 38%), `raw/ts018-thumb.webp` → `public/ts018/thumb-bg.jpg`, thumbZoom 0.66, coverZoom 0.73; chưa có A/B |
@@ -38,3 +38,4 @@
 - 2026-11-23: viết lại toàn bộ outline và 10 chương sau khi soát (bản đầu câu vô nghĩa, lời kể rời rạc). Đổi hook: photo ngay ngày sau khi nhận biên bản hòa giải. `normalize-vi` sạch; chưa nghe thử, chưa duyệt.
 - 2026-11-27: gen giọng, footage `cake` từ clip 07, ảnh bìa; render xong YouTube (30:16), 3 phần TikTok + bìa, thumb; đã xem lướt khung đầu, giữa, cuối.
 - 2026-11-27: đã đăng YouTube (lên lịch); TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (15:32), ch.6–10 (14:45); caption mới trong dang-bai.md; video TikTok chưa render lại.

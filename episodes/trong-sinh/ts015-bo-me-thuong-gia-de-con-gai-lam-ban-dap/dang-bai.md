@@ -26,20 +26,11 @@ Nếu là Đàm Chiêu Đệ, bạn có đóng cửa phòng khám khi bố mẹ 
 
 ## Caption TikTok
 
-```
-Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-03): ch.1–8 (21:49). Bìa: `out/tiktok-01-cover.png` (cần render lại).
 
 ```
-Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản (Phần 2/3)
+Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản | Quýt Nhỏ Audio 0031
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Bố mẹ cắt thuốc ung thư của tôi để mua xe cho em, sống lại tôi đòi nửa tài sản (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #giadinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

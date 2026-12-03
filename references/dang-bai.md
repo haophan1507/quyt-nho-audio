@@ -156,16 +156,17 @@ Công thức cho mọi tập (chuẩn từ 2026-11-24). Ghi vào `dang-bai.md` t
 - Khi đăng: tải ảnh lên làm bìa tùy chỉnh. Nếu nơi đăng chỉ cho chọn khung từ video, chọn khung đầu (chưa kiểm chứng tùy chọn tải ảnh trên từng phiên bản app).
 
 ```
-<tên truyện> | Quýt Nhỏ Audio <số>
+<tên truyện> (Phần n/N) | Quýt Nhỏ Audio <số>
 #truyenaudio #truyenngan #quytnhoaudio #<thể loại> #<motif> #xuhuong
-Nghe trọn truyện trên YouTube: <Tên kênh>
 ```
 
-- Câu đầu caption là tên truyện, chép từ tiêu đề YouTube (bỏ đuôi ` | Quýt Nhỏ Audio <số>`). Tập cũ nhiều phần thì caption chỉ khác "(Phần n/N)"; 6 hashtag: 4 hashtag cụ thể cộng hashtag kênh `#quytnhoaudio` và `#xuhuong` (cả hai bắt buộc, 2026-12-01); không dồn thêm #fyp #viral.
-- Dòng dẫn về YouTube nêu lý do cụ thể; mỗi phần **một** lời kêu gọi. Link YouTube để ở bio.
+Caption chỉ có hai dòng trên (2026-12-03); truyện đăng một video thì bỏ "(Phần n/N)". Lời kêu gọi nằm ở bình luận ghim: phần chưa phải phần cuối ghi câu hỏi gợi tò mò về cú treo, rồi "Phần n+1 đã lên, bấm vào kênh xem tiếp nhé!"; phần cuối dùng câu hỏi ở mục "Câu hỏi ghim bình luận" của tập.
+
+- Câu đầu caption là tên truyện, chép từ tiêu đề YouTube (bỏ đuôi ` | Quýt Nhỏ Audio <số>`). Các phần của một truyện chỉ khác "(Phần n/N)" trong caption; 6 hashtag: 4 hashtag cụ thể cộng hashtag kênh `#quytnhoaudio` và `#xuhuong` (cả hai bắt buộc, 2026-12-01); không dồn thêm #fyp #viral.
+- Mỗi phần **một** lời kêu gọi, đặt ở bình luận ghim. Link YouTube để ở bio.
 - Dùng audio gốc (giọng kể), không gắn nhạc trend.
-- TikTok chỉ có một video (~50% truyện, dừng ở cú treo gây tò mò; chuẩn ở `edit-yeu-cau.md` mục Khung hình), là lời mời sang YouTube: bình luận ghim nêu đúng điều người xem đang tò mò (ví dụ "Đoạn camera quay được gì?").
-- Mỗi truyện một video, đăng cùng giờ với tập YouTube hoặc ngay sau đó; ghim bình luận dẫn về YouTube.
+- TikTok đăng trọn truyện, chia phần 15–20 phút (chuẩn ở `edit-yeu-cau.md` mục Khung hình). Mỗi phần trừ phần cuối dừng ở cú treo; caption ghi "(Phần n/N)", bình luận ghim nêu điều người xem đang tò mò và chỗ xem phần tiếp (ví dụ "Phần 2 đã lên, giọng cô gái là ai?").
+- Các phần của một truyện đăng liền nhau (cùng ngày hoặc ngày kế tiếp), theo đúng thứ tự; ghim bình luận dẫn về YouTube.
 - Phần dài hơn 1 phút mới đủ điều kiện Creator Rewards (kiểm tra điều kiện hiện hành). Phần dưới 3 phút đăng lại được làm YouTube Shorts.
 - Khai báo AI của TikTok: kiểm tra mục khai báo trước khi đăng (chưa kiểm chứng).
 

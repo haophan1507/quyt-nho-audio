@@ -26,20 +26,22 @@ Nếu là Giang Niệm Chi, bạn có tha thứ cho một người chồng yêu 
 
 ## Caption TikTok
 
-```
-Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (18:24), phần 2 = ch.6–10 (17:35). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+
+Phần 1:
 
 ```
-Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 2/3)
+Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 1/2) | Quýt Nhỏ Audio 0023
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Vì sao cái gật đầu ấy lại là sai lầm? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 3/3)
+Vừa ly hôn đã chết cùng chồng cũ, trọng sinh về lớp 11, anh hỏi: Em cũng về à? (Phần 2/2) | Quýt Nhỏ Audio 0023
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

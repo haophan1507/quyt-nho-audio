@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Sài Thư Ý (tôi; mẹ gọi "Ý", Phù Kỳ gọi "Ý Ý"), Sài Ánh (chị), Phù Kỳ (anh), Đặng Lệ Chi, đạo diễn Thương Bân, giáo sư Trì Hạnh, mẹ, bố; chi tiết outline.md |
 | Bối cảnh | Bắc Kinh, hiện đại, trường nữ sinh Thục Đức, công ty chip Hằng Tâm, tập đoàn Phù thị; tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 11 chương, ~56 phút (~10.130 chữ); cắt đoạn chuyên môn phòng thí nghiệm; thêm cảnh mẹ và cây đèn, chứng cứ xoài, chìa khóa két của chị, đèn dán sơn vàng |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~52% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–6 (17:50), ch.7–11 (16:27); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8 (cùng giọng câu chào kênh), Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | Hoạt hình Ghibli nấu ăn, bếp nhà, rừng; ấm sáng; tag `anime` (kho có sẵn trên máy, không tải thêm) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: thumbText trong episode.json (sửa và duyệt 2026-11-22); ảnh: do bạn gửi 2026-11-22 (`raw/ts005-thumb.webp` → `public/ts005/thumb-bg.jpg`), neo mặt `thumbFace`; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-22: render xong youtube.mp4 (34:16), tiktok-01..03, bìa YouTube và 3 bìa TikTok; footage `anime` chạy liền.
 - 2026-11-22: render lại youtube.mp4, tiktok-01..03 bằng ffmpeg, nền 0,15; bìa giữ nguyên.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–6 (17:50), ch.7–11 (16:27); caption mới trong dang-bai.md; video TikTok chưa render lại.

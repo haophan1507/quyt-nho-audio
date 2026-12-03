@@ -1,6 +1,6 @@
 {
   "title": "Sống lại đêm tân hôn, tôi đòi ly hôn ngay sáng hôm sau",
-  "footageTag": "night",
+  "footageTag": "bep",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -48,18 +48,7 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5
+        8
       ]
     }
   ],
@@ -69,5 +58,6 @@
   "thumbBg": "ts007/thumb-bg.jpg",
   "introSec": 3.99,
   "audioSrc": "ts007/audio.mp3",
-  "thumbFace": "50% 28%"
+  "thumbFace": "50% 28%",
+  "footageOffset": 5
 }

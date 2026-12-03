@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Sở Tử Hân (tôi; chồng gọi "Tử Hân", mẹ chồng "Hân Hân"); Cao Thiên Dật (chồng; "Thiên Dật", ngôi ba "anh ta"); Phan Nghi (giám đốc tài chính, nhân tình; "Phan Nghi", "cô ta"); Quý Lam (bạn thân, luật sư; "Lam"); chú Trương (bảo vệ kho). Bố mẹ chồng, bác thợ cả, quản lý ngân hàng gọi theo chức danh. Bản nguồn: Giang Vãn, Chu Thừa An, Lâm Mạn, Trình Lam, Tưởng thúc |
 | Bối cảnh | Thê Xuyên hiện đại: nhà ở Thê Hồ, xưởng đèn Triều Sinh, ngân hàng Hoa Thành, khách sạn Thanh Hòa, công ty Minh Tự; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 11 chương, ~11.150 chữ ≈ 62 phút (180 chữ/phút; hơi vượt khung, ở tốc độ giọng 1,2 ngắn hơn). Cắt thuật ngữ tài chính, dồn nhân vật phụ; thêm mốc thời gian của mưu "bảo lãnh trước, ly hôn sau", thư mục hồ sơ "mọi năm" của nữ chính, mẹ chồng lỡ gửi ảnh, bố chồng đứng về phía nữ chính (chi tiết ở `outline.md`) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~53% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–6 (20:01), ch.7–11 (17:22); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, giọng d99082f8 (như tc001–tc008), tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | `acrylic`, footageOffset 19: vào ở clip acrylic-20, khác điểm vào của các tập khác cùng tag |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -44,3 +44,4 @@
 - 2026-11-24: thêm ảnh nhân vật bìa (`public/tc017/thumb-bg.jpg`), render thumb.png; bìa TikTok render tự động sau build-audio.
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–6 (20:01), ch.7–11 (17:22); caption mới trong dang-bai.md; video TikTok chưa render lại.

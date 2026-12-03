@@ -26,20 +26,11 @@ Nếu là Tô Nhiên, sau bảy năm chịu đựng những lần Uyển Uyển 
 
 ## Caption TikTok
 
-```
-Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-03): ch.1–9 (25:42). Bìa: `out/tiktok-01-cover.png` (cần render lại).
 
 ```
-Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta (Phần 2/3)
+Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta | Quýt Nhỏ Audio 0002
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #baothu #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

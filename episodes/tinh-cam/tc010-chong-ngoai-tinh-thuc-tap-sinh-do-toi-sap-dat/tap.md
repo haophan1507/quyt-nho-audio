@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Hàn Vi (tôi; "Vi Vi"); Triệu Duật (chồng, "Duật", ngôi ba "anh ta"); Đàm Yên Yên (thực tập sinh, "Yên Yên", "cô ta"); Quan Khiêm (chú họ, chủ Vân Khê; kể gọi "Khiêm", ngôi ba "anh"); Khổng Ngân (bạn thân, "Ngân"); đồng nghiệp tóc rẽ ngôi (không tên). Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: Bắc Kinh (quận Triều Dương, khách sạn lưng chừng núi), Hải Thành (chuyến đi giả), Singapore (vé của Duật); tiền là tệ; không ghi năm bằng số |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~9.060 chữ, ~50 phút. Cắt thoại sến của bản nguồn; thêm vòng hóa đơn bảo trì ma và dòng tiền qua thẻ Yên Yên (ch.2, 5), vòng quỳ lần hai và vé một chiều (ch.7), Khiêm là chủ Vân Khê nộp đơn song song (ch.3, 8–10), hồ sơ bảo vệ Yên Yên (ch.6, 10); gộp Lý Huy thành đồng nghiệp không tên |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~57% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (14:42), ch.6–10 (16:50); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, giọng d99082f8 (như tc001–tc008), tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | `acrylic`, footageOffset 3: vào ở clip acrylic-04, khác điểm vào của các tập khác cùng tag |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -43,3 +43,4 @@
 - 2026-11-24: thêm ảnh nhân vật bìa (`public/tc010/thumb-bg.jpg`), render thumb.png; bìa TikTok render tự động sau build-audio.
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-25: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (14:42), ch.6–10 (16:50); caption mới trong dang-bai.md; video TikTok chưa render lại.

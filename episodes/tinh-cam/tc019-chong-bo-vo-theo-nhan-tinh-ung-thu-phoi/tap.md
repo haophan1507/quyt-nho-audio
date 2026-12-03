@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Diêu Mạn (tôi); Âu Quân (chồng, "anh ta"); Hồ Nhược Lan (nhân tình, "cô ta"); Bách (con trai 13 tuổi); Hân (con gái 10 tuổi); Tiệp (bạn hóng hớt); mẹ chồng cũ và ông dượng (không tên). Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại, Trường Sa; chuỗi nhà hàng Kim Thực Phường; chuyến đi Tân Cương; tiền là tệ; không ghi năm bằng số |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~8.170 chữ, ~45 phút. Gom bản khung ~60 phút còn ~45; cảnh bắt quả tang kể gián tiếp; thêm motif ba lần hỏi, bạn Tiệp, tôi chủ động tung tin và gom bằng chứng, cành hoa giấy; chương 10 là ngoại truyện của chồng với twist phép tính tái hôn |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~58% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–5 (13:46), ch.6–10 (14:19); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, giọng d99082f8 (như tc001–tc008), tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | `night`, footageOffset 2: vào ở clip night-03, khác điểm vào của các tập khác cùng tag |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -43,3 +43,4 @@
 - 2026-11-24: thêm ảnh nhân vật bìa (`public/tc019/thumb-bg.jpg`), render thumb.png; bìa TikTok render tự động sau build-audio.
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (13:46), ch.6–10 (14:19); caption mới trong dang-bai.md; video TikTok chưa render lại.

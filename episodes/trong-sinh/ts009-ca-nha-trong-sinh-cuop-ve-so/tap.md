@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Tôi: Liên Thanh Vi; em gái Liên Gia Nguyệt; bố Liên Bảo Quốc; mẹ Hoa Quế Phương; bạn trai cũ Đinh Hạo Quân (bảng đầy đủ ở `outline.md`) |
 | Bối cảnh | Hải Thành hiện đại, đại học Hải Thành; mốc trọng sinh: chín ngày trước kỳ quay số, nữ chính hai mươi tuổi |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~8.300 chữ, ~46 phút; thêm vòng chủ nợ, vòng đeo định vị, cảnh kể vận may; làm nhẹ kết em gái (xem `outline.md`) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5 (~56% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–4 (12:26), ch.5–9 (16:01); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8, Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | tag `paint` nạp lại 2026-12-01: tô marker, Bilibili BV1edQcBsECM, bỏ 36 giây đầu, crop chữ góc trái trên |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json; ảnh: do bạn gửi 2026-11-23 (ảnh minh họa cô gái đọc sách bên cửa sổ, `raw/ts009-thumb.png` → `public/ts009/thumb-bg.jpg`, đã cắt watermark ở đáy), `thumbFace` 56% 31%; chưa có A/B |
@@ -44,3 +44,4 @@
 - 2026-11-23: render xong youtube.mp4 (28:26), tiktok-01..03, bìa YouTube và 3 bìa TikTok; đã xem khung đầu và cuối.
 - 2026-11-25: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: nạp footage mới từ Bilibili (BV1edQcBsECM), render lại youtube.mp4 theo khung chữ L; chưa tải bản này lên YouTube.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–4 (12:26), ch.5–9 (16:01); caption mới trong dang-bai.md; video TikTok chưa render lại.

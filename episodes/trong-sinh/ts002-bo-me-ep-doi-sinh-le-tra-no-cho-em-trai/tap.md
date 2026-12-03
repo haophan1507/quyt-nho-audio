@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Mâu Ngọc Tịnh (tôi); Úc Dật Hiên (Hiên/anh); Mâu Bảo Khôi (Khôi); Nhậm Sương Nhi (Sương Nhi); Cừu Phi (anh Phi); bố, mẹ; An An; Nhị Lại |
 | Bối cảnh | Hải Thành, huyện Bình Tây, hiện đại, tiền tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~8.960 chữ ≈ 50 phút; mỗi bước nguồn thành một vòng, thêm anh Phi, em dâu lộ giọng ngày chết, giấy báo thi ở kết |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5–6 (~58% chữ, dừng cuối ch.6); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–6 (0:00–18:05, dừng ở giọng bạn gái Khôi), ch.7–10 (~13:26); trọn truyện |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax, minimax speech-2.8-hd, voice d99082f8 (cùng giọng câu chào kênh), Vietnamese, tốc độ 1,2 |
 | Footage: chủ đề, nguồn, tag | Dán sticker vào tranh cảnh có sẵn (nhà, phòng) bằng nhíp, cận cảnh; tag `scene` (một nguồn, chạy liền từng clip) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: thumbText trong episode.json (sửa và duyệt 2026-11-22); ảnh: do bạn gửi 2026-11-22 (`raw/ts002-thumb.webp` → `public/ts002/thumb-bg.jpg`), neo mặt `thumbFace`; chưa có A/B |
@@ -45,3 +45,4 @@
 - 2026-11-22: render xong youtube.mp4 (31:31), tiktok-01..03 (5:42, 6:06, 6:14), bìa YouTube và 3 bìa TikTok; footage `scene` chạy liền.
 - 2026-11-22: render lại youtube.mp4, tiktok-01..03 bằng ffmpeg, nền 0,15; bìa giữ nguyên.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
+- 2026-12-03: TikTok đổi sang đăng trọn truyện, chia ch.1–6 / ch.7–10; render lại tiktok-01, tiktok-02 và hai bìa.

@@ -28,20 +28,11 @@ Nếu là Chiêu Tâm, bạn có nhường suất tuyển thẳng duy nhất c�
 
 ## Caption TikTok
 
-```
-Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-03): ch.1–8 (21:21). Bìa: `out/tiktok-01-cover.png` (cần render lại).
 
 ```
-Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm (Phần 2/3)
+Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm | Quýt Nhỏ Audio 0041
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Trọng sinh còn 62 ngày thi, cậu ấm ép tôi nhường suất tuyển thẳng, tôi ghi âm (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #thanhxuan #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

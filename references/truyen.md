@@ -75,7 +75,7 @@ Câu đầu tránh: lời chào, giới thiệu kênh, giải thích bối cản
 - Ít nhất một điểm ngoặt nhỏ; cứ 45–60 giây có một nhịp mới (thông tin mới, cảm xúc đổi chiều).
 - Chia theo điểm ngoặt, chấp nhận chương lệch nhau 1–2 phút; không cắt giữa cảnh cho đều.
 
-**Video TikTok ~50% truyện (15–20 phút)** (ước đoán từ hướng dẫn nội dung ngắn; số liệu gốc không công bố): giây 0–3 là toàn bộ hook bằng lời kể, nêu thẳng xung đột hoặc cái giá, không chào hỏi, không khoảng lặng đầu; cứ ~30–45 giây có một nhịp mới (thông tin lạ, đổi cảnh, đổi cảm xúc); nối các vế bằng "nhưng / vì vậy", không "rồi thì"; phần kết là cliffhanger dẫn sang YouTube; đừng kéo dài một chương ngắn cho đủ phút.
+**Mỗi phần TikTok 15–20 phút, đăng trọn truyện** (ước đoán từ hướng dẫn nội dung ngắn; số liệu gốc không công bố): giây 0–3 là toàn bộ hook bằng lời kể, nêu thẳng xung đột hoặc cái giá, không chào hỏi, không khoảng lặng đầu; cứ ~30–45 giây có một nhịp mới (thông tin lạ, đổi cảnh, đổi cảm xúc); nối các vế bằng "nhưng / vì vậy", không "rồi thì"; phần kết là cliffhanger dẫn sang YouTube; đừng kéo dài một chương ngắn cho đủ phút.
 
 **Kéo bình luận**: để nhân vật có một lỗi nhỏ gây tranh cãi; câu thoại đắt viết ngắn để dễ quay màn hình chia sẻ.
 

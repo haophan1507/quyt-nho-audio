@@ -26,20 +26,22 @@ Nếu là Hạ Vy, bạn có ký giấy bãi nại cho mẹ Tạ Hoài như ch�
 
 ## Caption TikTok
 
-```
-Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-03): phần 1 = ch.1–5 (15:18), phần 2 = ch.6–10 (15:28). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
+
+Phần 1:
 
 ```
-Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 2/3)
+Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 1/2) | Quýt Nhỏ Audio 0005
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Một tấm ảnh ba người lật ngược cả Giang Thành. Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 3/3)
+Mẹ chồng mở van ga giết tôi và con gái mới sinh! (Phần 2/2) | Quýt Nhỏ Audio 0005
 #truyenaudio #truyenngan #quytnhoaudio #trongsinh #mechong #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: Nếu là Hạ Vy, bạn có nhận Đào Yên vào làm hay quay xe đi như cô ấy?
