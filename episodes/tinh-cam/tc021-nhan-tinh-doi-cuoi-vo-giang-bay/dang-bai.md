@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Tiểu tam có bầu đến nhà đòi cưới, tôi tát cô ta rồi nhắn tin: Sắp thu lưới rồi | Quýt Nhỏ Audio XXXX
+Tiểu tam bụng bầu đòi cưới, chồng hét ly hôn, tôi lén nhắn: Sắp thu lưới rồi | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

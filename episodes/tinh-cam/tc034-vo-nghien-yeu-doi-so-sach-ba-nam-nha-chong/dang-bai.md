@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đáp: Cho con một đêm | Quýt Nhỏ Audio XXXX
+Mẹ chồng đòi 28 vạn cho em chồng, tôi lật sổ: 20 vạn đưa chồng vào túi cô ta | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

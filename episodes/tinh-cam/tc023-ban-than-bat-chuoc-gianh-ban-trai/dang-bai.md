@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Bạn thân mặc váy 12 vạn của tôi, gọi mẹ tôi là mẹ, tôi gạt tay: Mẹ chỉ của tôi | Quýt Nhỏ Audio XXXX
+Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ sẵn cùng 11 anh yêu của cô ta | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

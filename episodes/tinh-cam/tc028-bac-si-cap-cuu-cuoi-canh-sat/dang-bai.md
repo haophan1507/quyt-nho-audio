@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Cưới chớp nhoáng 45 ngày chưa nắm tay, đêm tân hôn chồng cảnh sát đi bắt người | Quýt Nhỏ Audio XXXX
+Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cửa bắt tôi về đồn | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

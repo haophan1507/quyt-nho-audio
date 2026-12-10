@@ -1,6 +1,6 @@
 # tc026: Dàn ý
 
-**Tổng**: 8 chương, ~7.150 chữ ≈ 40 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tâm sự, bối cảnh Thanh Đảo hiện đại, tiền là tệ.
+**Tổng**: 8 chương, ~7.300 chữ ≈ 25 phút (290 chữ/phút, đếm 2026-12-10). Ngôi thứ nhất, giọng nữ tâm sự, bối cảnh Thanh Đảo hiện đại, tiền là tệ.
 **Cách đủ độ dài**: bản nguồn (~8.500 chữ Hán) phần lớn là độc thoại nội tâm, ít sự kiện; dựng lại thành một vụ kiện có trục rõ. Giữ nền: cảnh tiệc trăm ngày, hồi tưởng sĩ diện (rượu mẫu cho anh họ), cái tát ở ngân hàng, mẹ làm thuyết khách, bữa cơm nhà mẹ với lời của bố dượng, kết tập sáo. Thêm mới: (1) thỏa thuận ly hôn ghi ba nghìn tệ mỗi tháng và cuốn sổ bìa xanh ghi "Chưa nhận" hai mươi bốn lần (nợ bảy vạn hai nghìn tệ), thành mục tiêu của cả truyện; (2) nhân vật luật sư Hoàng Quyên làm người hóng hớt và cố vấn; (3) vòng kiện thứ hai ở phiên hòa giải: sao kê lộ khoản cho anh họ vay ba vạn và chiếc túi hơn một vạn tặng cô bác sĩ, vả câu "tôi chỉ còn ba vạn"; (4) twist: bà Lôi đem sổ tiết kiệm và vòng cưới ra trả nợ thay, Nhan Tịnh từ chối để Lôi Cẩn tự trả; tòa trích sáu nghìn tệ mỗi tháng từ lương. Bỏ: đoạn tăng cân, các lát cắt hồi tưởng thai kỳ dài, cảnh tắt đèn cùng nhau. Lý do: bản nguồn thiếu kịch tính nên cần một trục đòi nợ có đích, một cú lật và cảnh vả mặt công khai; vẫn giữ giọng chữa lành nhẹ ở cuối.
 **Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Tôi kiện chồng cũ ra tòa vì hai năm anh ta không đưa một đồng tiền nuôi con. Anh ta gọi điện gào: Nhan Tịnh, cô bị thần kinh à? Tôi là bố của Mãn Mãn, cô dám kiện tôi thật sao! Tôi đáp: Lôi Cẩn, hẹn anh ở tòa án."
 
@@ -35,12 +35,12 @@ Xưng hô: tôi với Lôi Cẩn: tôi/anh, cứ gọi cả họ tên khi giận
 
 ### Chương 1. Hai chữ thần kinh (700 chữ)
 - **Hook mở**: hook cả truyện, rồi "Chuyện bắt đầu từ một chiều thứ bảy ở Thanh Đảo."
-- **Nội dung**: Mãn Mãn gọi điện báo bị gã say nắm tay; chèn câu chào kênh; tôi gọi Lôi Cẩn, anh ta chỉ biết ấp úng "nể mặt"; Bùi Tráng chửi "đồ thần kinh", Mãn Mãn bênh mẹ; tôi phóng xe đến khách sạn Hải Cảng.
+- **Nội dung**: Mãn Mãn gọi điện, gã say đang ép con bé uống rượu; chèn câu chào kênh; tôi gọi Lôi Cẩn, anh ta chỉ biết ấp úng "nể mặt"; Bùi Tráng chửi "đồ thần kinh", Mãn Mãn bênh mẹ; tôi phóng xe đến khách sạn Hải Cảng.
 - **Cliffhanger**: tin nhắn của Lôi Cẩn dọa kể cho mọi người "vì sao chúng ta ly hôn", trong khi chính tôi là người đưa đơn.
 
 ### Chương 2. Tiệc trăm ngày (868 chữ)
-- **Hook mở**: "Tôi bế đứa bé trăm ngày của người khác lên, đặt vào tay một gã say rượu."
-- **Nội dung**: tôi giật Mãn Mãn về; Bùi Tráng mỉa; tôi chuyển đứa bé nhà hắn sang tay người say, vợ hắn hét; ném ly; "Đừng để con gái sống thành bản sao của anh"; Lôi Cẩn gào "cô ngoại tình"; tôi che mắt Mãn Mãn, đòi chứng cứ hoặc ra công an; khách sảnh bên xách thức ăn sang hóng; "gặp nhau ở tòa".
+- **Hook mở**: "Giữa tiệc trăm ngày, tôi nắm chặt cổ tay một gã say rượu, dí ly rượu vào miệng hắn, cho tới khi hắn đỏ mặt trước cả phòng."
+- **Nội dung**: tôi giật Mãn Mãn về; Bùi Tráng mỉa; tôi nắm cổ tay Bùi Tráng, dí ly rượu vào miệng hắn đúng như hắn làm với con bé, vợ hắn bế con lùi ra xa; ném ly; "Đừng để con gái sống thành bản sao của anh"; Lôi Cẩn gào "cô ngoại tình"; tôi che mắt Mãn Mãn, đòi chứng cứ hoặc ra công an; khách sảnh bên xách thức ăn sang hóng; "gặp nhau ở tòa".
 - **Cliffhanger**: Mãn Mãn hỏi trên xe: "Mẹ ơi, thần kinh là gì vậy ạ?"
 
 ### Chương 3. Chiếc ô và hơn hai mươi chai rượu (895 chữ)
@@ -77,15 +77,13 @@ Xưng hô: tôi với Lôi Cẩn: tôi/anh, cứ gọi cả họ tên khi giận
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Theo chuẩn 2026-12-03 (đăng trọn truyện, `edit-yeu-cau.md`): ~7.300 chữ / 290 chữ mỗi phút ≈ 25 phút, dưới 26 phút nên đăng 1 video trọn truyện (không nhãn "Phần n/N").
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1574 | ~8.7 | Tôi kiện chồng cũ vì hai năm không đưa một đồng nuôi con, anh ta gào tôi là đồ thần kinh |
-| 2/3 | 3 | 895 | ~5.0 | Ly hôn là do tôi đề nghị, nên họ nhất định cho rằng tôi có nhân tình |
-| 3/3 | 4–5 | 1806 | ~10.0 | Tôi tát chồng cũ giữa ngân hàng rồi tự tay chuyển cho anh ta một vạn tệ |
+| 1/1 | 1–8 | 7298 | ~25,2 | Chồng cũ hai năm không đưa một đồng nuôi con. Tôi kiện, anh ta gọi điện gào: Cô bị thần kinh à? |
 
-Tỉ lệ đăng TikTok: 60% số chữ (chương 1–5 / 8 chương).
+Tỉ lệ đăng TikTok: 100% (trọn truyện).
 
 ## 5 phương án tiêu đề YouTube
 

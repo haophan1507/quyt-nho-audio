@@ -1,8 +1,8 @@
 # tc034: Dàn ý
 
-**Tổng**: 8 chương (2026-11-30 tách chương 6 cũ thành 6 và 7, viết thêm cho đủ ~8.000 chữ), ~5.650 chữ ≈ 31 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tỉnh táo, mỏ hỗn, bối cảnh Hải Thành hiện đại, tiền là tệ.
+**Tổng**: 8 chương (2026-11-30 tách chương 6 cũ thành 6 và 7, viết thêm cho đủ ~8.000 chữ), 8.003 chữ (2026-12-10) ≈ 27,6 phút (290 chữ/phút). Ngôi thứ nhất, giọng nữ tỉnh táo, mỏ hỗn, bối cảnh Hải Thành hiện đại, tiền là tệ.
 **Cách đủ độ dài**: nguồn ~5.900 chữ Hán (~36 phút) nhưng một nửa là hệ thống thưởng tiền, không hợp hiện thực. Bỏ hệ thống; thay bằng cuốn sổ sách chính tay tôi ghi (nghề kế toán) làm "vũ khí" xuyên truyện. Thêm hai vòng mới: (1) tôi đối chiếu sổ và phát hiện công ty khởi nghiệp của chồng đã bị hủy đăng ký từ hai năm trước, hai mươi vạn tệ tôi đưa thật ra thành tiền đặt cọc nhà của em chồng (ch.3, ch.5); (2) bà thông gia tương lai của em chồng bị mẹ chồng mời đến họp họ để ép tôi, thành người nghe số liệu nặng nhất (ch.4–5). Kết giữ tinh thần nguồn: ly hôn êm, chồng sau quen cô mới ngoan ngoãn giao lương, tôi chỉ nói "chúc họ hạnh phúc"; giữ kết đóng, lạnh. Lý do: truyện hiện thực, ít lật, nên cho cao trào ở cảnh đọc sổ và một cú lật vừa phải ở ch.3 và ch.5.
-**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Mẹ chồng bảo tôi chuyển hai mươi tám vạn tám nghìn tám trăm tệ cho em chồng lấy chồng. Tôi cầm dao thái dưa hấu, suýt đứt tay. Ba năm qua tôi gánh cả nhà họ, hôm đó tôi mới đọc lại sổ sách."
+**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu; 2026-12-10 khớp tiêu đề mới): mẹ chồng đòi hai mươi tám vạn tám nghìn tám trăm tệ cho em chồng, tôi xin một đêm; đêm đó đối chiếu sổ với sao kê, hai mươi vạn tệ đưa chồng góp vốn công ty có người nhận là chính em chồng; sáng hôm sau cả họ đến ép, tôi chỉ đọc sổ trước mặt cả nhà và bà thông gia.
 
 ## Bảng tên và cách gọi cố định
 
@@ -23,22 +23,25 @@ Xưng hô: tôi gọi bà "mẹ" bề mặt; Gia Hào gọi tôi "em", tôi gọ
 
 | Ch. | Tiêu đề | Chữ |
 |---|---|---|
-| 1 | Hai mươi tám vạn tám nghìn tám trăm tệ | 768 |
-| 2 | Cuốn sổ bìa xanh | 721 |
-| 3 | Công ty không còn tồn tại | 788 |
-| 4 | Họp họ, tôi chỉ đọc số | 856 |
-| 5 | Hai mươi vạn đi đâu | 805 |
-| 6 | Đơn ly hôn và bữa cơm cuối | 909 |
-| 7 | Chúc họ hạnh phúc | 799 |
+| 1 | Hai mươi tám vạn tám nghìn tám trăm tệ | 962 |
+| 2 | Cuốn sổ bìa xanh | 967 |
+| 3 | Công ty không còn tồn tại | 977 |
+| 4 | Họp họ, tôi chỉ đọc số | 1.099 |
+| 5 | Hai mươi vạn đi đâu | 1.005 |
+| 6 | Lần quỳ thứ ba | 927 |
+| 7 | Bữa cơm cuối, bát mì nhà mẹ | 912 |
+| 8 | Chúc họ hạnh phúc | 1.154 |
+
+Số chữ đếm trên `script/chNN.tts.txt` ngày 2026-12-10. Các mục chi tiết dưới viết theo bản 7 chương: mục "Chương 6" nay là chương 6 và 7, mục "Chương 7" nay là chương 8.
 
 ### Chương 1. Hai mươi tám vạn tám nghìn tám trăm tệ (768 chữ)
 - **Hook mở**: hook cả truyện, rồi "Chuyện bắt đầu từ một chiều kỷ niệm ba năm cưới."
-- **Nội dung**: tôi cắt dưa hấu trong bếp đón ngày kỷ niệm; mẹ chồng và Doanh Doanh kéo vali đến, ngồi xuống đòi hai mươi tám vạn tám nghìn tám trăm tệ cho nhà họ Chương, "mai chuyển". Chèn câu chào kênh. Tóm ba năm bằng dồn nhịp (hai mươi vạn "đầu tư", bỏ việc lương ba mươi vạn, túi hiệu, học nấu theo ý mẹ chồng). Doanh Doanh lướt điện thoại: "chị dâu hưởng phúc ba năm giờ đòi chia sẻ chút thôi". Gia Hào bóc tôm bỏ vào bát em gái, nói "em cứ ứng trước, anh có tiền sẽ trả". Câu này tôi nghe ba năm. Tôi nói: "Cho con một đêm."
+- **Nội dung**: tôi cắt dưa hấu trong bếp đón ngày kỷ niệm; mẹ chồng và Doanh Doanh kéo vali đến, ngồi xuống đòi hai mươi tám vạn tám nghìn tám trăm tệ cho nhà họ Chương, "mai chuyển". Chèn câu chào kênh. Tóm ba năm bằng dồn nhịp (hai mươi vạn "đầu tư", bỏ việc lương ba mươi vạn, hai chiếc túi hiệu, học nấu theo ý mẹ chồng). Doanh Doanh lướt điện thoại: "chị dâu hưởng phúc ba năm giờ đòi chia sẻ chút thôi". Gia Hào bóc tôm bỏ vào bát em gái, nói "em cứ ứng trước, anh có tiền sẽ trả". Câu này tôi nghe ba năm. Tôi nói: "Cho con một đêm."
 - **Cliffhanger**: tôi vào phòng làm việc, kéo ngăn dưới cùng, rút cuốn sổ bìa xanh bụi bặm. "Nghề của tôi là ghi sổ. Chỉ có tình yêu làm tôi quên đọc."
 
 ### Chương 2. Cuốn sổ bìa xanh (721 chữ)
 - **Hook mở**: "Tôi làm kế toán chín năm, ghi sổ cho công ty người ta từng đồng, vậy mà ba năm ghi sổ nhà mình tôi chưa mở lại một lần."
-- **Nội dung**: Gia Hào gõ cửa, giọng ngọt: "Mẹ nói hơi quá nhưng em nhường chút đi." Tôi hỏi: "Hai mươi vạn khi nào trả?" Anh ta: "Vợ chồng đừng nói tiền, tổn thương tình cảm." Tôi mở sổ: mỗi khoản có ngày, số tiền, ảnh chụp biên lai, từ lúc tôi thói quen ghi để nhớ chứ không để đòi. Tôi đọc trước một vài dòng cho anh ta nghe: tiền điện, tiền thuốc của mẹ chồng, ba chiếc túi của Doanh Doanh, bốn lần "bù lỗ công ty". Anh ta đổi giọng "em đang tính toán với chồng sao?". Tôi: "Em đang cộng." Anh ta bỏ đi. Tôi tắt đèn, đối chiếu sổ với sao kê ngân hàng lần đầu.
+- **Nội dung**: Gia Hào gõ cửa, giọng ngọt: "Mẹ nói hơi quá nhưng em nhường chút đi." Tôi hỏi: "Hai mươi vạn khi nào trả?" Anh ta: "Vợ chồng đừng nói tiền, tổn thương tình cảm." Tôi mở sổ: mỗi khoản có ngày, số tiền, ảnh chụp biên lai, từ lúc tôi thói quen ghi để nhớ chứ không để đòi. Tôi đọc trước một vài dòng cho anh ta nghe: tiền điện, tiền thuốc của mẹ chồng, hai chiếc túi của Doanh Doanh, khoản bốn vạn "lấp lỗ công ty" tháng thứ mười. Anh ta đổi giọng "em đang tính toán với chồng sao?". Tôi: "Em đang cộng." Anh ta bỏ đi. Tôi tắt đèn, đối chiếu sổ với sao kê ngân hàng lần đầu.
 - **Cliffhanger**: khoản hai mươi vạn tôi chuyển "đầu tư công ty", tên người nhận không phải tài khoản công ty Gia Hào. Là một cái tên khác.
 
 ### Chương 3. Công ty không còn tồn tại (788 chữ) [vòng mới: cú lật]
@@ -48,11 +51,11 @@ Xưng hô: tôi gọi bà "mẹ" bề mặt; Gia Hào gọi tôi "em", tôi gọ
 
 ### Chương 4. Họp họ, tôi chỉ đọc số (856 chữ) [vòng vả mặt 1]
 - **Hook mở**: "Mười giờ sáng, nhà tôi chật mười hai người, ai cũng đến để xem tôi bị mắng."
-- **Nội dung**: mẹ chồng mở màn bằng khổ nhục kế: khóc, kể nuôi con vất vả, con dâu quên ơn. Đại cô khuyên "đàn bà đừng mạnh miệng quá". Tôi gật đầu, rót trà cho từng người, rồi mở sổ. Không khóc, không mắng, chỉ đọc: tiền điện nước ba năm, tiền thuốc mẹ chồng, ba chiếc túi, tiền sửa nhà quê, "con trai bà chưa trả tiền ăn trưa của mình một ngày nào". Đọc đến tháng thứ mười tám thì nhị cô bắt đầu nhìn trần nhà. Mẹ chồng chặn: "Con không lo cho gia đình!" Tôi hỏi: "Vậy ba năm qua ai gánh chính?" Bà ta nói "con trai tôi" rồi tự im. Tôi đọc đoạn "nhà này đứng tên ai, trả bằng tiền ai". Đại cô ho khan. Bà thông gia (chưa biết gì) khẽ nhíu mày. Doanh Doanh đập bàn: "Chị đừng làm quá lên!"
-- **Cliffhanger**: tôi lật sang trang cuối: "Còn khoản cuối cùng, hai mươi vạn tệ, tôi muốn đọc trước mặt bà thông gia."
+- **Nội dung**: mẹ chồng mở màn bằng khổ nhục kế: khóc, kể nuôi con vất vả, con dâu quên ơn. Đại cô khuyên "đàn bà đừng mạnh miệng quá". Tôi gật đầu, rót trà cho từng người, rồi mở sổ. Không khóc, không mắng, chỉ đọc: tiền điện nước ba năm, tiền thuốc mẹ chồng, hai chiếc túi, tiền sửa nhà quê, "con trai bà chưa trả tiền ăn trưa của mình một ngày nào". Đọc đến tháng thứ mười tám thì nhị cô bắt đầu nhìn trần nhà. Mẹ chồng chặn: "Con không lo cho gia đình!" Tôi hỏi: "Vậy ba năm qua ai gánh chính?" Bà ta nói "con trai tôi" rồi tự im. Tôi đọc đoạn "nhà này đứng tên ai, trả bằng tiền ai". Đại cô ho khan. Bà thông gia (chưa biết gì) khẽ nhíu mày. Doanh Doanh đập bàn: "Chị đừng làm quá lên!"
+- **Cliffhanger** (cuối phần 1 TikTok): tôi nói muốn đọc khoản hai mươi vạn trước mặt bà thông gia, lật về trang đầu, rút tờ sao kê kẹp ở đó, đặt tay lên cột người nhận: người nhận đang ngồi trong phòng này và sắp làm con dâu nhà bà.
 
 ### Chương 5. Hai mươi vạn đi đâu (805 chữ) [cao trào]
-- **Hook mở**: "Đọc đến khoản hai mươi vạn, cả phòng khách chỉ còn tiếng kim giây."
+- **Hook mở** (đầu phần 2 TikTok, tự đứng được cho người xem mới): nhắc nhanh tình thế (cả họ ép chuyển hai mươi tám vạn tám nghìn tám trăm, tôi đọc sổ, khoản cuối là hai mươi vạn đưa chồng mà người nhận là em chồng), rồi "Đọc đến khoản hai mươi vạn, cả phòng khách chỉ còn nghe tiếng kim giây."
 - **Nội dung**: tôi trình bày: ngày chuyển, "đầu tư công ty Gia Hào", công ty đã bị hủy đăng ký hai năm, tiền chuyển vào tài khoản Doanh Doanh, thành tiền cọc căn hộ đứng tên Doanh Doanh và Chương Dục, tôi đưa tờ tra cứu in sẵn. Bà thông gia hỏi Doanh Doanh: "Căn hộ nhà họ Chương mua, tiền cọc là tiền con dâu cũ của người ta?" Doanh Doanh nói lắp "anh Hào bảo là tiền... anh ấy cho". Gia Hào cúi đầu. Mẹ chồng giãy: "Gia đình với nhau, ai biết đâu." Tôi nói chậm: "Con không kiện. Con chỉ muốn mọi người biết con từng là ai trong căn nhà này." Bà thông gia đứng dậy, nói họ sẽ về bàn lại, đòi tiền đặt cọc của Doanh Doanh phải rõ ràng. Hai cô giải tán: đại cô nhớ chồng đang đợi, nhị cô nhớ nồi canh. Gia Hào hỏi: "Em muốn gì?" Tôi đáp: "Hai mươi vạn, ly hôn, và chỗ ngồi trong nhà tôi mà không ai gọi tôi là con dâu hào phóng."
 - **Cliffhanger**: Gia Hào quỳ sụp xuống gạch: "Hòa, đừng ly hôn, anh sẽ đi làm." Tôi nhìn anh ta. "Anh đã nói câu này lần thứ ba."
 
@@ -70,17 +73,18 @@ Xưng hô: tôi gọi bà "mẹ" bề mặt; Gia Hào gọi tôi "em", tôi gọ
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 4; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Theo chuẩn 2026-12-03 (`references/edit-yeu-cau.md`): đăng trọn truyện, mỗi phần 15–20 phút, cắt ở cuối chương có cú treo gần mốc chia đều. Tổng 8.003 chữ chia 290 chữ mỗi phút ≈ 27,6 phút, nên chia 2 phần, cắt sau chương 4 (cú treo: người nhận hai mươi vạn đang ngồi trong phòng, sắp làm con dâu nhà bà thông gia).
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1 | 768 | ~4.3 | Mẹ chồng đòi tôi hai mươi tám vạn cho em chồng, tôi mở sổ ra đọc |
-| 2/3 | 2–3 | 1510 | ~8.4 | Ba năm tôi ghi sổ nhà chồng, chưa một lần mở lại |
-| 3/3 | 4 | 856 | ~4.8 | Mười hai người đến xem tôi bị mắng, tôi chỉ đọc số |
+| 1/2 | 1–4 | 4.005 | ~13,8 | Mẹ chồng đòi hai mươi tám vạn tám cho em chồng, sổ sách lộ ra hai mươi vạn đưa chồng nằm trong tài khoản em chồng |
+| 2/2 | 5–8 | 3.998 | ~13,8 | Nhắc nhanh tình thế họp họ, rồi đọc khoản hai mươi vạn trước mặt bà thông gia |
 
-Tỉ lệ đăng TikTok: 55% số chữ (chương 1–4 / 7 chương).
+Mỗi phần dưới 15 phút một chút, vẫn trong khoảng lệch 13–22 phút.
 
 ## 5 phương án tiêu đề YouTube
+
+**Chốt 2026-12-10** (theo số liệu kênh, thay các phương án dưới): `Mẹ chồng đòi 28 vạn cho em chồng, tôi lật sổ: 20 vạn đưa chồng vào túi cô ta | Quýt Nhỏ Audio XXXX`; tên cũ: `Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đáp: Cho con một đêm`.
 
 Chấm 1–5 theo (xung đột sớm, cụ thể, khoảng trống thông tin, khớp truyện) = tối đa 20.
 

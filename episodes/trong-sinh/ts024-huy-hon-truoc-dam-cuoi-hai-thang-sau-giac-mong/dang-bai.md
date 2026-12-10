@@ -5,16 +5,16 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Trọng sinh 2 tháng trước cưới, hôn phu từng đầu độc tôi, lần này tôi hủy hôn | Quýt Nhỏ Audio XXXX
+Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi hủy hôn | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube
 
 <!-- Copy từ đây đến hết dòng hashtag. -->
 
-🎧 Truyện ngắn audio trọng sinh: Kiếp trước hôn phu trói tay, đổ thuốc ngủ vào miệng tôi, hại chết ba mẹ tôi. Mở mắt, tôi về hai tháng trước cưới, tự tay hủy hôn.
+🎧 Truyện ngắn audio trọng sinh: Kiếp trước, người chồng tôi yêu mười sáu năm vì một cô gái khác mà hại chết tôi và ba mẹ tôi. Mở mắt, tôi về hai tháng trước cưới, tự tay hủy hôn.
 
-Quản Thiên Tầm, hai mươi sáu tuổi, kỹ sư Quản thị ở Hải Thành, sống lại hai tháng trước đám cưới với Nhiễm Thế Hoành, thanh mai mười sáu năm. Kiếp trước hắn bỏ thuốc vào ly sữa mỗi tối, phá phanh xe ba mẹ cô rồi nuốt trọn Quản thị, còn cô chết trong căn trọ. Kiếp này cô rút vốn khỏi Nhiễm thị rồi tuyên bố hủy hôn tại tiệc kỷ niệm hai mươi năm.
+Quản Thiên Tầm, hai mươi sáu tuổi, kỹ sư Quản thị ở Hải Thành, sống lại hai tháng trước đám cưới với Nhiễm Thế Hoành, thanh mai mười sáu năm. Kiếp trước hắn cưới cô vì tiền nhưng trong lòng chỉ có cô gái từng cứu mình, rồi trút hết oán hận lên vợ, hại cả nhà cô và nuốt trọn Quản thị. Kiếp này cô rút vốn khỏi Nhiễm thị, tuyên bố hủy hôn ngay giữa tiệc kỷ niệm hai mươi năm, để hắn và nhân tình tự trả giá.
 
 🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 

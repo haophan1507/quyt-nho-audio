@@ -1,5 +1,5 @@
 {
-  "title": "Bị bán về làng giá 1 vạn tệ, chồng chết vì ăn dưa muối, cả làng khen tôi ngoan",
+  "title": "Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng khen tôi ngoan",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -44,22 +44,17 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
         5
+      ]
+    },
+    {
+      "chapters": [
+        6,
+        9
       ]
     }
   ],
-  "thumbText": "Bị bán về làng giá 1 vạn tệ, chồng chết vì ăn dưa muối, cả làng *khen tôi ngoan*",
+  "thumbText": "Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng *khen tôi ngoan*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

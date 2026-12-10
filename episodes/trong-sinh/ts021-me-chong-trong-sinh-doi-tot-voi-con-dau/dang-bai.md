@@ -5,16 +5,16 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Mẹ chồng trọng sinh về ngày cưới con trai, con gái báo: Con dâu đòi hủy hôn! | Quýt Nhỏ Audio XXXX
+Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube
 
 <!-- Copy từ đây đến hết dòng hashtag. -->
 
-🎧 Truyện ngắn audio trọng sinh: Mẹ chồng Tần Diệu Bích mở mắt giữa phòng nghỉ khách sạn, nhận ra hôm nay là ngày cưới con trai, chị gái đang xúi bà đòi sính lễ.
+🎧 Truyện ngắn audio trọng sinh: Ngay ngày cưới, con dâu đòi hủy hôn. Bà mẹ chồng sống lại, lần này không đòi sính lễ mà bước vào phòng cô dâu cúi đầu xin lỗi.
 
-Tần Diệu Bích, năm mươi tám tuổi, từng là mẹ chồng cay nghiệt và chết một mình trong bệnh viện huyện. Mở mắt ra, bà đang ở ngày cưới của con trai, đúng lúc chị gái Tần Chi Loan xúi bà đòi con dâu Vi Hoài Vân nộp sính lễ. Lần này bà từ chối, vào phòng thay đồ xin lỗi cô dâu và quyết đối xử tử tế để không chết cô đơn lần nữa.
+Kiếp trước, Tần Diệu Bích nghe lời chị gái, đòi con dâu đưa tiền sính lễ ra trả tiền tiệc ngay trong ngày cưới, bị con dâu mỉa trước mặt cả họ, rồi chết một mình trong bệnh viện huyện, con trai không vào thăm lần nào. Mở mắt ra, bà trở về đúng sáng hôm cưới, lúc con dâu Vi Hoài Vân đang đòi hủy hôn. Lần này bà gạt lời chị gái Tần Chi Loan, quát con gái Minh Uyên, xin lỗi cô dâu, và học lại từ đầu cách làm một người mẹ chồng tử tế: từ phong bao dâng trà, chiếc vòng vàng con dâu tặng, chiêu giả ốm chị gái bày, đến tháng ở cữ của con dâu.
 
 🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
@@ -24,4 +24,4 @@ Tần Diệu Bích, năm mươi tám tuổi, từng là mẹ chồng cay nghiệ
 
 ## Câu hỏi ghim bình luận
 
-Nếu là Tần Diệu Bích, bạn có đủ can đảm quỳ xin lỗi con dâu ngay trong ngày cưới, trước mặt họ hàng không? Bạn nghĩ một lời xin lỗi muộn có thể vá lại bao nhiêu năm tổn thương?
+Nếu là Tần Diệu Bích, bạn có đủ can đảm cúi đầu xin lỗi con dâu ngay trong ngày cưới, trước mặt họ hàng không? Bạn nghĩ một lời xin lỗi muộn có thể vá lại bao nhiêu năm tổn thương?

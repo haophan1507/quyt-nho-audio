@@ -1,7 +1,7 @@
 # ts021: Dàn ý
 
-**Tổng**: 8 chương, ~6.570 chữ ≈ 37 phút (180 chữ/phút). Ngôi thứ nhất nữ, người kể là **bà mẹ chồng trọng sinh** (Tần Diệu Bích, năm mươi tám tuổi), giọng hối hận pha chút hài, bối cảnh Trung Quốc hiện đại, tiền là tệ. Viết lại toàn bộ 2026-11-23: bản cũ đổi người kể sang con dâu nên không kể nổi kiếp trước của bà mẹ chồng, nay trả về đúng ngôi của nguồn.
-**Cách đủ độ dài**: nguồn ~38 phút nếu dịch sát, ngôi ba. Chuyển sang ngôi một của bà mẹ chồng, cắt chi tiết vụn, thêm hai vòng đối đầu theo dòng "Cần làm ở bước 2": (1) chị gái Chi Loan xúi đòi sính lễ rồi xúi giả ốm (ch.1, ch.6); (2) con gái Minh Uyên ăn chực, mượn vòng vàng, được dạy đi làm thu ngân (ch.5). Thêm: cảnh bà đến làm hòa với chị gái (ch.8). Độ dài ngắn hơn chuẩn 40 phút do nguồn ngắn, không kéo dài thêm.
+**Tổng**: 8 chương, 7.383 chữ ≈ 25,5 phút (290 chữ/phút ở tốc độ 1,2; đếm bằng `status.mjs` 2026-12-10). Ngôi thứ nhất nữ, người kể là **bà mẹ chồng trọng sinh** (Tần Diệu Bích, năm mươi tám tuổi), giọng hối hận pha chút hài, bối cảnh Trung Quốc hiện đại, tiền là tệ. Viết lại toàn bộ 2026-11-23: bản cũ đổi người kể sang con dâu nên không kể nổi kiếp trước của bà mẹ chồng, nay trả về đúng ngôi của nguồn.
+**Cách đủ độ dài**: nguồn ~38 phút nếu dịch sát, ngôi ba. Chuyển sang ngôi một của bà mẹ chồng, cắt chi tiết vụn, thêm hai vòng đối đầu theo dòng "Cần làm ở bước 2": (1) chị gái Chi Loan xúi đòi sính lễ rồi xúi giả ốm (ch.1, ch.6); (2) con gái Minh Uyên ăn chực, mượn vòng vàng, được dạy đi làm thu ngân (ch.5). Thêm: cảnh bà đến làm hòa với chị gái (ch.8). Độ dài khoảng 25 phút do nguồn ngắn, không kéo dài thêm.
 **Logic đã chốt**: kiếp trước bà đòi con dâu nộp sính lễ trong ngày cưới theo lời chị gái, bị con dâu mỉa mai trước họ hàng; từ đó mẹ chồng nàng dâu rạn nứt, bà giả ốm để ép con dâu cúi đầu, cuối đời chết một mình ở bệnh viện huyện, con trai không vào thăm. Trọng sinh về ngày cưới, cổ chân còn vết bầm do ngã cầu thang. Lần này không đòi sính lễ, lì xì dâng trà năm nghìn tệ, con dâu tự trả tiệc năm vạn tệ.
 **Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Kiếp trước tôi là bà mẹ chồng cay nghiệt, chết một mình trong bệnh viện, ống truyền cắm khắp người, đến đứa con trai ruột cũng không vào thăm một lần. Mở mắt ra, hôm nay là ngày cưới của nó."
 
@@ -23,17 +23,17 @@ Không đặt tên riêng: chồng tôi (ông Tưởng), cháu gái (Tinh Tinh g
 
 | Ch. | Tiêu đề | Chữ |
 |---|---|---|
-| 1 | Mở mắt ngày cưới của con trai | 713 |
+| 1 | Mở mắt ngày cưới của con trai | 751 |
 | 2 | Phòng thay đồ của cô dâu | 890 |
-| 3 | Năm nghìn tệ và hóa đơn đã trả | 792 |
-| 4 | Cháu đích tôn | 840 |
-| 5 | Chiếc vòng vàng | 1.062 |
-| 6 | Chiêu giả ốm | 793 |
-| 7 | Tháng ở cữ | 766 |
-| 8 | Lần này nhắm mắt thanh thản | 714 |
+| 3 | Năm nghìn tệ và hóa đơn đã trả | 801 |
+| 4 | Cháu đích tôn | 890 |
+| 5 | Chiếc vòng vàng | 1.088 |
+| 6 | Chiêu giả ốm | 1.112 |
+| 7 | Tháng ở cữ | 969 |
+| 8 | Lần này nhắm mắt thanh thản | 882 |
 
 ### Chương 1. Mở mắt ngày cưới của con trai
-- **Hook mở**: văn án (xung đột, kiếp trước, quyết định, lời hứa kết cục), rồi câu tên kênh.
+- **Hook mở**: câu đầu "Đúng ngày cưới của con trai, con gái chạy đến báo tôi, con dâu đang đòi hủy hôn.", rồi văn án: kiếp trước đòi sính lễ trả tiền tiệc, bị con dâu mỉa trước cả họ, chết một mình; mở mắt đúng sáng hôm cưới; quyết cúi đầu xin lỗi, không nghe kẻ xúi bẩy nữa. Câu tên kênh ở cuối chương.
 - **Nội dung**: tỉnh dậy trong phòng nghỉ khách sạn, nhớ kiếp trước nằm một mình; vết bầm ở cổ chân; chị Chi Loan xúi đòi sính lễ; bà từ chối; câu chào kênh chèn ngay sau.
 - **Cliffhanger**: Minh Uyên báo con dâu đòi hủy hôn.
 
@@ -50,7 +50,7 @@ Không đặt tên riêng: chồng tôi (ông Tưởng), cháu gái (Tinh Tinh g
 ### Chương 4. Cháu đích tôn
 - **Hook mở**: "Nhà mới của hai đứa vừa sơn xong, mùi sơn còn nồng."
 - **Nội dung**: ở chung, bà không can thiệp giờ giấc; con dâu có thai; ông Tưởng mong cháu đích tôn, bà phản đối; tên Niệm Đệ của bà; con dâu tặng vòng vàng.
-- **Cliffhanger**: bà chỉ muốn ra phố khoe.
+- **Cliffhanger**: bà chỉ muốn ra phố khoe, rồi sực nhớ kiếp trước món quà đầu tiên của con dâu bị con gái ruột lấy mất, từ đó con dâu không mua gì cho bà nữa.
 
 ### Chương 5. Chiếc vòng vàng
 - **Hook mở**: "Tôi chụp ảnh chiếc vòng vàng, đăng lên trang bạn bè."
@@ -74,19 +74,17 @@ Không đặt tên riêng: chồng tôi (ông Tưởng), cháu gái (Tinh Tinh g
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, mỗi phần 1–2 chương, tổng ~50–60% số chữ từ đầu truyện, dừng ở cú treo trước cao trào; phần 3 dẫn sang YouTube. Số liệu tính từ chương đã viết (2026-11-23). Truyện ngắn nên hai phần đầu/cuối dưới 5 phút.
+Theo chuẩn 2026-12-03, đăng trọn truyện (`edit-yeu-cau.md`): truyện dưới 26 phút đăng một video trọn truyện. Tập dài 7.383 chữ ≈ 25,5 phút nên đăng **1 phần** gồm mọi chương, không có nhãn "Phần n/N".
 
 | Phần | Chương | Chữ | Phút | Mở bằng | Kết bằng |
 |---|---|---|---|---|---|
-| 1/3 | 1 | 713 | ~4,0 | Đúng ngày cưới của con trai, con gái chạy đến báo tôi, con dâu đang đòi hủy hôn. | Tôi cau mày. Nếu tôi nhớ không nhầm, hôm đó con bé Hoài Vân định bỏ đi, và Minh Uyên là người đổ… |
-| 2/3 | 2–3 | 1.682 | ~9,3 | Phòng thay đồ của cô dâu bật đèn sáng trưng, mùi keo xịt tóc nồng nặc. | Tôi quyết định ngay trong đêm tân hôn của con: từ nay, tôi sẽ đối xử tốt với con bé. |
-| 3/3 | 4 | 840 | ~4,7 | Nhà mới của hai đứa vừa sơn xong, mùi sơn còn nồng. Tôi bảo chúng nó dọn về ở với vợ… | Tôi nhìn chiếc vòng lấp lánh, cười không khép được miệng, chỉ ước chạy ra phố khoe với cả thiên hạ. |
+| 1/1 | 1–8 | 7.383 | ~25,5 | Đúng ngày cưới của con trai, con gái chạy đến báo tôi, con dâu đang đòi hủy hôn. | Câu hỏi chia phe "Nếu là bạn, bạn có tha thứ cho một bà mẹ chồng…" và lời nhắc đăng ký kênh. |
 
-Tổng ba phần: 49% số chữ (ch.1–4/8); ch.5–8 (chiếc vòng, giả ốm, ở cữ, cái chết thanh thản) dành cho bản YouTube.
+Cách chia cũ (chuẩn 2026-11-21: 3 phần ch.1, ch.2–3, ch.4, ~49% số chữ) đã bỏ.
 
 ## Tiêu đề YouTube
 
-`Mẹ chồng trọng sinh về ngày cưới con trai, con gái báo: Con dâu đòi hủy hôn! | Quýt Nhỏ Audio XXXX`
+`Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi | Quýt Nhỏ Audio XXXX`
 
 ## Cảnh tùy chọn đã dùng (`truyen.md` mục 4)
 

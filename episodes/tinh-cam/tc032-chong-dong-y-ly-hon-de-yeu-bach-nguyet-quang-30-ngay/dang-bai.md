@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Bạch nguyệt quang hỏi: Ly hôn rồi yêu em nhé? Chồng tôi đồng ý không do dự | Quýt Nhỏ Audio XXXX
+Bạch nguyệt quang xin mượn chồng tôi, tối đó anh gật đầu ly hôn trước 20 người | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Lấy chồng như làm thư ký, chồng chuyển 10 vạn kèm 4 lời dặn, tôi đáp: Đã nhận | Quýt Nhỏ Audio XXXX
+Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch nguyệt quang | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

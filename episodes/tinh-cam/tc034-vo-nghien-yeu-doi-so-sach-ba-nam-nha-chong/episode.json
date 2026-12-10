@@ -1,5 +1,5 @@
 {
-  "title": "Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đáp: Cho con một đêm",
+  "title": "Mẹ chồng đòi 28 vạn cho em chồng, tôi lật sổ: 20 vạn đưa chồng vào túi cô ta",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -48,22 +48,18 @@
   "parts": [
     {
       "chapters": [
-        1
-      ]
-    },
-    {
-      "chapters": [
-        2,
-        3
-      ]
-    },
-    {
-      "chapters": [
+        1,
         4
+      ]
+    },
+    {
+      "chapters": [
+        5,
+        8
       ]
     }
   ],
-  "thumbText": "Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đáp: *Cho con một đêm*",
+  "thumbText": "Mẹ chồng đòi 28 vạn cho em chồng, tôi lật sổ: 20 vạn đưa chồng *vào túi cô ta*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": "tc034/thumb-bg.jpg",

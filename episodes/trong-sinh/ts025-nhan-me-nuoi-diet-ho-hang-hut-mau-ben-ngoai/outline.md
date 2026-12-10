@@ -1,13 +1,13 @@
 # ts025: Dàn ý
 
-**Tổng**: 8 chương, ~6.441 chữ ≈ 36 phút (180 chữ/phút). Ngôi thứ nhất nữ, giọng tâm sự ấm, bối cảnh Trung Quốc hiện đại, thành phố nhỏ, tiền là tệ. Viết lại toàn bộ 2026-11-23 sau khi soát bản đầu (câu cụt, chi tiết vô nghĩa, tên dùng như họ). Bản đầu giả định mẹ nuôi cũng trọng sinh; bản mới bỏ giả định đó, mẹ chỉ nghi ngờ và kín đáo gìn giữ, đúng tinh thần nguồn.
-**Cách đủ độ dài**: nguồn ~8.940 chữ Hán (~55 phút nếu dịch sát) nhưng nhiều đoạn kể tóm; viết thành cảnh, còn khoảng 36 phút, thấp hơn chuẩn 40 phút do nguồn ngắn, không kéo dài thêm. Cắt: đoạn kết kể tóm về cậu và bà ngoại đi nước ngoài, thay bằng cảnh đối chất ở phòng trọ và viện dưỡng lão. Thêm: tình tiết mẹ biết chuyện phiếu dự thi từ cuộc gọi của bà ngoại, cảnh mẹ nhắc chuyện chọc ghẹo ở ch.8. Không để nữ chính chủ động đẩy cậu vào cờ bạc (nguồn có); cậu tự sa vào, nữ chính chỉ ngừng giúp.
+**Tổng**: 8 chương, 7.357 chữ ≈ 25,4 phút (290 chữ/phút ở tốc độ 1,2; số của `status.mjs` ngày 2026-12-10). Ngôi thứ nhất nữ, giọng tâm sự ấm, bối cảnh Trung Quốc hiện đại, thành phố nhỏ, tiền là tệ. Viết lại toàn bộ 2026-11-23 sau khi soát bản đầu (câu cụt, chi tiết vô nghĩa, tên dùng như họ). Bản đầu giả định mẹ nuôi cũng trọng sinh; bản mới bỏ giả định đó, mẹ chỉ nghi ngờ và kín đáo gìn giữ, đúng tinh thần nguồn.
+**Cách đủ độ dài**: nguồn ~8.940 chữ Hán (~55 phút nếu dịch sát) nhưng nhiều đoạn kể tóm; viết thành cảnh, còn khoảng 25 phút, sát mức dưới 25 phút do nguồn ngắn, không kéo dài thêm. Cắt: đoạn kết kể tóm về cậu và bà ngoại đi nước ngoài, thay bằng cảnh đối chất ở phòng trọ và viện dưỡng lão. Thêm: tình tiết mẹ biết chuyện phiếu dự thi từ cuộc gọi của bà ngoại, cảnh mẹ nhắc chuyện chọc ghẹo ở ch.8. Không để nữ chính chủ động đẩy cậu vào cờ bạc (nguồn có); cậu tự sa vào, nữ chính chỉ ngừng giúp.
 **Logic đã chốt**: kiếp trước bà ngoại lấy túi rác có phiếu dự thi, nữ chính trượt kỳ thi, mẹ xé giấy báo trúng tuyển, hai mẹ con rạn nứt hai năm, bị xúi sống ngột ngạt, nữ chính chết trong tình thương ngột ngạt của mẹ. Trọng sinh về tối trước kỳ thi. Lần này nữ chính cố ý không thi, mượn cớ mất phiếu để mẹ thấy bà ngoại lộ mặt; học lại, thủ khoa, chọn trường trong thành phố, khởi nghiệp; mẹ tự tìm ra cậu mai mối cho một kẻ bạo hành.
-**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Kiếp trước tôi chết trong vòng tay của chính người đã xé giấy báo nhập học của tôi, chỉ vì bà nghe lời cậu ruột. Kiếp này, tôi mở mắt đúng buổi tối trước kỳ thi đại học, và tôi quay lại ôm lấy mẹ."
+**Hook cả truyện** (văn án mở ch.1, viết lại 2026-12-10 cho khớp tiêu đề): "Kiếp trước, mẹ nuôi tự tay xé giấy báo nhập học của tôi, chỉ vì nghe lời bà ngoại và cậu ruột. Mở mắt ra, tôi đang đứng ngoài cửa nhà, đúng buổi tối trước kỳ thi đại học; sau cánh cửa, bà ngoại đang xúi mẹ bỏ tôi. Lần này tôi sẽ bước vào ôm lấy mẹ."
 
 ## Bảng tên và cách gọi cố định
 
-Mỗi người một họ và một âm đầu khác nhau, khác các tập khác (`node scripts/names.mjs --surnames`). Câu chào kênh chèn ở ch.1 sau cảnh nhớ kiếp trước (~giây 55).
+Mỗi người một họ và một âm đầu khác nhau, khác các tập khác (`node scripts/names.mjs --surnames`). Câu tên kênh là đoạn cuối ch.1, sau câu treo (theo `van-phong.md`).
 
 | Vai | Họ tên đầy đủ (giới thiệu một lần) | Gọi cố định | Bản nguồn |
 |---|---|---|---|
@@ -23,24 +23,24 @@ Xưng hô: bà ngoại xưng "bà", gọi mẹ nuôi "Lăng", gọi nữ chính 
 
 | Ch. | Tiêu đề | Chữ |
 |---|---|---|
-| 1 | Cánh cửa chống trộm | 727 |
-| 2 | Phiếu dự thi biến mất | 715 |
+| 1 | Cánh cửa chống trộm | 793 |
+| 2 | Phiếu dự thi biến mất | 942 |
 | 3 | Chiếc túi rác đen | 868 |
-| 4 | Học lại một năm | 713 |
-| 5 | Sáu trăm sáu mươi ba điểm | 989 |
-| 6 | Tám mươi tám vạn tệ sính lễ | 958 |
-| 7 | Bàn cờ của cậu Khiêm | 722 |
+| 4 | Học lại một năm | 1.174 |
+| 5 | Sáu trăm sáu mươi ba điểm | 1.026 |
+| 6 | Tám mươi tám vạn tệ sính lễ | 1.083 |
+| 7 | Bàn cờ của cậu Khiêm | 721 |
 | 8 | Bát mì và hai đôi đũa | 750 |
 
 ### Chương 1. Cánh cửa chống trộm
 - **Hook mở**: hook cả truyện.
-- **Nội dung**: nghe bà ngoại, cậu, mợ xúi mẹ ngoài cửa; nhớ kiếp trước (câu chào kênh chèn); bước vào, chen lời, nhắc chuyện mẹ bị bắt nghỉ học.
+- **Nội dung**: nghe bà ngoại, cậu, mợ xúi mẹ ngoài cửa; nhớ kiếp trước; bước vào ôm mẹ, chen lời, nhắc chuyện mẹ bị bắt nghỉ học; câu tên kênh cuối chương.
 - **Cliffhanger**: cậu Khiêm giơ nắm đấm.
 
 ### Chương 2. Phiếu dự thi biến mất
 - **Hook mở**: "Cậu Khiêm vung nắm đấm lên, nước bọt văng tung tóe."
 - **Nội dung**: bà ngoại cầm túi rác đi; sáng hôm sau phiếu dự thi mất, mẹ hoảng loạn tìm cả nhà.
-- **Cliffhanger**: tôi nhớ lại kiếp trước.
+- **Cliffhanger**: tôi biết rõ ai đã lấy phiếu dự thi, vì đã nhìn túi rác đen trong tay bà ngoại.
 
 ### Chương 3. Chiếc túi rác đen
 - **Hook mở**: "Kiếp trước, tối trước kỳ thi, tôi nghe thấy bà ngoại và cậu nói xấu mình sau lưng."
@@ -50,17 +50,17 @@ Xưng hô: bà ngoại xưng "bà", gọi mẹ nuôi "Lăng", gọi nữ chính 
 ### Chương 4. Học lại một năm
 - **Hook mở**: "Mẹ ngồi thẫn thờ nhìn thẳng phía trước, mắt đầy kinh ngạc."
 - **Nội dung**: mẹ chất vấn bà ngoại trong phòng ngủ; năm học lại, mẹ gọi tôi bảo bối; ba bản phiếu dự thi; cậu lỡ miệng "tiền của chị là tiền của tao".
-- **Cliffhanger**: mợ cười ngọt bàn chuyện tiệc mừng.
+- **Cliffhanger**: mợ cười ngọt can tiệc mừng; tôi biết mình làm bài tốt hơn mọi kỳ thi thử, chờ xem lúc có điểm mợ còn cười được không.
 
 ### Chương 5. Sáu trăm sáu mươi ba điểm
 - **Hook mở**: "Mợ là người cười ngọt nhất nhà, và cũng là người khó đối phó nhất."
 - **Nội dung**: nhớ kiếp trước: xé giấy báo, hai năm không liên lạc; điểm thi thủ khoa, mẹ phát kẹo, tiệc mừng; chọn trường trong thành phố, mẹ khuyên đổi; tôi nhận phần lỗi của mình.
-- **Cliffhanger**: giá như kiếp trước tôi chịu ngồi xuống nói chuyện với mẹ.
+- **Cliffhanger**: mấy năm sau, cậu Khiêm lén tìm cho tôi một mối xem mắt, người đàn ông ấy từng có tiền án đánh vợ.
 
 ### Chương 6. Tám mươi tám vạn tệ sính lễ
 - **Hook mở**: "Tôi kéo mẹ ngồi xuống, kể cặn kẽ vì sao chọn trường trong thành phố."
 - **Nội dung**: khởi nghiệp, mẹ đưa thẻ hai trăm vạn tệ, mẹ biết mưu của bà ngoại; hàng xóm kể cậu Khiêm mai mối kẻ bạo hành ba con ngoài giá thú, sính lễ tám mươi tám vạn; mẹ nguội lạnh với nhà ngoại.
-- **Cliffhanger**: hành động ngu của cậu giúp mẹ tỉnh sớm.
+- **Cliffhanger**: mẹ đã tỉnh, nhưng cậu Khiêm sẽ không dừng lại sau một mối mai không thành.
 
 ### Chương 7. Bàn cờ của cậu Khiêm
 - **Hook mở**: "Năm tư đại học, nhờ mạng internet, việc khởi nghiệp của tôi thành công."
@@ -74,15 +74,11 @@ Xưng hô: bà ngoại xưng "bà", gọi mẹ nuôi "Lăng", gọi nữ chính 
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, mỗi phần 1–2 chương, tổng ~50–60% số chữ từ đầu truyện, dừng ở cú treo trước cao trào; phần 3 dẫn sang YouTube. Số liệu tính từ chương đã viết (2026-11-23).
+Theo chuẩn 2026-12-03, đăng trọn truyện (`edit-yeu-cau.md`): truyện dưới 26 phút đăng một video. Tập dài 7.357 chữ ≈ 25,4 phút nên **một phần gồm cả tám chương**, không có nhãn "Phần n/N" (`parts`: `[{"chapters": [1, 8]}]`). Cách chia ba phần cũ (ch.1–2, ch.3, ch.4–5) bỏ từ 2026-12-10.
 
 | Phần | Chương | Chữ | Phút | Mở bằng | Kết bằng |
 |---|---|---|---|---|---|
-| 1/3 | 1–2 | 1.442 | ~8,0 | Kiếp trước tôi chết trong vòng tay của chính người đã xé giấy báo nhập học của tôi, chỉ… | Nhìn dáng mẹ sụp đổ, đầu óc tôi chợt quay về kiếp trước. |
-| 2/3 | 3 | 868 | ~4,8 | Kiếp trước, tối trước kỳ thi, tôi nghe thấy bà ngoại và cậu nói xấu mình sau lưng, không… | Vừa đón cốc nước, nghe câu hỏi của tôi, tay mẹ run bắn. Nước đổ ướt hết quần. |
-| 3/3 | 4–5 | 1.702 | ~9,5 | Mẹ ngồi thẫn thờ nhìn thẳng phía trước, mắt đầy kinh ngạc. | Mẹ nói đủ điều, không còn chút điên cuồng như kiếp trước, khi bắt tôi ở lại. Lúc đó tôi mới chợt… |
-
-Tổng ba phần: 63% số chữ (ch.1–5/8); ch.6–8 (khởi nghiệp, cậu mai mối, vạch mặt bà ngoại, bát mì) dành cho bản YouTube. Hơi trên mức 60% vì truyện ngắn.
+| 1/1 | 1–8 | 7.357 | ~25,4 | Kiếp trước, mẹ nuôi tự tay xé giấy báo nhập học của tôi, chỉ vì nghe lời bà ngoại và cậu ruột. | Mẹ, con không chạy nữa. Con ở đây. Sau đó là câu hỏi bình luận và lời mời đăng ký kênh. |
 
 ## 5 phương án tiêu đề YouTube
 

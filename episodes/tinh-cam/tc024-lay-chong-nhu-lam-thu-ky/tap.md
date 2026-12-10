@@ -43,3 +43,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
+- 2026-12-10: đổi tiêu đề: Lấy chồng như làm thư ký, chồng chuyển 10 vạn kèm 4 lời dặn, tôi đáp: Đã nhận → Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch nguyệt quang (theo số liệu kênh)
+- 2026-12-10: áp dụng review mức Cao: ch01 văn án nêu bạch nguyệt quang và đơn ly hôn, gieo tên Mông Y Lan ở cảnh cà phê, bỏ đoạn nếp sinh hoạt; ch02 câu nối tên; chia TikTok 1 phần.

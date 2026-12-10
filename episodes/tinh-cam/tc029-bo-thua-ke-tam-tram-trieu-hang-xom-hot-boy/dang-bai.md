@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Bố tôi thừa kế 800 triệu tệ, vừa dọn vào biệt thự, tôi bị gọi là biến thái | Quýt Nhỏ Audio XXXX
+Bị nam thần hàng xóm tố là biến thái, đúng lúc bố tôi thừa kế 800 triệu tệ | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

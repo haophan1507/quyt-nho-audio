@@ -5,20 +5,20 @@
 
 - **Truyện nguồn**: ts025, stories/trong-sinh/ts025-nhan-me-nuoi-diet-ho-hang-hut-mau-ben-ngoai.md
 - **Bước hiện tại**: 5
-- **Cập nhật**: 2026-11-23
+- **Cập nhật**: 2026-12-10
 
 ## Quyết định
 
 | Mục | Giá trị |
 |---|---|
-| Thể loại | ts (trọng sinh; trọng sinh kép mẹ nuôi cùng con; gia đình thiên vị con trai; mẹ nuôi cưng chiều quá mức; nhà ngoại hút máu) |
-| Điểm: hook / twist / độ dài / dễ nghe / hợp gu (≥ 15/25) | 5 / 4 / 4 / 4 / 5 = 22/25 (đọc toàn văn nguyên văn tiếng Trung; hook rất mạnh vì "xé giấy báo nhập học"; twist lớn là mẹ nuôi cũng trọng sinh, không có trong bản nguồn; dễ nghe 4 vì 6 nhân vật có tên, ngôi một nữ) |
-| Hook cả truyện (một câu) | "Kiếp trước tôi chết trong vòng tay của người đã xé giấy báo nhập học của tôi, chỉ vì nghe lời cậu ruột tôi. Lần này tôi mở mắt thấy ngày trước kỳ thi, và tôi ôm mẹ." |
-| Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | 5 phương án ở outline.md (A 19, B 18, C 18, D 16, E 15); gợi ý giữ A, B, C để A/B test, `title` trong episode.json lấy A (19/20); chốt khi đăng |
+| Thể loại | ts (trọng sinh; con nuôi trọng sinh, mẹ nuôi tự nhận ra sự thật; gia đình thiên vị con trai; mẹ nuôi cưng chiều quá mức; nhà ngoại hút máu) |
+| Điểm: hook / twist / độ dài / dễ nghe / hợp gu (≥ 15/25) | 5 / 4 / 4 / 4 / 5 = 22/25 (đọc toàn văn nguyên văn tiếng Trung; hook rất mạnh vì "xé giấy báo nhập học"; twist là mẹ nuôi âm thầm biết bà ngoại vứt phiếu dự thi nhưng giấu con nhiều năm, rồi tự vạch mặt bà ngoại; dễ nghe 4 vì 6 nhân vật có tên, ngôi một nữ) |
+| Hook cả truyện (một câu) | "Kiếp trước, mẹ nuôi tự tay xé giấy báo nhập học của tôi, chỉ vì nghe lời bà ngoại và cậu ruột. Mở mắt ra, tôi đang đứng ngoài cửa nhà đúng buổi tối trước kỳ thi đại học, và lần này tôi bước vào ôm lấy mẹ." (văn án ch.1, viết lại 2026-12-10) |
+| Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | Chốt 2026-12-10: "Bà ngoại xúi mẹ nuôi bỏ tôi đêm trước thi đại học, sống lại tôi bước vào ôm mẹ" (theo số liệu kênh). Trước đó: 5 phương án ở outline.md (A 19, B 18, C 18, D 16, E 15); gợi ý giữ A, B, C để A/B test, `title` trong episode.json lấy A (19/20); chốt khi đăng |
 | Nhân vật: tên → cách gọi cố định | Lăng Vân Sương (tôi; mẹ gọi "Vân Sương", sau gọi "bảo bối"), Ô Lăng (mẹ nuôi; "mẹ"), Dương Diệu Thúy (bà ngoại), Dương Khiêm (cậu; "cậu Khiêm"), mợ (không đặt tên riêng); chi tiết outline.md |
 | Bối cảnh | Thành phố Vân Châu và ngoại ông, Trung Quốc hiện đại (kỳ thi đại học, xe buýt, nhà máy dệt, xí nghiệp); tiền là tệ |
-| Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~36 phút (~6.441 chữ); nguồn ~55 phút nhưng nhiều đoạn kể tóm, ngắn hơn chuẩn 40 phút vì nguồn ngắn (xem outline.md) |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3, ch.4–5 (~63% chữ, dừng ở cú treo); chi tiết outline.md |
+| Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~25,4 phút (7.357 chữ, 290 chữ/phút); nguồn ~55 phút nhưng nhiều đoạn kể tóm, sát mức dưới 25 phút vì nguồn ngắn (xem outline.md) |
+| Chia phần TikTok | 1 video trọn truyện, ch.1–8 (~25,4 phút, dưới 26 phút), theo chuẩn 2026-12-03; chi tiết outline.md |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | chưa chốt (gợi ý: GenMax, minimax speech-2.8-hd, voice d99082f8 như các tập trước, tốc độ 1,2; giọng nữ trẻ trung niên hợp ngôi kể thứ nhất) |
 | Footage: chủ đề, nguồn, tag | chưa chốt (gợi ý `scene` hoặc `night` cho cảnh chợ, xe buýt, ban công hội thoại; `cook` cho cảnh nấu mì) |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | chữ: `thumbText` trong episode.json (chưa duyệt); ảnh: chưa có, gợi ý nữ trẻ ôm mẹ trung niên hoặc nữ cầm tờ giấy bị xé dán lại; chưa có A/B |
@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
+- 2026-12-10: đổi tiêu đề: Trọng sinh trước thi đại học, bà ngoại xúi mẹ nuôi bỏ tôi, tôi quay lại ôm mẹ → Bà ngoại xúi mẹ nuôi bỏ tôi đêm trước thi đại học, sống lại tôi bước vào ôm mẹ (theo số liệu kênh)
+- 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 khớp tiêu đề (mẹ nuôi xé giấy báo, sống lại đêm trước thi, bước vào ôm mẹ; sửa chữ "bà" dễ hiểu nhầm là bà ngoại), ch.1 tôi ôm chầm lấy mẹ khi bước vào; ch.3 sửa "Mười mấy năm sau" thành "Đến tận lúc chết"; viết lại cú treo cuối ch.2, ch.4, ch.5, ch.6; câu tên kênh giữ ở cuối ch.1 theo van-phong.md; cập nhật outline, mô tả YouTube, sửa twist cũ ở tap.md; chia TikTok 1 phần (ch.1–8, ~25,4 phút).

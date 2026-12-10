@@ -35,8 +35,8 @@ Xưng hô: tôi với Duật: em/anh. Duật gọi tôi "Nghi", lúc nịnh gọ
 | 9 | Cột ghi chú: giữ hộ | 701 |
 
 ### Chương 1. Đã nhận (781 chữ)
-- **Hook mở**: hook cả truyện, rồi "Chuyện bắt đầu từ một buổi xem mắt, ba năm trước."
-- **Nội dung**: xem mắt, anh nghe điện công việc ba lần; câu chào kênh; bánh Trung thu lái xe sáu tiếng; cưới chớp nhoáng như chia hóa đơn; tin nhắn vợ chồng chỉ có "Đã nhận"; mười vạn mỗi tháng "tiền giữ hộ"; Cát Tuệ trêu "đại phu nhân", rồi hỏi sao thuê nhà khi nhà cách công ty mười lăm phút.
+- **Hook mở**: văn án (2026-12-10): chồng nói đi Tây An không gặp ai, năm phút trước tôi thấy tin nhắn của người yêu cũ sáu năm; cưới ba năm làm vợ như thư ký, "Đã nhận"; lần này tôi tự bay đến gặp cô ta, đơn ly hôn soạn sẵn. Rồi "Chuyện bắt đầu từ một buổi xem mắt, ba năm trước."
+- **Nội dung**: xem mắt, anh nghe điện công việc ba lần; câu chào kênh; bánh Trung thu lái xe sáu tiếng; cưới chớp nhoáng như chia hóa đơn; tin nhắn vợ chồng chỉ có "Đã nhận"; mười vạn mỗi tháng "tiền giữ hộ"; Cát Tuệ trêu "đại phu nhân", rồi hỏi sao thuê nhà khi nhà cách công ty mười lăm phút; trong đầu tôi hiện ngay cái tên Mông Y Lan.
 - **Cliffhanger**: ngụm cà phê thứ hai đắng hơn; tối đó lần đầu tiên sau ba năm chồng tôi say.
 
 ### Chương 2. Lần đầu anh say (800 chữ)
@@ -81,15 +81,12 @@ Xưng hô: tôi với Duật: em/anh. Duật gọi tôi "Nghi", lúc nịnh gọ
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (`edit-yeu-cau.md`, đăng trọn truyện): 6.954 chữ / 290 chữ mỗi phút ≈ 24,0 phút, dưới 26 phút nên đăng **1 video trọn truyện**, không nhãn "Phần n/N". Thay cách chia 3 phần (~50–60%) của chuẩn 2026-11-21.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1581 | ~8.8 | Chồng chuyển mười vạn, dặn xếp vali, tôi nhắn lại hai chữ: Đã nhận |
-| 2/3 | 3 | 825 | ~4.6 | Người yêu cũ của chồng kết bạn với tôi, nhắn: Tôi vẫn còn yêu anh ấy |
-| 3/3 | 4–5 | 1564 | ~8.7 | Tôi hỏi người yêu cũ một câu về ngày tháng trên biên lai chuyển tiền |
+| 1/1 | 1–9 | 6.954 | ~24,0 | Văn án chương 1 |
 
-Tỉ lệ đăng TikTok: 57% số chữ (chương 1–5 / 9 chương).
 
 ## 5 phương án tiêu đề YouTube
 

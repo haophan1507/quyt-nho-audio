@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng hoàn hảo như người giả, cưới 2 năm chưa ghen lần nào, tôi làm thí nghiệm | Quýt Nhỏ Audio XXXX
+Chồng hoàn hảo 2 năm, tôi đòi ly hôn, anh bóp tay tôi: Nghĩ cũng đừng nghĩ | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

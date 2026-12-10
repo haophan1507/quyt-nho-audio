@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng giả nghèo nhắn tăng ca, bạch nguyệt quang của anh cũng là của 3 bạn thân | Quýt Nhỏ Audio XXXX
+Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

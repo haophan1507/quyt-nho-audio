@@ -1,5 +1,5 @@
 {
-  "title": "Ẩn hôn 5 năm, tôi sốt 39 độ 8, chồng ảnh đế lên sóng nói: Tôi đang độc thân",
+  "title": "Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi lên sóng nói độc thân",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -41,25 +41,10 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1
-      ]
-    },
-    {
-      "chapters": [
-        2,
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4,
-        5
-      ]
-    }
+    {"chapters": [1, 5]},
+    {"chapters": [6, 9]}
   ],
-  "thumbText": "Ẩn hôn 5 năm, tôi sốt 39 độ 8, chồng ảnh đế lên sóng nói: *Tôi đang độc thân*",
+  "thumbText": "Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi *lên sóng nói độc thân*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

@@ -1,5 +1,5 @@
 {
-  "title": "Mẹ chồng trọng sinh về ngày cưới con trai, con gái báo: Con dâu đòi hủy hôn!",
+  "title": "Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -38,24 +38,9 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1
-      ]
-    },
-    {
-      "chapters": [
-        2,
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4
-      ]
-    }
+    {"chapters": [1, 8]}
   ],
-  "thumbText": "Mẹ chồng trọng sinh về ngày cưới con trai, con gái báo: Con dâu *đòi hủy hôn*!",
+  "thumbText": "Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, *cúi đầu xin lỗi*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

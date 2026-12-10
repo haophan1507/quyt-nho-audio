@@ -1,8 +1,8 @@
 # tc029: Dàn ý
 
-**Tổng**: 8 chương, ~7.620 chữ ≈ 42 phút (180 chữ/phút; ở tốc độ giọng 1,2 thực tế ngắn hơn). Ngôi thứ nhất, giọng nữ sinh viên tâm sự, hài ngọt, nhẹ; bối cảnh Nam Kinh hiện đại (khu biệt thự ngoại ô và trường đại học), tiền là tệ.
+**Tổng**: 8 chương, ~7.730 chữ ≈ 26,6 phút (290 chữ/phút, đếm 2026-12-10). Ngôi thứ nhất, giọng nữ sinh viên tâm sự, hài ngọt, nhẹ; bối cảnh Nam Kinh hiện đại (khu biệt thự ngoại ô và trường đại học), tiền là tệ.
 **Cách đủ độ dài**: nguồn gốc ~11.200 chữ Hán nhưng phần lớn là đối thoại ngắn; khung chỉ có 5 điểm ngoặt. Giữ mạch gốc (bố tưởng lừa đảo, dây váy đứt, diễn đàn, bắt kẻ bám đuôi, thanh mai trúc mã đồng hồ giả, bạn trai tin đồn, ở rể, hiểu lầm em họ, yêu nhau) nhưng viết dày từng cảnh và thêm hai vòng mới. Một: cảnh căn phòng khóa tầng ba (ch.6 gieo chìa khóa, ch.7 mở): cụ Hình Bá Sơn là người si tình năm mươi năm nhìn bà Trữ qua hàng rào, thư chưa gửi, cho cú lật cảm xúc ở giữa truyện và giải thích vì sao nhà họ Trữ đồng ý cho cháu ở rể. Hai: phản ứng của người phụ (bố mẹ, Vi Hân) và kẻ bám đuôi thật là Kim Doanh, bạn cùng phòng, kèm vòng đơn kiện (ch.2–4, 8). Đổi trình tự: Kim Doanh lộ diện sớm ở ch.3 thay vì giữa truyện; kết bằng hình ảnh đèn tầng ba bật sáng đáp lại đèn hiên nhà họ Trữ. Bỏ chi tiết khiêu gợi của bản gốc (cảnh dây váy chỉ là dây đứt, bỏ miếng dán, bỏ đoạn "nhiều hơn nụ hôn"). Bỏ nhân vật bạn trai cũ của bạn thân; thanh mai trúc mã giữ vai chỉ để vả mặt nhẹ.
-**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Bố tôi nhận được cuộc gọi báo ông vừa thừa kế một căn biệt thự và tám trăm triệu tệ. Ông mắng người ta là đồ lừa đảo rồi cúp máy cái rụp. Chưa đầy một tuần sau, tôi bị nam thần của trường đăng lên diễn đàn, kèm dòng chữ: phát hiện một kẻ biến thái bám đuôi về nhà."
+**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Bố tôi nhận được cuộc gọi báo ông vừa thừa kế một căn biệt thự và tám trăm triệu tệ. Ông mắng người ta là đồ lừa đảo rồi cúp máy cái rụp. Chưa đầy một tuần sau, tôi bị nam thần của trường đăng lên diễn đàn, kèm dòng chữ: phát hiện một kẻ biến thái bám đuôi về nhà." Văn án ch.1 (2026-12-10) chốt bằng: không ai biết kẻ bám đuôi thật, kẻ chụp tấm ảnh, đang ngủ ở giường đối diện tôi trong ký túc xá.
 
 ## Bảng tên và cách gọi cố định
 
@@ -57,7 +57,7 @@ Xưng hô: tôi với bố mẹ: bố, mẹ, con. Tôi với Trữ Duật: tôi/
 - **Cliffhanger**: "Ngưu Chấn đây! Thanh mai trúc mã của em. Hồi bé em còn đòi gả cho anh cơ mà."
 
 ### Chương 5. Thanh mai trúc mã đồng hồ giả (1.015 chữ)
-- **Hook mở**: "Người đàn ông tự xưng là thanh mai trúc mã của tôi, thực ra chỉ là kẻ năm xưa bắt tôi làm cô dâu chơi đồ hàng."
+- **Hook mở** (mở phần 2 TikTok, tự đứng được): "Bố tôi vừa thừa kế tám trăm triệu tệ, cả nhà dọn vào biệt thự sát vách cậu nam thần từng đăng tôi lên diễn đàn là biến thái bám đuôi. Vụ oan ấy vừa gỡ xong, tôi bị một gã đeo đồng hồ lấp lánh chặn lại, tự xưng là thanh mai trúc mã." Rồi "Thực ra gã chỉ là kẻ năm xưa bắt tôi làm cô dâu chơi đồ hàng."
 - **Nội dung**: ký ức thời nhỏ, tôi chặn không cho ghép bàn; Vi Hân nhận ra đồng hồ nhái; bạn gái hắn lao vào đánh. Hôm sau tôi dặn bố mẹ giữ kín chuyện thừa kế, nhưng mợ họ dẫn Ngưu Chấn đến "xem mắt". Trữ Duật mang quà đến, mẹ gắp thức ăn liên tục; Ngưu Chấn khoe, tôi vạch chuyện kẹo và đám trẻ làng bên; bố đập bàn, mợ họ lộ tẩy.
 - **Cliffhanger**: Trữ Duật nói thản nhiên: "Mật Mật chẳng phải đang có bạn trai sao?"
 
@@ -80,15 +80,14 @@ Xưng hô: tôi với bố mẹ: bố, mẹ, con. Tôi với Trữ Duật: tôi/
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Theo chuẩn 2026-12-03 (đăng trọn truyện, `edit-yeu-cau.md`): ~7.730 chữ / 290 chữ mỗi phút ≈ 26,6 phút, từ 26 phút nên chia 2 phần, cắt ở cú treo cuối chương 4 (người lạ tự xưng thanh mai trúc mã xuất hiện), gần giữa nhất.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1694 | ~9.4 | Bố mắng luật sư là lừa đảo, nhà tôi bỗng giàu sụ |
-| 2/3 | 3–4 | 1856 | ~10.3 | Kẻ đăng bài ngồi ăn táo nhà tôi |
-| 3/3 | 5 | 1015 | ~5.6 | Thanh mai trúc mã đeo đồng hồ giả đến nhà |
+| 1/2 | 1–4 | 3593 | ~12,4 | Bố tôi vừa thừa kế biệt thự và tám trăm triệu tệ, chuyển vào chưa ấm chỗ thì tôi bị nam thần hàng xóm đăng lên diễn đàn là kẻ biến thái. |
+| 2/2 | 5–8 | 4134 | ~14,3 | Bố tôi vừa thừa kế tám trăm triệu tệ, cả nhà dọn vào biệt thự sát vách cậu nam thần từng đăng tôi lên diễn đàn là biến thái bám đuôi. (câu mở tự đứng cho người xem mới) |
 
-Tỉ lệ đăng TikTok: 60% số chữ (chương 1–5 / 8 chương).
+Tỉ lệ đăng TikTok: 100% (trọn truyện).
 
 ## 5 phương án tiêu đề YouTube
 

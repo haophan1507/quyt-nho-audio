@@ -1,5 +1,5 @@
 {
-  "title": "Trọng sinh 2 tháng trước cưới, hôn phu từng đầu độc tôi, lần này tôi hủy hôn",
+  "title": "Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi hủy hôn",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -25,7 +25,7 @@
       "title": "Đám cưới có màn hình lớn"
     },
     {
-      "title": "Máu trước cửa tòa nhà"
+      "title": "Cú hất tay trước cửa tòa nhà"
     },
     {
       "title": "Khoản vay không về"
@@ -38,24 +38,9 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4
-      ]
-    }
+    {"chapters": [1, 8]}
   ],
-  "thumbText": "Trọng sinh 2 tháng trước cưới, hôn phu từng đầu độc tôi, lần này tôi *hủy hôn*",
+  "thumbText": "Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi *hủy hôn*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

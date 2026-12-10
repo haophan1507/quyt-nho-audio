@@ -61,7 +61,7 @@ Xưng hô: tôi với Nhu Nhu: tôi/cậu (cô ta gọi tôi "chị" khi diễn)
 - **Cliffhanger**: Nhu Nhu bước vào trong váy dạ hội, tay khoác Tôn Triệt.
 
 ### Chương 6. Em gái hụt trong tiệc sinh nhật (965 chữ)
-- **Hook mở**: "Cô bạn thân bước vào tiệc sinh nhật mẹ tôi, tay khoác tay chàng trai mà cô ta đã nuôi suốt hai tuần. Trong lòng tôi vang lên một tiếng ồ rất to."
+- **Hook mở** (mở phần TikTok 2/2, tự đứng được): "Tôi là con nuôi nhà họ Tiêu. Cô bạn thân được mẹ tôi tài trợ ăn học thì mặc váy của tôi, gọi mẹ tôi là mẹ, giành luôn bạn trai tôi. Tối nay, cô ta bước vào tiệc sinh nhật mẹ tôi, tay khoác tay một cậu ấm mà cô ta vừa vòi hơn hai mươi vạn tệ. Trong lòng tôi vang lên một tiếng ồ rất to."
 - **Nội dung**: bà nội Tôn nắm tay tôi, định mai mối; Tôn Triệt giải cứu và bóc phốt thẳng: "vị này nói là em gái cô". Nhu Nhu khóc, Tôn Triệt vạch việc cô ta dùng ảnh tôi; tôi chuyển chiếc túi cho Tôn Triệt dâng mẹ. Mẹ lạnh lùng lịch sự: "gọi ta là Tiêu phu nhân". Nhu Nhu bung mặt nạ: "đồ mồ côi, con gái thật về sẽ đuổi mày". Tôi: "hôm nay tôi không đuổi cậu, nhớ hưởng thụ cho kỹ."
 - **Cliffhanger**: mẹ nắm tay tôi lên sân khấu: "Cô con gái thất lạc nhiều năm của ta đã trở về."
 
@@ -89,15 +89,13 @@ Xưng hô: tôi với Nhu Nhu: tôi/cậu (cô ta gọi tôi "chị" khi diễn)
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (`edit-yeu-cau.md`, đăng trọn truyện): 9.461 chữ / 290 chữ mỗi phút ≈ 32,6 phút, từ 26 phút nên chia **2 phần**, cắt cuối chương 5 (cú treo: Nhu Nhu khoác tay Tôn Triệt bước vào tiệc), gần giữa nhất. Thay cách chia 3 phần (~50%) của chuẩn 2026-11-21.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1901 | ~10.6 | Bạn thân dắt bạn trai tôi vào khách sạn, tôi đứng sau cửa cùng mười một người đàn ông |
-| 2/3 | 3–4 | 1856 | ~10.3 | Nửa đêm, cô ta gọi tôi là dã chủng và hứa đá mẹ tôi ra khỏi nhà |
-| 3/3 | 5 | 1009 | ~5.6 | Nam thần khoa Lý bị cô bạn thân nuôi như cá cảnh |
+| 1/2 | 1–5 | 4.706 | ~16,2 | Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ ngoài cửa cùng mười một anh yêu của cô ta |
+| 2/2 | 6–10 | 4.755 | ~16,4 | Tôi là con nuôi nhà họ Tiêu; cô bạn thân được mẹ tôi tài trợ bước vào tiệc sinh nhật mẹ tôi, khoác tay một cậu ấm |
 
-Tỉ lệ đăng TikTok: 50% số chữ (chương 1–5 / 10 chương).
 
 ## 5 phương án tiêu đề YouTube
 

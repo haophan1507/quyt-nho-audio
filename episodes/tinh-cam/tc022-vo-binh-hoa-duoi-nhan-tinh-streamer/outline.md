@@ -66,10 +66,10 @@ Tài khoản trực tuyến: chồng "Lý Ca", tôi "Thủ Hộ Bạch Liên". T
 ### Chương 7. Phong sát, và một năm sau (768 chữ)
 - **Hook mở**: sau cái tát, Tuyết Nhi ôm chặt phao cứu sinh mà không biết sợi dây buộc vào cổ.
 - **Nội dung**: ảnh giường chiếu, video, bị phong sát; tiễn Địch Bân ra nước ngoài; Tuyết Nhi canh trước khách sạn, chồng quăng ra đường; một năm sau Thạc Dương ra đời, chồng gầy đi, ba cốc nước mỗi đêm; chồng gục.
-- **Cliffhanger**: "Gọi cấp cứu chậm lắm dì. Để tôi chở anh đi."
+- **Cliffhanger**: dì Lương gọi cấp cứu; tôi nắm tay anh và không biết mình đang mong điều gì.
 
 ### Chương 8. Bát canh ngọt cuối cùng (775 chữ)
-- **Hook mở**: tôi cố tình đi vòng thêm hai vòng.
+- **Hook mở**: xe cấp cứu đến sau mười hai phút; anh chưa bao giờ biết vợ đã im lặng suốt một năm. Không có cảnh trì hoãn cấp cứu (2026-12-10, làm nhẹ motif cho TikTok): tôi không làm gì, chỉ không nói, "tôi không đẩy anh, tôi chỉ không kéo anh lại".
 - **Nội dung**: bệnh viện, nhiễm toan ceton, di chúc, hai giọt nước mắt; tôi biết chồng bị tiểu đường từ lâu và không nói; Tuyết Nhi mang ảnh đến, năm vạn bốn lần, báo công an, ba năm tù.
 - **Kết**: nghỉ dưỡng Paris hay sang Ý; câu hỏi chia phe và nhắc đăng ký kênh.
 
@@ -77,15 +77,12 @@ Tài khoản trực tuyến: chồng "Lý Ca", tôi "Thủ Hộ Bạch Liên". T
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (`edit-yeu-cau.md`, đăng trọn truyện): 6.930 chữ / 290 chữ mỗi phút ≈ 23,9 phút, dưới 26 phút nên đăng **1 video trọn truyện**, không nhãn "Phần n/N". Thay cách chia 3 phần (~50–60%) của chuẩn 2026-11-21.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1 | 846 | ~4.7 | Tôi là bình hoa được chồng cưng, cho đến ngày thấy sợi tóc nâu trên cổ áo |
-| 2/3 | 2–3 | 1479 | ~8.2 | Chồng nạp năm trăm vạn tệ để được gặp cô ta một lần |
-| 3/3 | 4–5 | 1542 | ~8.6 | Gái trẻ bị trai đẹp chiều mà không đòi gì thì mê gấp mười lần |
+| 1/1 | 1–8 | 6.930 | ~23,9 | Văn án chương 1 |
 
-Tỉ lệ đăng TikTok: 63% số chữ (chương 1–5 / 8 chương).
 
 ## 5 phương án tiêu đề YouTube
 

@@ -1,7 +1,7 @@
 # ts022: Dàn ý
 
-**Tổng**: 9 chương, ~8.600 chữ ≈ 48 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tâm sự (nữ chủ tập đoàn trọng sinh), bối cảnh Hải Thành hiện đại, tiền là tệ.
-**Cách đủ độ dài**: nguồn ~9.500 chữ Hán (~58 phút nếu dịch sát) kể theo thứ tự lật bài từ tiệc xuống. Viết lại theo mạch "hook tiệc, rồi quay về kể từ kiếp trước". Giữ khung: cắt tử cung để sống không con, hai đứa "con nuôi", tiệc mừng ký chuyển tài sản, cú lật tên và số căn cước. Làm rõ mốc trọng sinh: đêm trước hôn lễ, trước khi phẫu thuật, nên vợ giả phẫu thuật được (bác sĩ quen mẹ, báo cáo giả) và mạch có thai với Lôi Trọng Hữu hợp lý. Thêm vòng mới: quán thịt kho sau trường (lột màn "ăn bánh bao nguội" của Bỉnh, ch.2); mười năm nuôi cho Phụng leo chức để tội nặng thêm (ch.3); tám tháng "chi nhánh nước ngoài" ở nhà vườn và hai cái tên trùng nhau đặt sẵn từ hồ sơ sinh sản của Phụng (ch.3–4); phép thử lương tâm ở tuổi mười hai (ch.5); mẹ biết từ ngày thứ ba, ba không biết nên cái tát là thật (ch.4, 6, 7); thủ khoa giả vì giấu điểm (ch.6); bảng sao kê chín mươi triệu tệ và cảnh sát chờ sẵn (ch.9). Đổi: kiếp trước kể gọn ở ch.1 để nêu mốc trọng sinh sớm (trong ~500 chữ đầu); bỏ cảnh nóng và kết giết người, án tử; kết nhẹ: Phụng tù giam và bồi hoàn, Bỉnh lượm chai, hai đứa trẻ bỏ học và đánh nhau, không ai chết. Lý do: giữ hả hê, bỏ chi tiết nặng.
+**Tổng**: 9 chương, 8.641 chữ ≈ 30 phút (290 chữ/phút ở tốc độ 1,2; số của `status.mjs` ngày 2026-12-10). Ngôi thứ nhất, giọng nữ tâm sự (nữ chủ tập đoàn trọng sinh), bối cảnh Hải Thành hiện đại, tiền là tệ.
+**Cách đủ độ dài**: nguồn ~9.500 chữ Hán (~58 phút nếu dịch sát) kể theo thứ tự lật bài từ tiệc xuống. Viết lại theo mạch "hook tiệc, rồi quay về kể từ kiếp trước". Giữ khung: làm thủ thuật để sống không con (bản nguồn là cắt tử cung; từ 2026-12-10 đổi thành thắt ống dẫn trứng, chỉ gọi tên một lần trong lời Bỉnh ở ch.1, chỗ khác nói gián tiếp; kiếp trước hai đứa trẻ ký giấy xin ngừng cứu chữa thay cho rút ống thở), hai đứa "con nuôi", tiệc mừng ký chuyển tài sản, cú lật tên và số căn cước. Làm rõ mốc trọng sinh: đêm trước hôn lễ, trước khi phẫu thuật, nên vợ giả phẫu thuật được (bác sĩ quen mẹ, báo cáo giả) và mạch có thai với Lôi Trọng Hữu hợp lý. Thêm vòng mới: quán thịt kho sau trường (lột màn "ăn bánh bao nguội" của Bỉnh, ch.2); mười năm nuôi cho Phụng leo chức để tội nặng thêm (ch.3); tám tháng "chi nhánh nước ngoài" ở nhà vườn và hai cái tên trùng nhau đặt sẵn từ hồ sơ sinh sản của Phụng (ch.3–4); phép thử lương tâm ở tuổi mười hai (ch.5); mẹ biết từ ngày thứ ba, ba không biết nên cái tát là thật (ch.4, 6, 7); thủ khoa giả vì giấu điểm (ch.6); bảng sao kê chín mươi triệu tệ và cảnh sát chờ sẵn (ch.9). Đổi: kiếp trước kể gọn ở ch.1 để nêu mốc trọng sinh sớm (trong ~500 chữ đầu); bỏ cảnh nóng và kết giết người, án tử; kết nhẹ: Phụng tù giam và bồi hoàn, Bỉnh lượm chai, hai đứa trẻ bỏ học và đánh nhau, không ai chết. Lý do: giữ hả hê, bỏ chi tiết nặng.
 **Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Tôi vừa ký xong tờ giấy chuyển toàn bộ tài sản sang tên hai đứa con nuôi, thì chồng tôi ôm eo một người đàn bà bước tới và nói: Cảm ơn cô đã chăm sóc chồng con tôi bấy lâu."
 
 ## Bảng tên và cách gọi cố định
@@ -24,24 +24,24 @@ Xưng hô: tôi với Bỉnh: anh/em, ngoài mặt ngọt, trong lòng nghe "anh
 
 | Ch. | Tiêu đề | Chữ |
 |---|---|---|
-| 1 | Chữ ký cuối cùng | 834 |
+| 1 | Chữ ký cuối cùng | 766 |
 | 2 | Bàn mổ giả | 893 |
-| 3 | Hai chiếc chăn nhỏ trong mưa | 961 |
+| 3 | Hai chiếc chăn nhỏ trong mưa | 965 |
 | 4 | Hai đứa trẻ, hai cái tên | 922 |
 | 5 | Nuôi sói bằng sữa | 965 |
-| 6 | Đêm trước tiệc mừng | 921 |
+| 6 | Đêm trước tiệc mừng | 1.013 |
 | 7 | Cảm ơn cô đã chăm sóc chồng con tôi | 1.022 |
-| 8 | Hai cái tên giống hệt | 1.092 |
+| 8 | Hai cái tên giống hệt | 1.100 |
 | 9 | Bảng sao kê chín mươi triệu tệ | 995 |
 
 ### Chương 1. Chữ ký cuối cùng (834 chữ)
 - **Hook mở**: hook cả truyện, rồi cú im phăng phắc cả sảnh; câu chào kênh ngay sau ("Các bạn đang nghe truyện tại Quýt Nhỏ Audio, đừng quên đăng ký kênh nha.").
-- **Nội dung**: tự giới thiệu; kiếp trước: lấy Bỉnh, cắt tử cung thật, nhận nuôi hai đứa trẻ năm thứ mười, tiệc mừng bị chuốc say ký chuyển tài sản, ba mất trong đêm, mẹ ngã, tôi bị đẩy lầu, nằm máy thở bị hai đứa rút ống, nghe Bỉnh khoe kịch bản. Mở mắt: đêm trước hôn lễ, hai mươi sáu tuổi. Bỉnh bưng chè hạt sen, nói câu điều kiện: sống không con, cắt tử cung. Tôi tính: hủy cưới thì hắn đổi con mồi, tôi không bao giờ đòi đủ nợ.
+- **Nội dung**: văn án mở bằng "Chồng tôi bắt tôi cả đời không sinh con, rồi bế về hai đứa con của nhân tình cho tôi nuôi"; kiếp trước: lấy Bỉnh, làm thủ thuật thật, nuôi hai đứa trẻ mười tám năm, ký chuyển tài sản ở tiệc mừng, ba mất trong đêm, mẹ ngã, tôi nằm viện, hai đứa ký giấy xin ngừng cứu chữa, nghe Bỉnh khoe kịch bản. Mở mắt: đêm trước hôn lễ, hai mươi sáu tuổi. Bỉnh bưng chè hạt sen, nói câu điều kiện: sống không con, vào viện thắt ống dẫn trứng. Tôi tính: hủy cưới thì hắn đổi con mồi, tôi không bao giờ đòi đủ nợ.
 - **Cliffhanger**: tôi lau nước mắt, mỉm cười dịu dàng và nói: "Được."
 
 ### Chương 2. Bàn mổ giả (893 chữ)
-- **Hook mở**: "Người ta bảo đàn bà cắt tử cung là mất mát lớn nhất đời. Còn tôi bước ra khỏi phòng mổ nguyên vẹn từ đầu đến chân."
-- **Nội dung**: gọi Lôi Trọng Hữu (kiếp trước người duy nhất nhận xác tôi, từng cảnh báo mà tôi mắng); hắn kể từng bắt gặp Bỉnh ăn thịt kho sau trường, thấy tôi mới lôi bánh bao nguội ra; tôi tới quán, bà chủ xác nhận, tôi mua mười phần thịt kho mang về. Bác sĩ phụ khoa bạn mẹ làm hộ bản báo cáo phẫu thuật; Bỉnh khóc ngoài hành lang, hôn lên trán tôi nói "anh thề". Tôi bắt đầu gom chứng cứ, thuê cựu binh theo dõi.
+- **Hook mở**: "Người ta bảo đàn bà tự tay khóa cánh cửa làm mẹ của mình là mất mát lớn nhất đời. Còn tôi bước ra khỏi phòng thủ thuật nguyên vẹn từ đầu đến chân."
+- **Nội dung**: gọi Lôi Trọng Hữu (kiếp trước người duy nhất nhận xác tôi, từng cảnh báo mà tôi mắng); hắn kể từng bắt gặp Bỉnh ăn thịt kho sau trường, thấy tôi mới lôi bánh bao nguội ra; tôi tới quán, bà chủ xác nhận, tôi mua mười phần thịt kho mang về. Bác sĩ phụ khoa bạn mẹ làm hộ giấy bệnh viện giả; Bỉnh khóc ngoài hành lang, hôn lên trán tôi nói "anh thề". Tôi bắt đầu gom chứng cứ, thuê cựu binh theo dõi.
 - **Cliffhanger**: tuần thứ ba, ảnh quán cà phê: chồng tôi ngồi đối diện Đông Phụng, người tôi vừa cất nhắc; ba giờ sáng điện thoại hắn sáng lên, người gửi lưu tên "Chim sẻ nhỏ".
 
 ### Chương 3. Hai chiếc chăn nhỏ trong mưa (961 chữ) [vòng mới: leo chức làm nặng tội]
@@ -71,7 +71,7 @@ Xưng hô: tôi với Bỉnh: anh/em, ngoài mặt ngọt, trong lòng nghe "anh
 
 ### Chương 8. Hai cái tên giống hệt (1.092 chữ) [cú lật chính]
 - **Hook mở**: "Hai bóng người bước vào sảnh tiệc, áo sơ mi trắng, dáng thẳng như hai cây bạch dương."
-- **Nội dung**: Điệp, Niên con tôi gọi "mẹ"; tên trùng hai đứa kia; Bỉnh: "Cô đã cắt tử cung"; tôi: "Báo cáo của anh, bác sĩ làm hộ". Chỉ vào bản hợp đồng: tên có, số căn cước và ngày sinh khác, Bỉnh cũng ký chứng kiến; hắn định gạch số, bản còn ba bản nữa. Giấy báo Thanh Hoa, Bắc Đại; hai đứa nhà họ Tả xấu hổ nói không đỗ, chỉ cao đẳng; cả sảnh cười. Chúng quay sang đổ lỗi cho Phụng; Phụng tát, Niên xô cô ta ngã; Bỉnh gục xuống ngất.
+- **Nội dung**: Điệp, Niên con tôi gọi "mẹ"; tên trùng hai đứa kia; Bỉnh: "Cô đã vào viện làm thủ thuật"; tôi: "Tờ giấy bệnh viện của anh, tôi nhờ bác sĩ làm hộ". Chỉ vào bản hợp đồng: tên có, số căn cước và ngày sinh khác, Bỉnh cũng ký chứng kiến; hắn định gạch số, bản còn ba bản nữa. Giấy báo Thanh Hoa, Bắc Đại; hai đứa nhà họ Tả xấu hổ nói không đỗ, chỉ cao đẳng; cả sảnh cười. Chúng quay sang đổ lỗi cho Phụng; Phụng tát, Niên xô cô ta ngã; Bỉnh gục xuống ngất.
 - **Cliffhanger**: màn hình lớn đổi sang bảng số liệu: "Hôm nay tôi cũng muốn mời mọi người xem các khoản chi của giám đốc tài chính tập đoàn chúng tôi."
 
 ### Chương 9. Bảng sao kê chín mươi triệu tệ (995 chữ) [cú chốt + kết nhẹ + chia phe]
@@ -83,15 +83,12 @@ Xưng hô: tôi với Bỉnh: anh/em, ngoài mặt ngọt, trong lòng nghe "anh
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện (ch.1–5, 53%), dừng ở cú treo cuối ch.5 ("mỗi chữ tôi chọn từ mười tám năm trước"); phần 3 dẫn sang YouTube. Phần 2 hơi dài (~10,5 phút), có thể tách ch.3 và ch.4 nếu cần.
+Theo chuẩn 2026-12-03, đăng trọn truyện: 8.641 chữ ≈ 30 phút nên chia 2 phần, cắt ở cú treo cuối ch.5 ("mỗi chữ tôi đã chọn từ mười tám năm trước"). Ch.6 mở bằng ba câu nhắc tình thế cho người xem mới.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1.727 | ~9,6 | Ký xong tờ giấy chuyển hết tài sản, chồng ôm nhân tình bước tới cảm ơn tôi |
-| 2/3 | 3–4 | 1.883 | ~10,5 | Mười năm làm vợ người đàn ông giả nghèo, và hai chiếc chăn nhỏ trong đêm mưa |
-| 3/3 | 5 | 965 | ~5,4 | Tôi chỉ cho hai đứa con riêng của chồng đúng một cơ hội |
-
-Tỉ lệ: 4.575 / 8.605 chữ = 53%.
+| 1/2 | 1–5 | 4.511 | ~15,6 | Chồng bắt tôi cả đời không sinh con, rồi bế về hai đứa con của nhân tình cho tôi nuôi |
+| 2/2 | 6–9 | 4.130 | ~14,2 | Mười tám năm nuôi con riêng của chồng, vài ngày nữa tôi sẽ ký chuyển toàn bộ tài sản cho chúng |
 
 ## 5 phương án tiêu đề YouTube
 
@@ -106,3 +103,5 @@ Chấm 1–5 theo (xung đột sớm, cụ thể, khoảng trống thông tin, k
 | E | `[Truyện Audio] Hai đứa con nuôi tưởng mình là thủ khoa, đến tiệc mừng mới biết tên chúng trùng với con tôi \| <Tên kênh>` | lật kèo | 3+4+5+3 = 15 (cảnh ở ch.6–8) |
 
 Gợi ý giữ để A/B: **A, B, C**. Chữ đều có thật ở ch.1–2; không nêu kết.
+
+Ghi chú 2026-12-10: bỏ B và C vì có chữ "cắt tử cung" (kịch bản đã đổi sang nói gián tiếp). Tiêu đề chốt: "Chồng bắt tôi không sinh con để nuôi con nhân tình, sống lại tôi vẫn gật đầu".

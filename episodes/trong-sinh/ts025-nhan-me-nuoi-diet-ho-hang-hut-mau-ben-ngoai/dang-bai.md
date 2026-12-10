@@ -5,16 +5,16 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Trọng sinh trước thi đại học, bà ngoại xúi mẹ nuôi bỏ tôi, tôi quay lại ôm mẹ | Quýt Nhỏ Audio XXXX
+Bà ngoại xúi mẹ nuôi bỏ tôi đêm trước thi đại học, sống lại tôi bước vào ôm mẹ | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube
 
 <!-- Copy từ đây đến hết dòng hashtag. -->
 
-🎧 Truyện ngắn audio trọng sinh: Nghe bà ngoại, cậu và mợ xúi mẹ đừng nuôi tôi, tôi mở mắt về đêm trước kỳ thi đại học. Kiếp này tôi không cãi, tôi ôm mẹ và ở lại.
+🎧 Truyện ngắn audio trọng sinh: Đêm trước kỳ thi đại học, bà ngoại, cậu và mợ xúi mẹ nuôi bỏ tôi. Kiếp trước tôi sập cửa bỏ đi; sống lại đúng đêm ấy, tôi bước vào ôm mẹ và ở lại.
 
-Lăng Vân Sương, mười tám tuổi, sống với mẹ nuôi Ô Lăng trong căn hộ nhỏ, nghe bà ngoại ngày ngày xúi mẹ cắt học phí của mình. Kiếp trước bà ngoại lấy túi rác đựng phiếu dự thi, cô trượt đại học, mẹ xé giấy báo trúng tuyển, hai mẹ con lạnh nhau hai năm. Kiếp này cô mặc cho phiếu biến mất, để mẹ tự nghe cuộc gọi trưa của bà ngoại.
+Lăng Vân Sương, mười tám tuổi, sống với mẹ nuôi Ô Lăng trong căn hộ nhỏ, nghe bà ngoại ngày ngày xúi mẹ đừng nuôi đứa con nhặt về. Kiếp trước bà ngoại lấy túi rác đựng phiếu dự thi, cô thi hỏng phải vào một trường xa, mẹ nghe lời nhà ngoại xé giấy báo nhập học, hai mẹ con lạnh nhau hai năm. Kiếp này cô mặc cho phiếu biến mất, để mẹ tự nghe cuộc gọi trưa của bà ngoại, rồi học lại một năm và đỗ thủ khoa. Đến khi cậu Khiêm lén mai mối cô cho một kẻ từng đánh vợ, người mẹ hiền cả đời mới quay lưng với nhà ngoại.
 
 🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 

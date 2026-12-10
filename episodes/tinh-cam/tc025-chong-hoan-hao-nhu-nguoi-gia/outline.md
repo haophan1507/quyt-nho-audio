@@ -44,8 +44,8 @@ Xưng hô: tôi với Tiền Dật: em/anh. Mẹ anh với tôi: mẹ/con. Đớ
 
 ### Chương 3. Ly hôn, nghĩ cũng đừng nghĩ (804 chữ)
 - **Hook mở**: "Đêm đó tôi không nói gì, nhưng nếu chồng tôi là máy thì chắc nó vừa bị chập mạch."
-- **Nội dung**: sinh nhật, nhà hàng, dây chuyền; điều ước thổi nến "mong anh giận tôi một lần thật sự"; về nhà, cô nói ly hôn; anh im năm phút; cô tưởng anh không buồn. Anh túm cổ tay, mắt đỏ ngầu, quát, hôn thô bạo; cô đẩy, cào xước tay anh.
-- **Cliffhanger**: đúng khoảnh khắc cô sắp ngạt thở, anh buông ra.
+- **Nội dung**: sinh nhật, nhà hàng, dây chuyền; điều ước thổi nến "mong anh giận tôi một lần thật sự"; về nhà, cô nói ly hôn; anh im năm phút; cô tưởng anh không buồn. Anh túm cổ tay, mắt đỏ ngầu, quát, rồi ôm ghì cô như người chết đuối; cô đẩy, anh không buông (2026-12-10: bỏ cảnh hôn cưỡng ép).
+- **Cliffhanger**: cổ tay cô đau nhói, và đúng khoảnh khắc ấy anh buông ra.
 
 ### Chương 4. Cả gia tài đặt lên bàn (1.020 chữ)
 - **Hook mở**: "Anh buông tôi nhanh như bị bỏng, và đó là lần đầu tôi thấy chồng mình sợ hãi."
@@ -76,15 +76,12 @@ Xưng hô: tôi với Tiền Dật: em/anh. Mẹ anh với tôi: mẹ/con. Đớ
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (`edit-yeu-cau.md`, đăng trọn truyện): 7.176 chữ / 290 chữ mỗi phút ≈ 24,7 phút, dưới 26 phút nên đăng **1 video trọn truyện**, không nhãn "Phần n/N". Thay cách chia 3 phần (~50–60%) của chuẩn 2026-11-21.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1590 | ~8.8 | Chồng hoàn hảo hai năm chưa cau mày bóp chặt tay tôi: ly hôn, nghĩ cũng đừng nghĩ |
-| 2/3 | 3–4 | 1824 | ~10.1 | Đêm tôi nói ly hôn, anh im năm phút rồi hôn tôi như cơn bão |
-| 3/3 | 5 | 807 | ~4.5 | Mẹ chồng hỏi: hai năm nay thằng Dật có bị bỏ bùa không? |
+| 1/1 | 1–8 | 7.176 | ~24,7 | Văn án chương 1 |
 
-Tỉ lệ đăng TikTok: 58% số chữ (chương 1–5 / 8 chương).
 
 ## 5 phương án tiêu đề YouTube
 

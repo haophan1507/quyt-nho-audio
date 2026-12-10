@@ -1,6 +1,6 @@
 # tc030: Dàn ý
 
-**Tổng**: 8 chương, ~6.850 chữ ≈ 38 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ kể hài, bối cảnh Tế Nam hiện đại, tiền là tệ.
+**Tổng**: 8 chương, ~7.980 chữ ≈ 27,5 phút (290 chữ/phút, đếm 2026-12-10). Ngôi thứ nhất, giọng nữ kể hài, bối cảnh Tế Nam hiện đại, tiền là tệ.
 **Cách đủ độ dài**: nguồn ~4.400 chữ Hán (~27 phút). Viết dày từng cảnh và thêm 3 vòng mới: bữa pháp một nghìn tệ cả phòng ăn ngay trước mặt Mịch (ch.5); điều kiện đầu tư kèm việc Hạng Dật xuống làm kiểm soát chi phí ba tháng (ch.7); bài bóc phốt trên diễn đàn trường và phản đòn bằng video, ghi âm (ch.7–8). Giải thích nguồn tiền: Quỹ Thanh Tâm của ông nội, thử lòng người thừa kế (ch.4). Đổi kết: quỹ đóng, bức thư "người ở lại khi cháu chẳng có gì" trỏ về các bạn cùng phòng, thêm lớp ấm cho thể loại tình cảm. Lý do: nguồn chỉ có cú vả ở phòng họp, thiếu lý do tiền và hậu quả cho cả hai kẻ phản bội.
 **Hook cả truyện** (mở ch.1): "Bạn thân tôi có một sở thích duy nhất: cướp bạn trai của tôi. Cướp xong còn khóc bảo tôi tha thứ, và tôi lần nào cũng tha thứ, vì mỗi lần cô ta thành công, một người lạ chuyển cho tôi mười triệu tệ."
 
@@ -46,7 +46,7 @@ Xưng hô: tôi với Mịch: tớ/cậu. Tôi với chị Tú: tớ/chị (đù
 
 ### Chương 3. Ba lần bị cướp, ba khoản tiền (838 chữ)
 - **Hook mở**: "Sáng hôm sau, khi tôi đến khách sạn, hiện trường đã loạn như chợ vỡ."
-- **Nội dung**: bắt tại trận; Mịch diễn nhảy cửa sổ, ngất; Hạng Dật chọn Mịch bằng đúng câu Bao Triết từng nói; Bao Triết tái mặt. Chiêu cũ của Mịch từ nhỏ (búp bê, truyện tranh) và kịch bản nói xấu quen thuộc. Tôi ra khỏi khách sạn, khoản thứ ba đã vào.
+- **Nội dung**: bắt tại trận; Mịch quỳ tự tát, giả ngất; Hạng Dật chọn Mịch bằng đúng câu Bao Triết từng nói; Bao Triết tái mặt. Chiêu cũ của Mịch từ nhỏ (búp bê, truyện tranh) và kịch bản nói xấu quen thuộc. Tôi ra khỏi khách sạn, khoản thứ ba đã vào.
 - **Cliffhanger**: tin nhắn số lạ: "Ba lần là đủ. Ngày mai đến văn phòng luật sư Thân."
 
 ### Chương 4. Quỹ Thanh Tâm của ông nội (881 chữ)
@@ -55,7 +55,7 @@ Xưng hô: tôi với Mịch: tớ/cậu. Tôi với chị Tú: tớ/chị (đù
 - **Cliffhanger**: "Ở cuộc họp sáng mốt, tôi sẽ nhận lại phần của mình."
 
 ### Chương 5. Bữa pháp một nghìn tệ (784 chữ) [vòng mới]
-- **Hook mở**: "Hai ngày sau chuyện ở khách sạn, tin tức đã bay khắp trường."
+- **Hook mở** (mở phần 2 TikTok, tự đứng được): "Bạn thân cướp bạn trai tôi đến lần thứ ba, và lần nào cũng có người lạ chuyển cho tôi mười triệu tệ. Giờ tôi đã biết người đó là ông nội, nhưng tôi chưa nói với ai." Rồi "Hai ngày sau ngày ở khách sạn, tin tức đã bay khắp trường."
 - **Nội dung**: Mịch khoe dây chuyền ba mươi nghìn tệ, khinh tôi lương tám nghìn; chị Tú bùng nổ; tôi dẫn cả phòng đến đúng nhà hàng pháp; Mịch ghen tuông giật điện thoại Hạng Dật giữa nhà hàng; anh ta nhắn "Nghi, em ổn không?"; tôi không trả lời; bộ vest chuẩn bị cho ngày mai.
 - **Cliffhanger**: tôi treo bộ vest ở đầu giường, ngủ rất ngon vì ngày mai là ngày họp.
 
@@ -78,15 +78,14 @@ Xưng hô: tôi với Mịch: tớ/cậu. Tôi với chị Tú: tớ/chị (đù
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Theo chuẩn 2026-12-03 (đăng trọn truyện, `edit-yeu-cau.md`): ~7.980 chữ / 290 chữ mỗi phút ≈ 27,5 phút, từ 26 phút nên chia 2 phần, cắt ở cuối chương 4 ("Cung tổng sẽ đến sớm năm phút"), gần giữa nhất.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1 | 853 | ~4.7 | Bạn thân cướp bạn trai tôi, và tôi vui vì mỗi lần được mười triệu tệ |
-| 2/3 | 2–3 | 1694 | ~9.4 | Đi đâu cũng đụng mặt bạn thân, tôi biết cô ta đang giăng bẫy |
-| 3/3 | 4–5 | 1663 | ~9.2 | Ai đang chuyển cho tôi mười triệu tệ mỗi lần bị cướp người yêu |
+| 1/2 | 1–4 | 3852 | ~13,3 | Mỗi lần bạn thân cướp bạn trai của tôi, lại có người chuyển cho tôi mười triệu tệ. |
+| 2/2 | 5–8 | 4129 | ~14,2 | Bạn thân cướp bạn trai tôi đến lần thứ ba, và lần nào cũng có người lạ chuyển cho tôi mười triệu tệ. (câu mở tự đứng cho người xem mới) |
 
-Tỉ lệ đăng TikTok: 62% số chữ (chương 1–5 / 8 chương).
+Tỉ lệ đăng TikTok: 100% (trọn truyện).
 
 ## 5 phương án tiêu đề YouTube
 

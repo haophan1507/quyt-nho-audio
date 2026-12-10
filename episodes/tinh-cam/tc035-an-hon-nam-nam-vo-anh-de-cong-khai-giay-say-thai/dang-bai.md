@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Ẩn hôn 5 năm, tôi sốt 39 độ 8, chồng ảnh đế lên sóng nói: Tôi đang độc thân | Quýt Nhỏ Audio XXXX
+Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi lên sóng nói độc thân | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube
@@ -14,7 +14,7 @@
 
 🎧 Truyện ngắn audio tình cảm: Tôi sốt ba mươi chín độ tám trong căn nhà một trăm bốn mươi mét vuông, còn chồng tôi lên truyền hình nói anh ta đang độc thân.
 
-Hồ Thư Ý, ba mươi tuổi, nhà thiết kế nội thất có tiếng, năm năm làm vợ giấu kín của ảnh đế Vạn Trạch Khải. Một đêm sốt cao, cô thấy anh tuyên bố độc thân trên truyền hình, rồi biết mình mang thai bốn tuần và chỉ nhận lại chữ đã xem. Khi cô gọi cầu cứu lúc chảy máu, người bắt máy lại là Đan Ngọc Hy, nữ minh tinh đang được ghép đôi với chồng cô.
+Hồ Thư Ý, ba mươi tuổi, nhà thiết kế nội thất có tiếng, năm năm làm vợ giấu kín của ảnh đế Vạn Trạch Khải. Một đêm sốt cao, cô thấy anh tuyên bố độc thân trên truyền hình, rồi biết mình mang thai bốn tuần và chỉ nhận lại chữ đã xem. Đêm cô mất con và gọi cầu cứu, người bắt máy lại là Đan Ngọc Hy, nữ minh tinh đang được ghép đôi với chồng cô.
 
 🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 

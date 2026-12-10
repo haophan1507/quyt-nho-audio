@@ -14,11 +14,11 @@
 | Thể loại | `tc`: tình cảm yêu đương, hài, trà xanh học muội, vạch mặt hai đời, bố mẹ bạn trai; bối cảnh Hải Thành hiện đại |
 | Điểm: hook / twist / độ dài / dễ nghe / hợp gu (≥ 15/25) | 5 / 4 / 5 / 4 / 4 = 22/25 (chấm lại sau khi đọc toàn văn; thêm twist Hạo là người bình luận đầu tiên, camera mật thất) |
 | Hook cả truyện (một câu) | Học muội trà xanh níu tay áo bạn trai tôi, anh đẩy cô ta ra rồi ôm tay tôi như cô vợ nhỏ: Vợ ơi, trà xanh, sợ quá. |
-| Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | Xem `outline.md`; chọn A (19/20); giữ A, B, C để A/B. `episode.json` title = A |
+| Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | Chốt 2026-12-10: "Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam". Trước đó: Xem `outline.md`; chọn A (19/20); giữ A, B, C để A/B. `episode.json` title = A |
 | Nhân vật: tên → cách gọi cố định | Quản Nhạn: tôi; Vưu Hạo: Hạo, anh; Đỗ Tuyết Tuyết: Tuyết Tuyết, cô ta; ông Vưu (Vưu Chấn); bà Trần (Trần Mạn); Thái Dũng |
 | Bối cảnh | Hải Thành hiện đại: trường đại học, tiệm mật thất, quán nướng, quán trà, khách sạn nhà tôi; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~9.180 chữ, ~51 phút; giữ trọn mạch nguồn, viết dày cảnh, thêm camera mật thất và twist "Ngày Nào Cũng Điểm Danh" |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3, ch.4–5 (~51% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | Chuẩn 2026-12-03, đăng trọn truyện, 2 phần: ch.1–5 (4.691 chữ), ch.6–10 (4.461 chữ); chi tiết outline.md |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -43,3 +43,5 @@
 - 2026-11-30: 4B `soat-doc` + đọc lướt hết các chương, sửa: ch01 câu cụt; ch07 rõ chủ ngữ "mẹ anh bày ván cờ"; ch10 làm nhẹ cảnh đánh người, sửa chi tiết bánh sinh nhật sau nhiều ngày. 4A sạch. Độ dài chưa xử lý.
 - 2026-11-30: gen giọng đủ mọi chương (minimax speech-2.8-hd, speed 1, tempo 1,2), dry-run khớp chữ hiện tại; chưa nghe thử chương 1.
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
+- 2026-12-10: đổi tiêu đề: Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, có trà xanh → Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam (theo số liệu kênh)
+- 2026-12-10: áp dụng review mức Cao: văn án ch01 theo tiêu đề mới, bỏ đọc lý lịch; ch05 thêm cú treo báo trước bà Trần; ch06 câu mở tự đứng cho phần 2; làm nhẹ motif: ch04 bỏ ghì miệng, bóp cằm, "người rách nát"; ch08–ch10 "chất cấm" thay "ma túy", bỏ "hít", bỏ "ổ buôn thuốc"; ch10 phó tổng thành người tình đồng mưu, bỏ cảnh đẩy vào phòng; chia TikTok 2 phần (ch.1–5, ch.6–10). Chữ 9.062 thành 9.152. Cần gen lại giọng ch01, ch04, ch05, ch06, ch08, ch09, ch10.

@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
+- 2026-12-10: đổi tiêu đề: Chồng hoàn hảo như người giả, cưới 2 năm chưa ghen lần nào, tôi làm thí nghiệm → Chồng hoàn hảo 2 năm, tôi đòi ly hôn, anh bóp tay tôi: Nghĩ cũng đừng nghĩ (theo số liệu kênh)
+- 2026-12-10: áp dụng review mức Cao: ch01 câu mở khớp tiêu đề; ch03, ch04 bỏ cảnh hôn cưỡng ép, thay bằng ôm ghì; chia TikTok 1 phần.

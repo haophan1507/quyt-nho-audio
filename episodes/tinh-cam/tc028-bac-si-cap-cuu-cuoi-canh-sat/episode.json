@@ -1,5 +1,5 @@
 {
-  "title": "Cưới chớp nhoáng 45 ngày chưa nắm tay, đêm tân hôn chồng cảnh sát đi bắt người",
+  "title": "Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cửa bắt tôi về đồn",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -41,25 +41,9 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1
-      ]
-    },
-    {
-      "chapters": [
-        2,
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4,
-        5
-      ]
-    }
+    {"chapters": [1, 9]}
   ],
-  "thumbText": "Cưới chớp nhoáng 45 ngày chưa nắm tay, đêm tân hôn chồng cảnh sát *đi bắt người*",
+  "thumbText": "Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát *đạp cửa bắt tôi* về đồn",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

@@ -2,7 +2,7 @@
 
 **Tổng**: 8 chương, ~7.400 chữ ≈ 41 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tỉnh táo từ đầu đến cuối, hài, hả hê; bối cảnh Hải Thành hiện đại, tiền là tệ.
 **Cách đủ độ dài**: bản nguồn có khung năm phần, nhiều bà vợ và một chàng trai trẻ bệnh kiều. Giữ xương sống (giả nghèo ẩn hôn, nhóm "liên minh nạn nhân", màn "bạch nguyệt quang bị thương" ở bữa tiệc, ly hôn, kéo rèm, khai trương công ty). Chỉ giữ ba bà vợ, mỗi bà một nghề để mỗi người có đất diễn: luật sư, kế toán pháp y, truyền thông. Bỏ chuyện chàng trai trẻ thành thiếu gia bệnh kiều, thay bằng cậu pha chế Ngải Tuần ấm áp, vô can, làm điểm tựa tinh thần và là "nạn nhân" của đòn bẩn cuối của chồng cũ. Thêm các vòng mới: hội anh em thề giả nghèo cưới vợ thường để "thử lòng" (ch.2); "bạch nguyệt quang" thật ra là một cô gái cùng lớp đại học, đồng thời là mối tình đầu của cả bốn, kiêm người thu tiền (ch.2, 5); mỗi bà vợ lộ diện vả mặt chồng mình ngay giữa tiệc (ch.5); đòn bẩn cuối: chồng cũ tung ảnh "vợ ngoại tình" và bị camera quán rượu cùng sổ sách lật ngược (ch.7). Đổi trình tự: chi tiết Cầm biết sự thật từ buổi xem mắt (nhìn chiếc đồng hồ) dời lên ch.1, để cả truyện thể hiện cô "tỉnh táo từ đầu". Bỏ cảnh phòng tối stalker. Lý do: đổi hướng hài, nữ quyền, tình cảm nhẹ; mỗi chương có một cú vả hoặc một nhịp thông tin.
-**Hook cả truyện** (mở ch.1): "Chồng tôi nhắn: Tăng ca, đừng chờ. Tôi nhắn lại: Anh vất vả rồi. Rồi tôi mặc chiếc váy nhung đỏ rượu, xịt nước hoa gai hồng, và kéo ba bà vợ ẩn hôn của đám bạn anh ta vào nhóm chat mang tên Liên minh nạn nhân."
+**Hook cả truyện** (mở ch.1, sửa 2026-12-10): "Chồng tôi nhắn: Tăng ca, đừng chờ, lần thứ ba trong tuần. Tôi nhắn: Anh vất vả rồi, rồi gọi thám tử. Ba ngày sau, lịch hẹn của Dung Nhã Chi: thứ hai chồng tôi, thứ ba đến thứ năm ba người bạn thân của anh ta. Tôi kéo ba bà vợ bị giấu kín của họ vào nhóm chat Liên minh nạn nhân."
 
 ## Bảng tên và cách gọi cố định
 
@@ -12,7 +12,7 @@ Họ mới, không trùng `node scripts/names.mjs --surnames` (trừ Biện, h�
 |---|---|---|---|
 | Tôi (nữ chính) | Biện Tư Cầm, hai mươi tám tuổi, thẩm định giá tài sản | tôi; chồng gọi "Cầm"; ba bà vợ gọi "Cầm" | Kỷ Thư |
 | Chồng | Nghê Kính Đình, ba mươi tuổi, chủ tịch tập đoàn Nghê thị, giả làm nhân viên quèn | "Kính Đình"; ngôi ba "anh ta" (giữ một cách, giọng lạnh) | Lục Trầm Chu |
-| Bạch nguyệt quang | Dung Nhã Chi, hai mươi tám tuổi, "thư ký" ở Nghê thị | "Nhã Chi"; ngôi ba "cô ta" | Tống Dao |
+| Bạch nguyệt quang | Dung Nhã Chi, ba mươi tuổi, "thư ký" ở Nghê thị | "Nhã Chi"; ngôi ba "cô ta" | Tống Dao |
 | Bà vợ một | Văn Lam, luật sư, chồng là Phí Sơn | "chị Lam" | Ôn Dĩ Ninh |
 | Bà vợ hai | Sử Gia Di, kế toán pháp y, chồng là Thang Bác | "Gia Di" | bà vợ (không tên) |
 | Bà vợ ba | Đỗ Thấm, giám đốc truyền thông, chồng là Hoa Trạch | "Thấm" | bà vợ (không tên) |
@@ -35,7 +35,7 @@ Xưng hô: Cầm với Kính Đình: tôi/anh (em/anh khi còn ngọt ở hồi 
 | 8 | Rèm kéo, ly nâng | 900 |
 
 ### Chương 1. Tăng ca, đừng chờ (930 chữ)
-- **Hook mở**: hook cả truyện, rồi "Chuyện bắt đầu từ ba tuần trước, ở một tiệm cắt tóc." Chèn câu chào kênh sau cú tạp chí (trong 150–180 chữ đầu).
+- **Hook mở**: hook cả truyện, rồi "Mọi chuyện bắt đầu từ ba tuần trước, ở một tiệm cắt tóc." Câu lý lịch dời xuống sau cảnh định giá chiếc đồng hồ (2026-12-10). Chèn câu chào kênh sau cú tạp chí (trong 150–180 chữ đầu).
 - **Nội dung**: tôi lật tạp chí tài chính, thấy bìa là Nghê Kính Đình, chủ tịch tập đoàn Nghê thị, thân giá trăm tỷ, ghi "bạn gái bình thường, rất đơn thuần". Hai năm trước, buổi xem mắt thứ mười tám: sơ mi bạc màu, chỉ gọi nước lọc, tự giới thiệu nhân viên quèn; nhưng chiếc đồng hồ cổ tay đáng ba trăm vạn tệ (nghề thẩm định giá của tôi). Tôi chọn im, cho anh ta thời hạn tự thú, diễn cùng ba tháng: ăn vỉa hè chia đôi, xem phim nửa giá, đóa hồng chín tệ chín bao phí vận chuyển (phần duy nhất tôi không giám định ra thật hay giả). Cưới hai năm, anh ta không thú. Một tối, tin nhắn "tăng ca" lần thứ ba trong tuần; tôi thuê thám tử. Ảnh: Dung Nhã Chi tựa vai anh ta.
 - **Cliffhanger**: thám tử gửi thêm tệp thứ hai, lịch của Nhã Chi: thứ hai Kính Đình, thứ ba ông Phí, thứ tư ông Thang, thứ năm ông Hoa. "Cô ta không phải bạch nguyệt quang của một người."
 
@@ -52,10 +52,10 @@ Xưng hô: Cầm với Kính Đình: tôi/anh (em/anh khi còn ngọt ở hồi 
 ### Chương 4. Lịch trình của một bạch nguyệt quang (930 chữ)
 - **Hook mở**: "Chồng tôi về nhà lúc ba giờ sáng, trên áo vest còn mùi nước hoa của người khác, và tôi đang đắp mặt nạ."
 - **Nội dung**: đối chất ngắn. Anh ta hỏi chuyện Tuần; tôi bật lại "chỉ được có em gái, không được có em trai?". Tôi tát một cái, anh ta không né. Điện thoại anh ta sáng: Nhã Chi nhắn "em sốt, khó chịu quá". Anh ta đi. Tôi nói đúng một câu, anh ta không quay lại. Ba ngày sau, cuộc họp liên minh ở phòng trà: Gia Di chiếu bảng dòng tiền từng người đàn ông; Nhã Chi dùng bốn câu thoại khác nhau (với mỗi ông: "anh là duy nhất", "em bị ép", "em có thai con anh", "em vẫn đợi anh"); căn hộ của ông Thang, xe của ông Hoa, thẻ đen của ông Phí. Thấm: tiệc từ thiện thường niên của hội Tứ Hữu tuần sau do công ty cô phụ trách truyền thông; bốn bà vợ có tên trong danh sách khách mời của nhà tài trợ. Kế hoạch: để Nhã Chi tự diễn màn "bị thương" ở nơi đông người.
-- **Cliffhanger**: tối trước tiệc, Nhã Chi nhắn riêng cho tôi: "Chị Cầm, mai chị sẽ thấy anh Đình thương ai."
+- **Cliffhanger** (cuối phần 1 TikTok): tối trước tiệc, Nhã Chi nhắn riêng cho tôi: "Chị Cầm, mai chị sẽ thấy anh Đình thương ai." Tôi đáp "Mong chờ", rồi: "Tôi chỉ không ngờ, người chuẩn bị kỹ nhất cho bữa tiệc ngày mai không phải bốn chúng tôi."
 
 ### Chương 5. Bốn người đàn ông, một cô gái bị thương (960 chữ)
-- **Hook mở**: "Nhã Chi ngã đúng lúc tôi đứng cách cô ta hai mét, tay còn bưng ly nước chanh."
+- **Hook mở** (đầu phần 2 TikTok, tự đứng được): "Chồng tôi giả nghèo suốt hai năm, còn cô bạch nguyệt quang của anh ta cùng lúc hẹn hò cả ba người bạn thân nhất của anh ta. Tối nay, cả bốn người đàn ông ấy có mặt ở cùng một bữa tiệc, và bốn người vợ bị giấu kín của họ cũng có mặt." Rồi "Nhã Chi ngã đúng lúc tôi đứng cách cô ta hai mét, tay còn bưng ly nước chanh."
 - **Nội dung**: tiệc ở Hải Thành, váy nhung đỏ rượu. Nhã Chi "tự" va tháp ly sâm panh, la "chị Cầm, sao chị đẩy em". Bốn ông cùng lao ra, bốn bàn tay cùng vươn; Kính Đình nhanh nhất, bế cô ta; ba ông đứng đơ. Khách bắt đầu thì thào. Tôi nói nhỏ "đi đi", mắt đỏ đúng lúc. Thấm cầm micro ban tổ chức, màn hình lớn chiếu một clip dài mười giây từ camera sảnh. Chị Lam đến trước mặt ông Phí, đặt giấy đăng ký kết hôn. Gia Di và Thấm lần lượt bước ra, cùng một câu "tôi là vợ anh". Bốn ông chồng giả nghèo tụ lại trước đám đông, mỗi ông đều đang bế hay nắm tay cùng một cô gái. Tôi: "Mối tình đầu của bốn người, cùng lớp, cùng khóa. Cô bận quá nhỉ."
 - **Cliffhanger**: Nhã Chi trong tay Kính Đình bỗng thôi khóc, nhìn tôi, cười nhẹ: "Chị tính hết rồi. Nhưng chị chưa tính đến tiền." Điện thoại cô ta đang phát trực tiếp.
 
@@ -78,17 +78,16 @@ Xưng hô: Cầm với Kính Đình: tôi/anh (em/anh khi còn ngọt ở hồi 
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (đăng trọn truyện, mỗi phần 15–20 phút): 8145 chữ / 290 chữ mỗi phút ≈ 28.1 phút, nên chia 2 phần, cắt ở cuối chương 4 (cú treo gần mốc giữa nhất). Khai báo ở `parts` trong `episode.json`.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1678 | ~9.3 | Chồng nhắn tăng ca, tôi kéo ba bà vợ của hội bạn anh ta vào một nhóm chat |
-| 2/3 | 3–4 | 1757 | ~9.8 | Muốn trả thù tử tế, trước hết phải học cách vui |
-| 3/3 | 5 | 913 | ~5.1 | Nhã Chi ngã đúng lúc tôi cầm ly nước chanh |
-
-Tỉ lệ đăng TikTok: 61% số chữ (chương 1–5 / 8 chương).
+| 1/2 | 1–4 | 4049 | ~14.0 | Chồng nhắn tăng ca, tôi thuê thám tử: cô ta hẹn cả chồng tôi và ba người bạn thân |
+| 2/2 | 5–8 | 4096 | ~14.1 | Chồng giả nghèo, bạch nguyệt quang hẹn cả ba bạn thân anh; tối nay cả bốn ông và bốn bà vợ cùng ở một bữa tiệc |
 
 ## 5 phương án tiêu đề YouTube
+
+**Chốt 2026-12-10** (theo số liệu kênh, thay các phương án dưới): `Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh | Quýt Nhỏ Audio XXXX`; tên cũ: `Chồng giả nghèo nhắn tăng ca, bạch nguyệt quang của anh cũng là của 3 bạn thân`.
 
 Chấm 1–5 theo (xung đột sớm, cụ thể, khoảng trống thông tin, khớp truyện) = tối đa 20; giữ 2–3 cái ≥ 16 để A/B test.
 

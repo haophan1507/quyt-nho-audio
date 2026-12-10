@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-11-27: viết bù độ dài cho đủ 25 phút (thêm đoạn trong các chương ngắn); chưa duyệt, chưa nghe thử.
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
+- 2026-12-10: đổi tiêu đề: Chồng ngoại tình nữ streamer, nạp 500 vạn mới được gặp, tôi giật luôn top 1 → Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy anh xuống hạng 2 (theo số liệu kênh)
+- 2026-12-10: áp dụng review mức Cao: ch01 câu mở khớp tiêu đề, sửa Dì Trịnh thành Dì Lương; ch07, ch08 bỏ cảnh cố ý trì hoãn cấp cứu, giữ im lặng mơ hồ; chia TikTok 1 phần.

@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, có trà xanh | Quýt Nhỏ Audio XXXX
+Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

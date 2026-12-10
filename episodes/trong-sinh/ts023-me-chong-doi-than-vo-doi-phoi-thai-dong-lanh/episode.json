@@ -1,5 +1,5 @@
 {
-  "title": "Trọng sinh, chồng quỳ xin 1 quả thận cho mẹ, tôi đáp: Được, sang tên hết đi!",
+  "title": "Chồng quỳ xin 1 quả thận cứu mẹ chồng, sống lại tôi đáp: Được, sang tên hết đi",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -28,7 +28,7 @@
       "title": "Cuộc gọi bật loa ngoài"
     },
     {
-      "title": "Ký hay là vào đồn"
+      "title": "Ký hay là ra tòa"
     },
     {
       "title": "Hội đồng đạo đức"
@@ -38,25 +38,9 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1
-      ]
-    },
-    {
-      "chapters": [
-        2,
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4,
-        5
-      ]
-    }
+    {"chapters": [1, 8]}
   ],
-  "thumbText": "Trọng sinh, chồng quỳ xin 1 quả thận cho mẹ, tôi đáp: Được, *sang tên hết đi*!",
+  "thumbText": "Chồng quỳ xin 1 quả thận cứu mẹ chồng, sống lại tôi đáp: Được, *sang tên hết đi*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

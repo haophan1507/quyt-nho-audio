@@ -1,8 +1,8 @@
 # tc033: Dàn ý
 
 **Tổng**: 10 chương, ~9.200 chữ ≈ 51 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tâm sự hài hước, bối cảnh Hải Thành hiện đại (trường đại học, tiệm mật thất, quán trà, khách sạn nhà tôi), tiền là tệ.
-**Cách đủ độ dài**: nguồn ~12.000 chữ Hán, giữ trọn mạch (mật thất → livestream → quán nướng bỏ thuốc → mẹ kế → hai đời ân oán → vu khống ma túy → lật kèo), viết dày từng cảnh thay vì cắt. Thêm: (1) camera mật thất, Hạo xin bản ghi từ ch.2 và nộp luật sư ở ch.10 (gieo, gặt); (2) bộ tóc giả Hạo mang theo (ch.1–2); (3) twist riêng: người bình luận đầu tiên kênh kiến thức năm triệu của tôi, "Ngày Nào Cũng Điểm Danh", chính là Hạo, gieo ở ch.3, mở ở ch.10; (4) tách bà Trần ra hai chương (xách tai vạch phốt, rồi ván cờ bốn năm), tách vụ vu khống thành "bão mạng" và "lật kèo". Giữ nhịp hài: mỗi chương kết bằng một cú đảo hoặc câu chiêu mới. Bỏ chi tiết phụ: bạn cùng phòng chỉ còn Thái Dũng.
-**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Học muội trà xanh níu tay áo bạn trai tôi, run run nói em sợ lắm. Anh đẩy cô ta ra nhanh như đẩy một chiếc xe hàng hỏng phanh, rồi quay sang ôm chặt cánh tay tôi, giọng tủi thân như cô vợ nhỏ: Vợ ơi, trà xanh, sợ quá." → "Chuyện bắt đầu từ chiều thứ Bảy ở Hải Thành." Câu chào kênh nằm ở chữ thứ 174 của ch.1.
+**Cách đủ độ dài**: nguồn ~12.000 chữ Hán, giữ trọn mạch (mật thất → livestream → quán nướng bỏ thuốc → mẹ kế → hai đời ân oán → vu khống dùng chất cấm → lật kèo), viết dày từng cảnh thay vì cắt. Thêm: (1) camera mật thất, Hạo xin bản ghi từ ch.2 và nộp luật sư ở ch.10 (gieo, gặt); (2) bộ tóc giả Hạo mang theo (ch.1–2); (3) twist riêng: người bình luận đầu tiên kênh kiến thức năm triệu của tôi, "Ngày Nào Cũng Điểm Danh", chính là Hạo, gieo ở ch.3, mở ở ch.10; (4) tách bà Trần ra hai chương (xách tai vạch phốt, rồi ván cờ bốn năm), tách vụ vu khống thành "bão mạng" và "lật kèo". Giữ nhịp hài: mỗi chương kết bằng một cú đảo hoặc câu chiêu mới. Bỏ chi tiết phụ: bạn cùng phòng chỉ còn Thái Dũng.
+**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu; sửa 2026-12-10 theo tiêu đề đã chốt): "Học muội trà xanh xô tôi ngã sấp trong phòng ma, ngay trước mặt bạn trai tôi. Đêm đó cô ta đăng một bài khóc lóc, và cả mạng xã hội nhắn tin chửi tôi là tiểu tam, kẻ cướp mối tình đầu của cô ta." Tiếp theo là lời hứa (năm triệu người theo dõi, camera phòng ma), rồi "Chiều thứ Bảy ở Hải Thành, bạn trai tôi là Vưu Hạo dẫn tôi đến một tiệm mật thất." Câu nhắc tên kênh nằm ở cuối ch.1.
 
 ## Bảng tên và cách gọi cố định
 
@@ -35,7 +35,7 @@ Xưng hô: tôi với Hạo: tôi/anh ngôi kể, Hạo gọi tôi "vợ", tôi 
 | 10 | Khách sạn nhà tôi | 1.100 |
 
 ### Chương 1. Học muội níu tay áo (821 chữ)
-- **Hook mở**: hook cả truyện, rồi "Chuyện bắt đầu từ chiều thứ Bảy ở Hải Thành."
+- **Hook mở**: hook cả truyện, rồi "Chiều thứ Bảy ở Hải Thành, bạn trai tôi là Vưu Hạo dẫn tôi đến một tiệm mật thất."
 - **Nội dung**: tới tiệm mật thất, Tuyết Tuyết chờ sẵn, chê "không đẹp bằng trong ảnh"; câu chào kênh; Hạo gào "vợ tôi đẹp nhất thiên hạ"; trong phòng Tuyết Tuyết thì thầm "anh ấy cố ý chọc em"; yêu cầu nữ vào một mình, cô ta "bệnh tim", mấy bạn Hạo ép tôi.
 - **Cliffhanger**: Hạo lôi ra bộ tóc giả xoăn; "người ngã sõng soài sẽ là tôi".
 
@@ -57,10 +57,10 @@ Xưng hô: tôi với Hạo: tôi/anh ngôi kể, Hạo gọi tôi "vợ", tôi 
 ### Chương 5. Mối tình đầu thành mẹ kế (836 chữ)
 - **Hook mở**: "Vừa bước vào nhà vệ sinh của quán trà, tôi đã chạm mặt kẻ mà ai cũng tưởng đã biến mất."
 - **Nội dung**: nghỉ đông ra mắt bố Hạo; ông Vưu lạnh nhạt; bạn gái mới là Tuyết Tuyết; Hạo giận, ông Vưu liếc chờ xem kịch; cô ta xúi chia tay, ông đưa một triệu.
-- **Cliffhanger**: "Một triệu à?" (rồi tiếng heo kêu).
+- **Cliffhanger**: "Một triệu à?", rồi báo trước: vài phút nữa người duy nhất Tuyết Tuyết sợ sẽ bước vào, người đã chờ ngày này gần bốn năm. Cuối phần TikTok 1/2.
 
 ### Chương 6. Bà Trần xách tai (920 chữ)
-- **Hook mở**: "Tôi đang ngồi nghe người ta trả một triệu tệ để mua đứt mối tình của mình, thì ngoài cửa vang lên một tiếng kêu như heo bị chọc tiết."
+- **Hook mở** (đầu phần TikTok 2/2, tự đứng được cho người xem mới): "Cô học muội trà xanh từng xô tôi ngã trong phòng ma, giờ khoác tay bố của bạn trai tôi và tự xưng là mẹ kế tương lai của anh ấy. Bố anh đẩy sang trước mặt tôi một triệu tệ, bảo tôi rời khỏi con trai ông. Tôi còn chưa kịp trả lời, thì ngoài cửa vang lên một tiếng kêu như heo bị chọc tiết."
 - **Nội dung**: Tuyết Tuyết lộ mặt khi chỉ còn tôi; bà Trần xách tai ông Vưu; mắng tuôn như xả đạn; ông Vưu bực "bà bảo tôi cặp sinh viên mà không có ý kiến sao?"; vạch hai đời: Tuyết Tuyết giăng bẫy ly hôn năm xưa.
 - **Cliffhanger**: ông Vưu hỏi: "Năm đó người gửi những tấm ảnh là em?"
 
@@ -72,7 +72,7 @@ Xưng hô: tôi với Hạo: tôi/anh ngôi kể, Hạo gọi tôi "vợ", tôi 
 ### Chương 8. Nốt ruồi và lời đe dọa (849 chữ)
 - **Hook mở**: "Ông Vưu ôm má, chỉ tay vào Tuyết Tuyết đang quằn quại dưới sàn."
 - **Nội dung**: bệnh viện, mẹ cô ta xông vào đòi hai mươi vạn; nốt ruồi trên đùi ông; Tuyết Tuyết đe cấm sóng; Hạo hẹn về nhà tôi vào sinh nhật.
-- **Cliffhanger**: bà Trần gọi: "Hạo bị bắt, có người tố cáo nó dùng ma túy."
+- **Cliffhanger**: bà Trần gọi: "Nó bị công an đưa đi. Có người tố cáo nó dùng chất cấm."
 
 ### Chương 9. Bão mạng (907 chữ)
 - **Hook mở**: "Cả ngày sinh nhật hai mươi hai tuổi, tôi không ăn một miếng bánh nào, mà ngồi trước đồn công an chờ người ta thả bạn trai tôi."
@@ -81,22 +81,23 @@ Xưng hô: tôi với Hạo: tôi/anh ngôi kể, Hạo gọi tôi "vợ", tôi 
 
 ### Chương 10. Khách sạn nhà tôi (1.100 chữ)
 - **Hook mở**: "Cái thai không phải của ông Vưu, vậy tại sao Tuyết Tuyết lại biết nốt ruồi trên đùi ông?"
-- **Nội dung**: khách sạn nhà tôi, quản lý giữ bản sao băng: có người đẩy cô ta lại vào phòng; gã bạch diện bị đánh khai bỏ thuốc; phó tổng Lam Thủy ép Tuyết Tuyết để lật đổ ông Vưu; bắt cả ổ; camera mật thất nộp luật sư; cháo hải sản bằng hải sản chết; Hạo ra đồn, tiết lộ anh là "Ngày Nào Cũng Điểm Danh"; "Vợ ơi, trà xanh ngoài kia đáng sợ quá"; về nhà ra mắt bố mẹ.
+- **Nội dung**: khách sạn nhà tôi, quản lý giữ bản sao băng: cô ta ra sau năm phút, đi cùng một người đàn ông về phòng khác; gã bạch diện bị chặn hỏi, khai bỏ thuốc vào đồ ăn của Hạo; người đàn ông là phó tổng Lam Thủy, người tình đồng mưu của Tuyết Tuyết, cái thai là của hắn, hai người gài ông Vưu để hắn lên ghế tổng giám đốc; công an lần ra cả đường dây; camera mật thất nộp luật sư; cháo hải sản bằng hải sản chết; Hạo ra đồn, tiết lộ anh là "Ngày Nào Cũng Điểm Danh"; "Vợ ơi, trà xanh ngoài kia đáng sợ quá"; về nhà ra mắt bố mẹ.
 - **Kết**: câu hỏi chia phe và nhắc đăng ký kênh Quýt Nhỏ Audio.
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (`references/edit-yeu-cau.md`): đăng trọn truyện, mỗi phần 15–20 phút, cắt ở cuối chương có cú treo gần mốc chia đều. Tổng 9.152 chữ / 290 chữ mỗi phút ≈ 31,6 phút, nên chia 2 phần. Mốc giữa ≈ 4.576 chữ; cuối ch.5 (4.691 chữ) là điểm gần nhất và có cú treo.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1762 | ~9.8 | Học muội níu tay áo, bạn trai đẩy ra: Vợ ơi, trà xanh |
-| 2/3 | 3 | 1051 | ~5.8 | Hai mươi vạn người xem bạn trai vạch mặt trà xanh |
-| 3/3 | 4–5 | 1885 | ~10.5 | Tôi uống nhầm ly nước trà xanh bỏ thuốc |
+| 1/2 | 1–5 | 4.691 | ~16,2 | Trà xanh xô tôi ngã trong phòng ma, cả mạng chửi tôi là tiểu tam |
+| 2/2 | 6–10 | 4.461 | ~15,4 | Mối tình đầu của bạn trai thành mẹ kế, bố anh đưa tôi một triệu tệ để chia tay |
 
-Tỉ lệ đăng TikTok: 51% số chữ (chương 1–5 / 10 chương).
+`episode.json`: `"parts": [{"chapters": [1, 5]}, {"chapters": [6, 10]}]`.
 
 ## 5 phương án tiêu đề YouTube
+
+**Chốt 2026-12-10** (theo số liệu kênh, thay các phương án dưới): `Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam | Quýt Nhỏ Audio XXXX`; tên cũ: `Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, có trà xanh`.
 
 Chấm 1–5 theo (xung đột sớm, cụ thể, khoảng trống thông tin, khớp truyện) = tối đa 20; giữ 2–3 cái ≥ 16 để A/B test.
 

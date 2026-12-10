@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng ngoại tình nữ streamer, nạp 500 vạn mới được gặp, tôi giật luôn top 1 | Quýt Nhỏ Audio XXXX
+Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy anh xuống hạng 2 | Quýt Nhỏ Audio XXXX
 ```
 
 ## Mô tả YouTube

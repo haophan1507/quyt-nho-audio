@@ -17,8 +17,8 @@
 | Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | A/B/D trong outline.md; chọn A: Bạn thân cướp bạn trai tôi ba lần, lần nào tôi cũng nhận mười triệu tệ (20/20) |
 | Nhân vật: tên → cách gọi cố định | tôi = Cung Tuyết Nghi; Hạng Dật; Thái Mịch (Mịch); Bao Triết; chị Tú (Khuất Tú); ông Hạng (Hạng Quốc Khang); luật sư Thân |
 | Bối cảnh | Tế Nam hiện đại, đại học, tập đoàn Hạng thị, quỹ Ngân Quang |
-| Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~6.850 chữ, ~38 phút; thêm vòng bữa pháp, điều kiện đầu tư, bóc phốt diễn đàn, quỹ Thanh Tâm giải thích nguồn tiền |
-| Chia phần TikTok | 3 phần: ch.1, ch.2–3, ch.4–5 (~62% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.980 chữ, ~27,5 phút (290 chữ/phút, đếm 2026-12-10); thêm vòng bữa pháp, điều kiện đầu tư, bóc phốt diễn đàn, quỹ Thanh Tâm giải thích nguồn tiền |
+| Chia phần TikTok | 2 phần theo chuẩn 2026-12-03 (đăng trọn truyện): ch.1–4, ch.5–8; chi tiết outline.md |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -46,3 +46,4 @@
 - 2026-11-30: tốc độ thật đo trên mp3 ~320 chữ/phút ở 1,2, nên viết thêm cho đủ ~25 phút: viết thêm cảnh thật vào cả 8 chương, lên 8.001 chữ, mọi chương 925 chữ trở lên. 4A sạch.
 - 2026-11-30: gen giọng đủ mọi chương (minimax speech-2.8-hd, speed 1, tempo 1,2), dry-run khớp chữ hiện tại; chưa nghe thử chương 1.
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
+- 2026-12-10: áp dụng review mức Cao: bỏ motif tự tử/tự hại (ch.1, ch.3 Mịch quỳ tự tát thay vì dọa chết, ch.7–8 bỏ dọa nhảy cửa sổ), sửa logic (ch.4 gửi hồ sơ kèm ảnh, ch.6 ông Hạng nhận ra qua ảnh và con dấu Ngân Quang, ch.7 bằng chứng là tin nhắn nói xấu, bạn thân từ năm tám tuổi, ch.4 sớm ba năm), cắt gọn hồi tưởng ch.3, câu mở ch.5 tự đứng cho phần 2; chia TikTok 2 phần (ch.1–4, ch.5–8); out/chapters.txt là mốc cũ, cần build-audio lại sau khi gen giọng

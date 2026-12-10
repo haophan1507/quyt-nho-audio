@@ -1,5 +1,5 @@
 {
-  "title": "Chồng giả nghèo nhắn tăng ca, bạch nguyệt quang của anh cũng là của 3 bạn thân",
+  "title": "Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -49,22 +49,17 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
         4
       ]
     },
     {
       "chapters": [
-        5
+        5,
+        8
       ]
     }
   ],
-  "thumbText": "Chồng giả nghèo nhắn tăng ca, bạch nguyệt quang của anh cũng là của *3 bạn thân*",
+  "thumbText": "Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang *hẹn cả 3 bạn thân anh*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": "tc031/thumb-bg.jpg",

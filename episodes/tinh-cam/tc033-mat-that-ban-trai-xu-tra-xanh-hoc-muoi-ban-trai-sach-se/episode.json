@@ -1,5 +1,5 @@
 {
-  "title": "Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, có trà xanh",
+  "title": "Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -57,22 +57,17 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4,
         5
+      ]
+    },
+    {
+      "chapters": [
+        6,
+        10
       ]
     }
   ],
-  "thumbText": "Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, *có trà xanh*",
+  "thumbText": "Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng *chửi tôi là tiểu tam*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": "tc033/thumb-bg.jpg",

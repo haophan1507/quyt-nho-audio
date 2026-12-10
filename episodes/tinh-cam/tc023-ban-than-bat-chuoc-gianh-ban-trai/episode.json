@@ -1,5 +1,5 @@
 {
-  "title": "Bạn thân mặc váy 12 vạn của tôi, gọi mẹ tôi là mẹ, tôi gạt tay: Mẹ chỉ của tôi",
+  "title": "Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ sẵn cùng 11 anh yêu của cô ta",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -47,22 +47,17 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
         5
+      ]
+    },
+    {
+      "chapters": [
+        6,
+        10
       ]
     }
   ],
-  "thumbText": "Bạn thân mặc váy 12 vạn của tôi, gọi mẹ tôi là mẹ, tôi gạt tay: *Mẹ chỉ của tôi*",
+  "thumbText": "Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ sẵn cùng *11 anh yêu của cô ta*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

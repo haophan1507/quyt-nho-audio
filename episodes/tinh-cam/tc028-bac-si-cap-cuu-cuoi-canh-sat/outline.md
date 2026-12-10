@@ -1,8 +1,8 @@
 # tc028: Dàn ý
 
-**Tổng**: 9 chương, ~7.250 chữ ≈ 40 phút (180 chữ/phút). Ngôi thứ nhất, giọng nữ tâm sự, bối cảnh Hải Thành hiện đại, tiền là tệ.
+**Tổng**: 9 chương, ~7.330 chữ ≈ 25 phút (290 chữ/phút ở tốc độ 1,2). Ngôi thứ nhất, giọng nữ tâm sự, bối cảnh Hải Thành hiện đại, tiền là tệ.
 **Cách đủ độ dài**: nguồn ~7.440 chữ Hán nhưng nửa sau là cảnh thân mật lặp, nên cắt cảnh nóng, giữ mạch ngọt nhẹ và viết dày từng cảnh. Thêm tuyến án mới để có phản diện và cao trào (nguồn không có): bà cụ giường bên bị "cháu nuôi" lừa tiền dưỡng già (gieo ch.1), hắn chính là kẻ đầu não đường dây lừa người già mà chồng truy bắt (lộ ch.3), đối đầu ở khoa cấp cứu (ch.5), đâm đồng đội của chồng (ch.6), cao trào "cứu người trước, bắt người sau" ở ch.7. Đổi: vụ bắt trộm ở rạp phim và cảnh sinh nhật giữ nhưng gọn; màn bị thương giả của chồng bỏ, thay bằng ca đồng đội bị đâm thật. Kết thêm hai tin nhắn đối xứng với đầu truyện. Lý do: truyện gốc không có xung đột nào ngoài ghen; tuyến án cho người nghe một câu hỏi để chờ và hai cú căng thẳng.
-**Hook cả truyện** (mở ch.1, đọc trước khi kể từ đầu): "Cưới được bốn mươi lăm ngày, hai vợ chồng tôi chưa nắm tay nhau lần nào. Tin nhắn cuối cùng giữa chúng tôi chỉ có hai câu. Tôi gõ: tối nay trực đêm, đi cứu người. Anh trả lời: nhận, anh đi phục kích, bắt người."
+**Hook cả truyện** (văn án mở ch.1, đọc trước khi kể từ đầu): "Cưới được bốn mươi lăm ngày, tôi với chồng chưa nắm tay lần nào. Đêm tân hôn, anh nghe một cuộc điện thoại rồi bỏ đi bắt người. Tin nhắn giữa hai vợ chồng chỉ có hai câu: em đi cứu người, anh đi bắt người. Lần đầu tiên anh chủ động tìm tôi là để đạp cửa phòng chơi trò phá án, bắt tôi về đồn hỗ trợ điều tra." Chốt văn án: đêm cậu cháu nuôi kề kéo mổ vào cổ tôi, người đầu tiên xông qua cánh rèm là chồng tôi.
 
 ## Bảng tên và cách gọi cố định
 
@@ -81,15 +81,13 @@ Xưng hô: tôi với Kiển Trì: anh/em (em gọi chồng "Kiển Trì" lúc g
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Theo chuẩn 2026-12-03, đăng trọn truyện: tổng 7.334 chữ (đếm bằng `status.mjs` ngày 2026-12-11) ÷ 290 chữ/phút ≈ 25 phút, dưới 26 phút nên đăng 1 video trọn truyện, không chia phần.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1 | 794 | ~4.4 | Cưới bốn mươi lăm ngày, tin nhắn cuối chỉ có đi cứu người và đi bắt người |
-| 2/3 | 2–3 | 1576 | ~8.8 | Tôi mặc váy đỏ đi chơi, chồng cảnh sát đạp cửa bắt tôi về đồn |
-| 3/3 | 4–5 | 1617 | ~9.0 | Tôi nói một cái tên, chồng đáp lại bằng một mệnh lệnh |
+| 1/1 | 1–9 | 7.334 | ~25 | Cưới bốn mươi lăm ngày chưa nắm tay, tin nhắn chỉ có đi cứu người và đi bắt người; chồng đạp cửa bắt tôi về đồn |
 
-Tỉ lệ đăng TikTok: 55% số chữ (chương 1–5 / 9 chương).
+Tỉ lệ đăng TikTok: 100% (cả 9 chương).
 
 ## 5 phương án tiêu đề YouTube
 

@@ -58,7 +58,7 @@ Mỗi người một họ và một âm đầu khác nhau. Câu chào kênh chè
 
 ### Chương 5. Tờ giấy trong két sắt (749 chữ)
 - **Hook mở**: "Bí mật lớn nhất của chồng tôi nằm trong két sắt phòng ngủ, và tôi đã giữ nó suốt năm năm."
-- **Nội dung**: Tôi thuật vì sao chưa có con (kết quả xét nghiệm của Chấn: vô sinh; tôi giấu vì sợ anh ta tự ái, từng định nói vào ngày kỷ niệm rồi anh ta quên). Livestream phỏng vấn "bà Liêu độ lượng": tôi diễn nhẫn nhịn, bình luận chạy ào ào, Vy ngồi hóng. Bội Bội tìm tới nhà lần nữa; tôi nấp sau lưng Chấn nói "có lẽ anh ấy hết yêu cô nên mới về với tôi". Bội Bội phát điên, khoe đã có thai; Chấn mừng rỡ ôm cô ta, bỏ tôi đứng đó.
+- **Nội dung**: Tôi thuật vì sao chưa có con (kết quả xét nghiệm của Chấn: vô sinh; tôi giấu vì sợ anh ta tự ái, từng định nói vào ngày kỷ niệm rồi anh ta quên). Livestream phỏng vấn "bà Liêu độ lượng": tôi diễn nhẫn nhịn, bình luận chạy ào ào, Vy ngồi hóng. Bội Bội tìm tới nhà lần nữa; tôi nấp sau lưng Chấn nói "có lẽ anh ấy hết yêu cô nên mới về với tôi". Bội Bội phát điên, khoe đã có thai; Chấn mừng rỡ ôm cô ta, bỏ tôi đứng đó; anh ta tự quên tờ giấy năm năm trước, thà tin phép màu hơn tin bác sĩ.
 - **Cliffhanger**: "Đứa bé ấy không thể là con của anh. Và tôi biết rõ, vì tờ giấy xét nghiệm đang nằm trong két sắt nhà tôi."
 
 ### Chương 6. Lời thề trong phòng khách (723 chữ)
@@ -78,20 +78,17 @@ Mỗi người một họ và một âm đầu khác nhau. Câu chào kênh chè
 
 ### Chương 9. Góc nhìn của Liêu Chấn (741 chữ)
 - **Hook mở**: "Tôi tên Liêu Chấn, tôi cưới vợ vì nhà vợ giàu, và tôi chưa từng thấy mình sai."
-- **Nội dung**: ngôi thứ nhất của Chấn, tách bằng nhãn "Liêu Chấn kể". Anh ta thừa nhận cưới vì tiền, lạnh nhạt, ngoại tình lần đầu rồi lần sau; phát hiện vợ có "trai trẻ" nên muốn làm vợ mất mặt, ai ngờ bị cuốn vào bẫy. Anh ta đọc tờ giấy xét nghiệm mà luật sư đưa, nhận ra vợ giữ bí mật cho mình năm năm, và vẫn nói "đổi người khác giàu hơn là xong". Đêm cuối ngồi bên cổng khu nhà cũ, thấy đèn nhà vợ sáng.
+- **Nội dung**: ngôi thứ nhất của Chấn, tách bằng nhãn "Liêu Chấn kể". Anh ta thừa nhận cưới vì tiền, lạnh nhạt, ngoại tình lần đầu rồi lần sau; phát hiện vợ có "trai trẻ" nên muốn làm vợ mất mặt, ai ngờ bị cuốn vào bẫy. Lúc báo có thai anh ta tự nhủ bác sĩ cũng có lúc sai; giờ đọc lại tờ giấy xét nghiệm mà luật sư đưa, nhận ra vợ giữ bí mật cho mình năm năm, và vẫn nói "đổi người khác giàu hơn là xong". Đêm cuối ngồi bên cổng khu nhà cũ, thấy đèn nhà vợ sáng.
 - **Cliffhanger**: câu hỏi chia phe: "Nghi đúng hay sai, và Chấn có đáng bị như vậy không? Bình luận nào cũng được, nhớ đăng ký kênh nha." Kết thật bằng nhắc đăng ký.
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 5; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (`edit-yeu-cau.md`, đăng trọn truyện): 7.302 chữ / 290 chữ mỗi phút ≈ 25,2 phút, dưới 26 phút nên đăng **1 video trọn truyện**, không nhãn "Phần n/N". Thay cách chia 3 phần (~50–60%) của chuẩn 2026-11-21.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1 | 897 | ~5.0 | Nhân tình đòi cưới, tôi tát cô ta rồi nhắn: sắp thu lưới rồi |
-| 2/3 | 2–3 | 1668 | ~9.3 | Tôi không phải người đầu tiên làm điều xấu trong cuộc hôn nhân này |
-| 3/3 | 4–5 | 1682 | ~9.3 | Điểm yếu duy nhất của chồng tôi là một ông già cầm gậy |
+| 1/1 | 1–9 | 7.302 | ~25,2 | Văn án chương 1 |
 
-Tỉ lệ đăng TikTok: 58% số chữ (chương 1–5 / 9 chương).
 
 ## 5 phương án tiêu đề YouTube
 

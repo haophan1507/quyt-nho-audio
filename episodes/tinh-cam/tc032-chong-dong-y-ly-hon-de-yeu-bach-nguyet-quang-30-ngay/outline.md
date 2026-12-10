@@ -35,7 +35,7 @@ Xưng hô: Cẩm Tú với Triết: tôi/anh lúc cuối; trước đó em/anh. 
 | 11 | Cầu hôn lần thứ ba | 772 |
 
 ### Chương 1. Anh đồng ý không do dự (806 chữ)
-- **Hook mở**: hook cả truyện, rồi "Chuyện bắt đầu từ buổi tối hôm ấy, ở một phòng riêng trong quán rượu ven sông Vũ Hán."
+- **Hook mở** (sửa 2026-12-10): "Sáng hôm sinh nhật chồng tôi, bạch nguyệt quang của anh nhắn tin xin tôi cho mượn chồng một thời gian. Tối đó, trước mặt hai mươi người, cô ta hỏi anh: Anh ly hôn đi, rồi yêu em một lần nhé? Chồng tôi gật đầu ngay: Đồng ý." Kết văn án: "chưa đầy hai tháng sau, người đứng chắn cửa nhà tôi xin quay về lại là chính anh ta." Rồi "Buổi tối hôm ấy, ở một phòng riêng trong quán rượu ven sông." Mộng Điệp xưng "em" với Triết.
 - **Nội dung**: giới thiệu Cẩm Tú, Triết, Mộng Điệp (chèn câu chào kênh ngay sau xung đột đầu). Bạn Triết hỏi đã buông chưa; Triết lấp lửng; Mộng Điệp nói "không sợ yêu xa thì đã không từ chối"; "anh ly hôn, yêu tôi một lần rồi tái hôn"; Triết đồng ý; hỏi vợ như xin đổi món lẩu. Cẩm Tú "đương nhiên được", tiếc bốn trăm tệ tiền bánh hơn tiếc chồng.
 - **Cliffhanger**: sáng nay chính Mộng Điệp đã nhắn xin mượn chồng, và Cẩm Tú đã trả lời "được" từ lúc đó.
 
@@ -62,10 +62,10 @@ Xưng hô: Cẩm Tú với Triết: tôi/anh lúc cuối; trước đó em/anh. 
 ### Chương 6. Trốn trong tủ quần áo (910 chữ)
 - **Hook mở**: "Chồng sắp thành chồng cũ của tôi đứng ngoài cửa, còn trong bếp nhà tôi có một cậu sinh viên đang đeo tạp dề."
 - **Nội dung**: Lãng trốn tủ quần áo; Triết "ngủ lại", tay chạm nắm cửa phòng ngủ, điện thoại của Mộng Điệp cứu; Lãng hỏi "bao giờ chị lấy giấy"; dòng đếm ngược. Công ty Triết: ảnh Mộng Điệp thay ảnh cưới, "Điệp Điệp muốn ăn Tây". Cục dân chính: hộp bao cao su rơi từ túi quần; ra cửa hôn Mộng Điệp giữa phố; Lãng cầm bó hồng; Triết thoáng thấy, tự nhủ nhìn nhầm.
-- **Cliffhanger**: "Tiếc rằng lần này, mắt anh ta không nhầm."
+- **Cliffhanger** (cuối phần 1 TikTok): "Tiếc rằng lần này, mắt anh ta không nhầm." Rồi: chưa đầy nửa tháng sau, người chồng từng chê phụ nữ ly hôn mất giá ngồi chờ trước cửa nhà tôi từ sáng sớm, đòi giải thích.
 
 ### Chương 7. Món hàng cũ anh ta xin mua lại (1.079 chữ)
-- **Hook mở**: "Nửa tháng liền, mỗi tối có một người nấu cơm cho tôi, mỗi bữa một món không trùng."
+- **Hook mở** (đầu phần 2 TikTok, tự đứng được): "Chồng tôi ly hôn để đi yêu bạch nguyệt quang, hôm ký đơn còn cười rằng phụ nữ ly hôn là mất giá... Nửa tháng sau ngày nhận giấy, tối nào nhà tôi cũng có một cậu sinh viên hai mươi hai tuổi tên Lãng đến nấu cơm... Còn người chồng cũ ấy thì sắp đến đứng chắn cửa nhà tôi, xin mua lại món hàng mà chính anh ta chê là mất giá."
 - **Nội dung**: tiền công là một nụ hôn, "em coi chị là bạn gái", trứng ốp la hình trái tim. Năm lần kỷ niệm cưới bị bỏ rơi. Triết chặn cửa, "ba tháng nữa anh chia tay cô ta rồi tái hôn", "anh ban ơn"; Cẩm Tú: "tưởng không có anh tôi không sống nổi?"; cô chặn số anh ta; đe dọa "để người khác làm bà Đái".
 - **Cliffhanger**: đúng người đứng chắn cửa xin mua lại món hàng cũ là anh ta.
 
@@ -93,17 +93,16 @@ Xưng hô: Cẩm Tú với Triết: tôi/anh lúc cuối; trước đó em/anh. 
 
 ## Chia phần TikTok
 
-Chuẩn 2026-11-21: 3 phần, ~50–60% số chữ từ đầu truyện, dừng ở cú treo cuối chương 6; phần 3 dẫn sang YouTube. Điểm dừng chọn theo tỉ lệ chữ, cần duyệt lại theo độ tò mò.
+Chuẩn 2026-12-03 (đăng trọn truyện, mỗi phần 15–20 phút): 9963 chữ / 290 chữ mỗi phút ≈ 34.4 phút, nên chia 2 phần, cắt ở cuối chương 6 (cú treo gần mốc giữa nhất). Khai báo ở `parts` trong `episode.json`.
 
 | Phần | Chương | Chữ | Phút | Mở bằng |
 |---|---|---|---|---|
-| 1/3 | 1–2 | 1661 | ~9.2 | Bạch nguyệt quang hỏi chồng tôi: Anh ly hôn rồi yêu em nhé? Anh đồng ý không do dự |
-| 2/3 | 3–4 | 1730 | ~9.6 | Ký đơn ly hôn xong, chồng cười: Phụ nữ ly hôn là mất giá |
-| 3/3 | 5–6 | 1673 | ~9.3 | Có người bóc tôm cho tôi, bữa đầu tiên sau bảy ngày |
-
-Tỉ lệ đăng TikTok: 52% số chữ (chương 1–6 / 11 chương).
+| 1/2 | 1–6 | 5121 | ~17.7 | Bạch nguyệt quang nhắn xin mượn chồng tôi, tối đó trước hai mươi người chồng đồng ý ly hôn |
+| 2/2 | 7–11 | 4842 | ~16.7 | Chồng ly hôn để yêu bạch nguyệt quang, chê tôi mất giá; nửa tháng sau cậu sinh viên nấu cơm cho tôi, chồng cũ sắp đến xin quay về |
 
 ## 5 phương án tiêu đề YouTube
+
+**Chốt 2026-12-10** (theo số liệu kênh, thay các phương án dưới): `Bạch nguyệt quang xin mượn chồng tôi, tối đó anh gật đầu ly hôn trước 20 người | Quýt Nhỏ Audio XXXX`; tên cũ: `Bạch nguyệt quang hỏi: Ly hôn rồi yêu em nhé? Chồng tôi đồng ý không do dự`.
 
 Chấm 1–5 theo (xung đột sớm, cụ thể, khoảng trống thông tin, khớp truyện) = tối đa 20.
 

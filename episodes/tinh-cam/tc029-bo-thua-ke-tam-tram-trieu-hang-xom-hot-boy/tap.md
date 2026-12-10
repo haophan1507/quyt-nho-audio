@@ -14,11 +14,11 @@
 | Thể loại | Tình cảm học đường: đổi đời bất ngờ, hiểu lầm, vả mặt nhẹ người coi thường, ngọt hài; lệch phạm vi hôn nhân, dùng làm tập xen kẽ |
 | Điểm: hook / twist / độ dài / dễ nghe / hợp gu (≥ 15/25) | 5 / 3 / 4 / 4 / 4 = 20/25 (twist 3 nhờ thư chưa gửi của cụ Bá Sơn và kẻ bám đuôi là bạn cùng phòng; độ dài 4 nhờ vòng thêm) |
 | Hook cả truyện (một câu) | Bố tôi mắng luật sư là lừa đảo vì được thừa kế tám trăm triệu tệ; chưa đầy một tuần sau tôi bị nam thần của trường đăng lên diễn đàn là biến thái bám đuôi. |
-| Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | A "Bố tôi thừa kế tám trăm triệu tệ, tôi bị nam thần hàng xóm đăng lên diễn đàn là biến thái bám đuôi" 20; B "Dây váy đứt trước mặt nam thần, tôi bị cả trường gọi là biến thái bám đuôi" 19; C 17; D 16; E 14 (chi tiết ở `outline.md`). Chọn A; A/B với B, C. Chưa duyệt |
+| Tiêu đề YouTube: 5 phương án + điểm, phương án chọn | A "Bố tôi thừa kế tám trăm triệu tệ, tôi bị nam thần hàng xóm đăng lên diễn đàn là biến thái bám đuôi" 20; B "Dây váy đứt trước mặt nam thần, tôi bị cả trường gọi là biến thái bám đuôi" 19; C 17; D 16; E 14 (chi tiết ở `outline.md`). Chọn A; A/B với B, C. Chưa duyệt. Đổi 2026-12-10: "Bị nam thần hàng xóm tố là biến thái, đúng lúc bố tôi thừa kế 800 triệu tệ" |
 | Nhân vật: tên → cách gọi cố định | Hình Mật (tôi; bố mẹ và Vi Hân gọi "Mật Mật"); Trữ Duật (nam chính, ngôi ba "cậu"); Vi Hân (bạn thân); Kim Doanh (bạn cùng phòng, kẻ bám đuôi, sau gọi "cô ta"); Ngưu Chấn (thanh mai trúc mã, sau gọi "hắn"); bố Hình Kiến Nghiệp ("bố"); mẹ; bà Trữ; cụ Hình Bá Sơn ("cụ Bá Sơn"); mợ họ. Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: Nam Kinh, khu biệt thự ngoại ô và trường đại học; tiền là tệ; không ghi năm bằng số |
-| Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.620 chữ, ~42 phút. Giữ mạch gốc, viết dày cảnh, thêm vòng căn phòng khóa tầng ba (thư chưa gửi của cụ Bá Sơn, ch.6–7) làm cú lật giữa truyện, đổi kẻ bám đuôi lộ diện sớm (ch.3), kết bằng đèn tầng ba đáp đèn hiên; bỏ chi tiết khiêu gợi |
-| Chia phần TikTok | 3 phần: ch.1–2, ch.3–4, ch.5 (~60% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.730 chữ, ~26,6 phút (290 chữ/phút, đếm 2026-12-10). Giữ mạch gốc, viết dày cảnh, thêm vòng căn phòng khóa tầng ba (thư chưa gửi của cụ Bá Sơn, ch.6–7) làm cú lật giữa truyện, đổi kẻ bám đuôi lộ diện sớm (ch.3), kết bằng đèn tầng ba đáp đèn hiên; bỏ chi tiết khiêu gợi |
+| Chia phần TikTok | 2 phần theo chuẩn 2026-12-03 (đăng trọn truyện): ch.1–4, ch.5–8; chi tiết outline.md |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -40,3 +40,5 @@
 - 2026-11-21: sinh sẵn kịch bản bước 1–4 theo `references/kich-ban-hang-loat.md`; 8 chương, ~7.620 chữ, ~42 phút; dàn ý và chương chưa duyệt.
 - 2026-11-21: chia lại TikTok theo chuẩn 3 phần (50–60% truyện): ch.1–2, ch.3–4, ch.5; điểm dừng chọn theo tỉ lệ chữ, cần duyệt theo độ tò mò.
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
+- 2026-12-10: đổi tiêu đề: Bố tôi thừa kế 800 triệu tệ, vừa dọn vào biệt thự, tôi bị gọi là biến thái → Bị nam thần hàng xóm tố là biến thái, đúng lúc bố tôi thừa kế 800 triệu tệ (theo số liệu kênh)
+- 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 (câu đầu nói nam thần hàng xóm đăng tôi là biến thái, khớp tiêu đề mới; bỏ lời hứa trả thù; gieo kẻ bám đuôi thật ở giường đối diện; gọi "cậu" theo bảng tên), câu mở ch.5 tự đứng cho phần 2; chia TikTok 2 phần (ch.1–4, ch.5–8)

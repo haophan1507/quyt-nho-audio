@@ -1,5 +1,5 @@
 {
-  "title": "Trọng sinh, chồng bắt tôi cắt tử cung để sống không con, tôi mỉm cười: Được.",
+  "title": "Chồng bắt tôi không sinh con để nuôi con nhân tình, sống lại tôi vẫn gật đầu",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -41,25 +41,10 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5
-      ]
-    }
+    {"chapters": [1, 5]},
+    {"chapters": [6, 9]}
   ],
-  "thumbText": "Trọng sinh, chồng bắt tôi *cắt tử cung* để sống không con, tôi mỉm cười: Được.",
+  "thumbText": "Chồng bắt tôi không sinh con để *nuôi con nhân tình*, sống lại tôi vẫn gật đầu",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

@@ -1,5 +1,5 @@
 {
-  "title": "Lấy chồng như làm thư ký, chồng chuyển 10 vạn kèm 4 lời dặn, tôi đáp: Đã nhận",
+  "title": "Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch nguyệt quang",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -44,22 +44,11 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4,
-        5
+        9
       ]
     }
   ],
-  "thumbText": "Lấy chồng như làm thư ký, chồng chuyển 10 vạn kèm 4 lời dặn, tôi đáp: *Đã nhận*",
+  "thumbText": "Chồng nói đi công tác không gặp ai, tôi thấy *tin nhắn của bạch nguyệt quang*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,

@@ -1,5 +1,5 @@
 {
-  "title": "Bố tôi thừa kế 800 triệu tệ, vừa dọn vào biệt thự, tôi bị gọi là biến thái",
+  "title": "Bị nam thần hàng xóm tố là biến thái, đúng lúc bố tôi thừa kế 800 triệu tệ",
   "footageTag": "",
   "dim": 0.15,
   "captionsSrc": "",
@@ -41,22 +41,17 @@
     {
       "chapters": [
         1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
         4
       ]
     },
     {
       "chapters": [
-        5
+        5,
+        8
       ]
     }
   ],
-  "thumbText": "Bố tôi thừa kế 800 triệu tệ, vừa dọn vào biệt thự, tôi bị *gọi là biến thái*",
+  "thumbText": "Bị nam thần hàng xóm *tố là biến thái*, đúng lúc bố tôi thừa kế 800 triệu tệ",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
   "thumbBg": null,
