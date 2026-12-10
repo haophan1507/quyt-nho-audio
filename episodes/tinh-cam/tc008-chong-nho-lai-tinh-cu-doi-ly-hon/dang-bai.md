@@ -26,7 +26,7 @@ Nếu là Hùng Thanh Dao, ngày Tiết Khải quỳ xuống xin tái hôn, bạ
 
 ## Caption TikTok
 
-2 phần (2026-12-03): phần 1 = ch.1–6 (20:33), phần 2 = ch.7–11 (16:40). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+2 phần (2026-12-04): ch.1–6 (20:29), ch.7–11 (16:39). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
 
 Phần 1:
 

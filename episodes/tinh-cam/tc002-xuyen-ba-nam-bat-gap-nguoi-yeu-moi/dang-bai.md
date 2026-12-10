@@ -26,20 +26,22 @@ Nếu là Trình Hoan, mất đi ba năm ký ức, bạn có dám cưới Sầm 
 
 ## Caption TikTok
 
-```
-Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #xuyenthoigian #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-04): ch.1–4 (12:11), ch.5–9 (15:58). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
+
+Phần 1:
 
 ```
-Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 2/3)
+Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 1/2) | Quýt Nhỏ Audio 0004
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #xuyenthoigian #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Uông Khải là ai, và sao lại nhắn đúng lúc cô mất trí nhớ? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 3/3)
+Mở mắt ra đã là ba năm sau, tôi không nhận ra người bạn trai bên giường (Phần 2/2) | Quýt Nhỏ Audio 0004
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #xuyenthoigian #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

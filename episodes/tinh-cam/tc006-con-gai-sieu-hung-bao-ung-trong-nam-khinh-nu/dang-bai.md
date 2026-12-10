@@ -26,7 +26,7 @@ Nếu là Tào Phán Đệ, bạn có xúi anh trai đốt nhà và đẩy anh �
 
 ## Caption TikTok
 
-2 phần (2026-12-03): phần 1 = ch.1–4 (13:14), phần 2 = ch.5–8 (13:57). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+2 phần (2026-12-04): ch.1–4 (13:10), ch.5–8 (13:55). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
 
 Phần 1:
 

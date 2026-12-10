@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Ôn Lam (tôi; "vợ", "luật sư Ôn", "chị Lam"); Kỷ Diễn ("Kỷ Diễn", kể "anh"); Tần phu nhân ("bà Tần", xưng ta gọi cô; Lam gọi "mẹ"); Lạc Kiều (trợ lý, "Lạc Kiều"); Mã Đức Long ("lão Mã"). Bản nguồn: Thẩm Tinh Hà, Lục Uyên |
 | Bối cảnh | Thượng Hải hiện đại; căn hộ cũ của Lam, tòa án, tiệc rượu tầng thượng khách sạn, đảo riêng; tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 10 chương, ~8.990 chữ ≈ 50 phút (180 chữ/phút; ở tốc độ giọng 1,2 thực tế ngắn hơn). Cắt từ ~94 phút: bỏ cảnh việc nhà lặp, đoạn "xử lý đối tác", mô tả đảo cưới; thêm vòng lão Mã thua kiện và bị bắt (ch.10); dời cảnh tấn công về gần nửa đêm cho khớp hook |
-| Chia phần TikTok | 2 phần: ch.1–5 (15:19), ch.6–10 (15:36); trọn truyện |
+| Chia phần TikTok | 2 phần: ch.1–5 (15:16), ch.6–10 (15:34); trọn truyện (chuẩn 2026-12-03) |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -44,3 +44,4 @@
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (15:19), ch.6–10 (15:36); caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-04: render lại TikTok theo chuẩn đăng trọn truyện: 2 phần: ch.1–5 (15:16), ch.6–10 (15:34); kèm bìa. Đã xóa bản 3 phần cũ. TikTok chưa đăng.

@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc006, stories/tinh-cam/tc006-con-gai-sieu-hung-bao-ung-trong-nam-khinh-nu.md
-- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa đăng
+- **Bước hiện tại**: xong 7, đã đăng YouTube, đã đăng TikTok 2 phần
 - **Cập nhật**: 2026-11-25
 
 ## Quyết định
@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Tào Phán Đệ, cuối đổi tên Tào An (tôi; "Phán Đệ"); Đổng Thừa ("anh Thừa", kể "anh"); Tào Kim Bảo ("Kim Bảo", kể "nó"); lão Quách (chủ lò gạch); thím Lương (hàng xóm hóng hớt). Vai không tên: ông, bà, bố, mẹ, ông lang Đổng, cô ruột, dì chủ quán mì. Bản nguồn: Khâu Lai Đệ, Khâu Bảo Quý, lão Đoàn |
 | Bối cảnh | Nông thôn Trung Quốc thập niên chín mươi: thôn Sa Câu (nhà tranh, chuồng trâu, lò gạch), huyện Vĩnh An (quán mì cạnh bến xe, cửa hàng tạp hóa); tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 8 chương, ~7.690 chữ ≈ 43 phút (180 chữ/phút). Từ nguồn ~18 phút: viết dày cảnh gốc; thêm nam chính Đổng Thừa, thím Lương, twist kể ngược ở ch.6, vòng đòi nợ ngày khai trương ở ch.8, kết đổi tên. Làm nhẹ: không ai chết, cháy nhà không ai bị thương, bố còn sống làm phản diện cuối |
-| Chia phần TikTok | 2 phần: ch.1–4 (13:14), ch.5–8 (13:57); trọn truyện |
+| Chia phần TikTok | 2 phần: ch.1–4 (13:10), ch.5–8 (13:55); trọn truyện (chuẩn 2026-12-03) |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | |
 | Footage: chủ đề, nguồn, tag | |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -42,3 +42,5 @@
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–4 (13:14), ch.5–8 (13:57); caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-04: render lại TikTok theo chuẩn đăng trọn truyện: 2 phần: ch.1–4 (13:10), ch.5–8 (13:55); kèm bìa. Đã xóa bản 3 phần cũ. TikTok chưa đăng.
+- 2026-12-06: kiểm tra kênh TikTok @quyt.nho.audio: đã có đủ Phần 1/2 và Phần 2/2 (bản trọn truyện).

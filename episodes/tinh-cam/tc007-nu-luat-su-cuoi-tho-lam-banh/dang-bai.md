@@ -26,7 +26,7 @@ Nếu là Ôn Lam, bạn có tha thứ cho Kỷ Diễn sau khi biết anh giấu
 
 ## Caption TikTok
 
-2 phần (2026-12-03): phần 1 = ch.1–5 (15:19), phần 2 = ch.6–10 (15:36). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+2 phần (2026-12-04): ch.1–5 (15:16), ch.6–10 (15:34). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
 
 Phần 1:
 

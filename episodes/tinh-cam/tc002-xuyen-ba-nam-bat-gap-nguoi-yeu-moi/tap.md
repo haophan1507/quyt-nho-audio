@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Trình Hoan (tôi; Sầm Viễn gọi "Hoan", mẹ anh gọi "Hoan Hoan"); Sầm Viễn (nam chính, ngôi ba "anh"); Uông Khải (người yêu cũ, sau gọi "hắn"); Thôi Linh (bạn hóng hớt, "Linh"); Đổng Đại Hải (chủ quán nướng, "anh Đổng"); mẹ anh (không tên). Chưa duyệt |
 | Bối cảnh | Trung Quốc hiện đại: Thâm Quyến (quán nướng Phúc Điền) và Hàng Châu (căn hộ ven hồ); kết ở châu Phi; tiền là tệ; không ghi năm bằng số |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, ~8.000 chữ, ~44 phút. Gộp hai nguồn (~4.070 chữ), thêm vòng camera cầu thang (ch.3), Uông Khải lợi dụng mất trí nhớ (ch.5), cầu nối cưới do tôi đề nghị và cặp vé châu Phi hết hạn (ch.6–7); dời cảnh núi tuyết và tin nhắn người yêu cũ xuống kết; twist lá thư viết tay của chính tôi trong bó hoa |
-| Chia phần TikTok | 3 phần: ch.1, ch.2–3, ch.4–5 (~54% chữ, dừng cuối ch.5); chi tiết outline.md |
+| Chia phần TikTok | 2 phần: ch.1–4 (12:11), ch.5–9 (15:58); trọn truyện (chuẩn 2026-12-03) |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | minimax, speech-2.8-hd, tốc độ 1,2 (chi tiết ở `voice` trong `episode.json`) |
 | Footage: chủ đề, nguồn, tag | tag `sticker-a` (một nguồn, chạy liền), `dim` 0,15, `footageOffset` 0 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | |
@@ -42,3 +42,4 @@
 - 2026-11-24: render lại YouTube và 3 phần TikTok với tag `sticker-a`, `dim` 0,15; sửa lỗi tràn RAM ffmpeg ở nền footage dọc; thời lượng khớp audio, độ sáng đã kiểm.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).
+- 2026-12-04: render lại TikTok theo chuẩn đăng trọn truyện: 2 phần: ch.1–4 (12:11), ch.5–9 (15:58); kèm bìa. Đã xóa bản 3 phần cũ. TikTok chưa đăng.

@@ -49,23 +49,8 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1
-      ]
-    },
-    {
-      "chapters": [
-        2,
-        3
-      ]
-    },
-    {
-      "chapters": [
-        4,
-        5
-      ]
-    }
+    {"chapters": [1, 5]},
+    {"chapters": [6, 9]}
   ],
   "thumbText": "Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: *Ly hôn đi!*",
   "thumbTag": "Trọn bộ",

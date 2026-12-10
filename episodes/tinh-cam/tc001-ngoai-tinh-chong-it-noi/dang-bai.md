@@ -26,20 +26,22 @@ Nếu là Mai Viễn, sau ba tháng im lặng chờ vợ tự quay về, bạn c
 
 ## Caption TikTok
 
-```
-Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+2 phần (2026-12-04): ch.1–5 (14:30), ch.6–9 (12:48). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
+
+Phần 1:
 
 ```
-Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 2/3)
+Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 1/2) | Quýt Nhỏ Audio 0001
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
+Bình luận ghim phần 1: Đêm đó anh ấy ở bãi đỗ xe, vậy sao suốt ba tháng anh im lặng? Phần 2 đã lên, bấm vào kênh xem tiếp nhé!
+
+Phần 2:
+
 ```
-Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 3/3)
+Tôi ngoại tình ba tháng, chồng không hề to tiếng, chỉ nói một câu: Ly hôn đi! (Phần 2/2) | Quýt Nhỏ Audio 0001
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #ngoaitinh #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
+
+Bình luận ghim phần 2: dùng câu hỏi ở mục Câu hỏi ghim bình luận.

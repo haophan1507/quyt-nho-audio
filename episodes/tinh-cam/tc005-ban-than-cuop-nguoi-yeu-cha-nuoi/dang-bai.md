@@ -26,7 +26,7 @@ Nếu là Tô Nhiên, sau bảy năm chịu đựng những lần Uyển Uyển 
 
 ## Caption TikTok
 
-1 video trọn truyện (2026-12-03): ch.1–9 (25:42). Bìa: `out/tiktok-01-cover.png` (cần render lại).
+1 video trọn truyện (2026-12-04): ch.1–9 (25:37). Bìa: `out/tiktok-01-cover.png`.
 
 ```
 Bạn thân cướp người yêu ngày sinh nhật, người đứng sau là cha nuôi của cô ta | Quýt Nhỏ Audio 0002

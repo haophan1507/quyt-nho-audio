@@ -18,7 +18,7 @@
 | Nhân vật: tên → cách gọi cố định | Sư Tình (tôi, "Tình Tình"); Đoan Khải (chồng, "anh"); Sơn Hạ Vi (bạch nguyệt quang, "Hạ Vi"); Khanh Thiến (bạn thân, "Thiến Thiến"); bác Phúc (giúp việc) |
 | Bối cảnh | Hải Thành hiện đại, tiền là tệ |
 | Độ dài: số chương, phút; cách đủ độ dài | 9 chương, 6.731 chữ, ~37 phút; bỏ cảnh thân mật, thêm 2 vòng mới (Hạ Vi hẹn gặp với tin nhắn cũ, chồng đối mặt Hạ Vi trước vợ) |
-| Chia phần TikTok | 3 phần: ch.1–2 (~8,7 phút), ch.3–4 (~8,2 phút), ch.5 (~4,5 phút); ~57% số chữ; dừng ở lúc anh nghe tin nhắn thoại về "anh đẹp trai" |
+| Chia phần TikTok | 1 video trọn truyện: ch.1–9 (23:29); trọn truyện (chuẩn 2026-12-03) |
 | Giọng: dịch vụ, model, giọng, tốc độ (nguồn chính: `voice` trong `episode.json`) | GenMax minimax speech-2.8-hd, voiceId d99082f8-…, tốc độ 1,2 (cùng giọng tc001–tc008) |
 | Footage: chủ đề, nguồn, tag | Vẽ acrylic lên đĩa tròn, tag `painting` (75 phút, ngang); dim 0,15 |
 | Ảnh bìa: chữ (3–4 dòng), ảnh nhân vật (link nguồn), phương án A/B | Chữ theo `thumbText`; ảnh cặp đôi dưới hoa anh đào (ảnh gửi trực tiếp, 2026-11-24) → `public/tc003/thumb-bg.jpg`, thumbFace 52% 46%; chưa có phương án B |
@@ -42,3 +42,4 @@
 - 2026-11-24: build-audio 23:32 (dưới 25 phút một chút); render YouTube, 3 phần TikTok, bìa phần, thumb; đã xem lướt đầu, giữa, cuối, độ sáng ổn.
 - 2026-11-24: đã đăng YouTube; TikTok chưa đăng.
 - 2026-12-01: ảnh nhân vật gốc không còn trên máy; `thumb-bg.jpg`, `cover-bg.jpg` cắt lại từ bìa cũ (neo `thumbFace`, `coverFace` theo ảnh cắt).
+- 2026-12-04: render lại TikTok theo chuẩn đăng trọn truyện: 1 video trọn truyện: ch.1–9 (23:29); kèm bìa; bìa TikTok tạm dùng ảnh thumb-bg.jpg vì máy này thiếu public/tc003/cover-bg.jpg. Đã xóa bản 3 phần cũ. TikTok chưa đăng.

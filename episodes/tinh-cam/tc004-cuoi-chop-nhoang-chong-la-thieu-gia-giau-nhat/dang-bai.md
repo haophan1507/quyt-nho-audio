@@ -26,7 +26,7 @@ Nếu là Diệp Khê, bạn có dám cưới một người lạ ngay trước 
 
 ## Caption TikTok
 
-2 phần (2026-12-03): phần 1 = ch.1–4 (13:03), phần 2 = ch.5–9 (15:38). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png` (cần render lại).
+2 phần (2026-12-04): ch.1–4 (13:00), ch.5–9 (15:35). Bìa: `out/tiktok-01-cover.png`, `out/tiktok-02-cover.png`.
 
 Phần 1:
 

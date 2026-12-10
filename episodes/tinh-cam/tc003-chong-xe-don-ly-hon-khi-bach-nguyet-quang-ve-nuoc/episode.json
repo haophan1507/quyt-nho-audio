@@ -49,24 +49,7 @@
     }
   ],
   "parts": [
-    {
-      "chapters": [
-        1,
-        2
-      ]
-    },
-    {
-      "chapters": [
-        3,
-        4
-      ]
-    },
-    {
-      "chapters": [
-        5,
-        5
-      ]
-    }
+    {"chapters": [1, 9]}
   ],
   "thumbText": "Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: *Cả đời đừng hòng!*",
   "thumbTag": "Trọn bộ",

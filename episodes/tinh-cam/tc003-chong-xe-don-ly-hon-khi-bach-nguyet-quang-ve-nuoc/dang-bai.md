@@ -26,20 +26,11 @@ Nếu là Sư Tình, bạn có tha thứ cho ba điều ước mà Đoan Khải 
 
 ## Caption TikTok
 
-```
-Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! (Phần 1/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+1 video trọn truyện (2026-12-04): ch.1–9 (23:29). Bìa: `out/tiktok-01-cover.png`.
 
 ```
-Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! (Phần 2/3)
+Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! | Quýt Nhỏ Audio 0006
 #truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
 ```
 
-```
-Bạch nguyệt quang về nước, tôi đưa đơn ly hôn, chồng xé nát: Cả đời đừng hòng! (Phần 3/3)
-#truyenaudio #truyenngan #quytnhoaudio #tinhcam #bachnguyetquang #xuhuong
-Nghe trọn truyện trên YouTube: Quýt Nhỏ Audio
-```
+Bình luận ghim: dùng câu hỏi ở mục Câu hỏi ghim bình luận.
