@@ -15,9 +15,11 @@ Lưu theo **kênh**; video chọn lúc cần nạp. Khi nạp: mở kênh, chọ
 | Nội dung (giống tag) | Kênh | Số video | Mẫu để xem kiểu | Đã nạp (BV → tag) | Ghi chú |
 |---|---|---|---|---|---|
 | Sticker tạo cảnh (`scene`, `puzzle`) | [无敌喵喵酱](https://space.bilibili.com/284495295) | 395 | [30 phút](https://www.bilibili.com/video/BV1tm396FEy1) | | 1080p, nhíp; khung sạch |
-| Tô marker (`paint`) | [Dragon-art](https://space.bilibili.com/2134804169) | 125 | [72 phút](https://www.bilibili.com/video/BV1YcAQzsExd), [31 phút](https://www.bilibili.com/video/BV1edQcBsECM) | BV1edQcBsECM → `paint` | 720p–1080p; chữ tên kênh góc trái trên (crop) |
+| Tô marker (`paint`) | [Dragon-art](https://space.bilibili.com/2134804169) | 125 | [72 phút](https://www.bilibili.com/video/BV1YcAQzsExd), [31 phút](https://www.bilibili.com/video/BV1edQcBsECM) | BV1edQcBsECM → `paint`; BV1doXnBJEaH, BV1exXwBZEGw, BV1UdDuBYE35 → `chi-mau` (2026-12-11) | 720p–1080p; chữ tên kênh góc trái trên (crop); BV1HaR4BmE9J (Macau) đã nạp vào `mau` cũ, không nạp lại |
 | Sổ tay, sticker (`craft`) | [恰恰DIY](https://space.bilibili.com/1548909006) | 1853 | [84 phút](https://www.bilibili.com/video/BV1GP411474T) | | 1080p; tên kênh góc trái trên (crop) |
 | Nấu ăn, làm bánh (`cook`, `bento`, `cake`) | [话少的DeeDee](https://space.bilibili.com/259197009) | 187 | [41 phút](https://www.bilibili.com/video/BV1QzUfB6EPM) | | 1080p; phụ đề rời giữa và đáy, biểu tượng ở góc |
+| Tô sách màu bằng marker (`tomau`) | [KKsDaily](https://space.bilibili.com/1463917745) | | [41 phút](https://www.bilibili.com/video/BV174ZTBcESg) | BV174ZTBcESg → `tomau` (2026-12-11) | 4K; tên kênh góc trái trên (crop); 6 phút đầu mở hộp bút tài trợ có phụ đề tiếng Anh; kênh ít video dài |
+| Làm gốm bàn xoay (`gom`) | [煮土ClayStudio](https://space.bilibili.com/12401516) | | [42 phút](https://www.bilibili.com/video/BV18FsS6XE5V) | BV18FsS6XE5V → `gom` (2026-12-11) | Chữ kênh góc trái trên, logo JoePan góc trái dưới (crop); kênh chỉ có một video dài |
 | Vẽ bút acrylic (`paint`) | [画画的饶有趣](https://space.bilibili.com/3493138157013364) | 29 | [27 phút](https://www.bilibili.com/video/BV1uj411U7F1) | | Chữ mã màu ở một số đoạn; kênh ít video |
 
 Chưa thấy nguồn tự làm đạt cho `acrylic`, `anime`, `night`.
@@ -31,7 +33,7 @@ Chỉ dùng loại hút mắt; kênh slime, xà phòng, đất nặn (ăn theo �
 | Xà phòng, đất nặn nhiều màu | [压力太大喝瓶可乐](https://space.bilibili.com/16440704) | 2451 | [52 phút](https://www.bilibili.com/video/BV1b4xm6nEqQ) | | Không dùng: ăn theo âm thanh |
 | Gói hàng, sắp đồ pastel | [kikki的早晨](https://space.bilibili.com/1561660752) | 166 | [28 phút](https://www.bilibili.com/video/BV1Ap4y137rg) | | Ưu tiên 2: phụ đề nhỏ ở đáy, chữ chìm |
 | Giặt thảm | [地毯式清洁](https://space.bilibili.com/1578259892) | 133 | [31 phút](https://www.bilibili.com/video/BV1cE421A7VV) | | 4K; logo góc phải trên; thấy thân và chân; tài khoản chính thức của một kênh nước ngoài |
-| Bi lăn đường gỗ | [白夜千明](https://space.bilibili.com/8592028) | 290 | [50 phút](https://www.bilibili.com/video/BV1tmypBRE38) | | 1440p; chưa rõ tự làm hay đăng lại; video dài trên 90 phút của kênh là hoạt hình |
+| Bi lăn đường gỗ | [白夜千明](https://space.bilibili.com/8592028) | 290 | [50 phút](https://www.bilibili.com/video/BV1tmypBRE38) | BV1tmypBRE38 → `bi` (2026-12-10) | Khung sạch, chỉ thấy tay; ghi tự làm kèm dòng cấm đăng lại; quay trong nhà kiểu Nhật nên chưa chắc là tác giả gốc; video dài trên 90 phút của kênh là hoạt hình |
 | Bóp slime | [梨哩子](https://space.bilibili.com/1262924502) | 243 | [18 phút](https://www.bilibili.com/video/BV1ig6uYbESU) | | Không dùng: ăn theo âm thanh |
 | Đồ chơi, slime, giặt thảm bùn | [超解压纯享](https://space.bilibili.com/603275892) | 4898 | [26 phút](https://www.bilibili.com/video/BV1NpjKzSE5o), [20 phút](https://www.bilibili.com/video/BV1o4V1zBEaS) | | Màu gắt; video đã xem ngắn |
 
@@ -39,8 +41,8 @@ Chỉ dùng loại hút mắt; kênh slime, xà phòng, đất nặn (ăn theo �
 
 | Nội dung (giống tag) | Kênh | Số video | Mẫu để xem kiểu | Đã nạp (BV → tag) | Ghi chú |
 |---|---|---|---|---|---|
-| Xây nhà tí hon | [小小食界](https://space.bilibili.com/442796143) | 891 | [42 phút](https://www.bilibili.com/video/BV1f7Z5BJEWn) | | Phụ đề cứng ở đáy; vài khung có người |
-| Nấu ăn tí hon, Lego stop motion | [与君下厨房](https://space.bilibili.com/409234611) | 1217 | [60 phút](https://www.bilibili.com/video/BV1zQNoeAECH), [52 phút](https://www.bilibili.com/video/BV1CErKBfEXy) | | Logo góc trái dưới |
+| Xây nhà tí hon | [小小食界](https://space.bilibili.com/442796143) | 891 | [42 phút](https://www.bilibili.com/video/BV1f7Z5BJEWn) | | Không dùng (2026-12-10): phụ đề song ngữ gần như mọi cảnh, logo góc phải trên |
+| Nấu ăn tí hon, Lego stop motion | [与君下厨房](https://space.bilibili.com/409234611) | 1217 | [60 phút](https://www.bilibili.com/video/BV1zQNoeAECH), [52 phút](https://www.bilibili.com/video/BV1CErKBfEXy) | | Không dùng (2026-12-11): nhãn tiếng Anh, chèn hoạt hình, nhiều khả năng đăng lại từ YouTube |
 | Pha đồ uống | [任意门WorldView](https://space.bilibili.com/21048260) | 778 | [33 phút](https://www.bilibili.com/video/BV19xtFzkEfM) | | Có 4K; bảng công thức góc phải trên |
 
 ### Đã xem, không dùng
@@ -48,6 +50,7 @@ Chỉ dùng loại hút mắt; kênh slime, xà phòng, đất nặn (ăn theo �
 - [食愈食刻](https://space.bilibili.com/432802493): nấu thịt ngoài rừng; khác kiểu, người phương Tây, nhiều khả năng đăng lại.
 - Bản đăng lại: Margarita绘, 悠玉君, 蓝星百家饭, cắt trái cây thủy tinh, cắt xà phòng xanh.
 - Trùng nguồn YouTube đã có: `Find_Funny` (sticker), `cooking_tree` (bánh).
+- Xem 2026-12-11: [松花江数钱的苹果](https://space.bilibili.com/212368017) (acrylic marker, 39–44 phút: chữ cố định giữa đáy suốt video, bảng màu dán đè, phần lớn khung dọc); 我是舟延 (vẽ lại tranh người khác); 小红帽做蛋糕 (ghép nhiều nguồn, lẫn khung dọc, logo); 周星星看世界 (đồ tí hon, chèn tiêu đề tiếng Anh, nhiều khả năng đăng lại); quán cà phê Hàn, ASMR sổ tay リヒトホリック (đăng lại).
 - Khác: đua bi dựng 3D, 兔薇薇安 (720p), chế biến hải sản, tô màu khung dọc, đính đá (tối, có điện thoại trong khung), 曼食慢语 (quay mặt).
 
 ## YouTube: đã ngừng tải mới

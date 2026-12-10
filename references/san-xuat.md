@@ -125,7 +125,9 @@ yt-dlp -f "bv*[height<=1080]" -S "res,vcodec:h264" -o "raw/craft-01.%(ext)s" "ht
 
 Quan sát 2026-12-01 (không đăng nhập): liệt kê kênh chỉ ra mã BV; tìm bằng `bilisearch` trả lỗi 412, tìm trên trang Bilibili bằng trình duyệt; BV1pvgA6GE3y có bản 1080p.
 
-Tải lỗi thì cập nhật `yt-dlp` rồi thử lại. Vẫn lỗi (đăng nhập, CAPTCHA, chặn tải) thì báo và đổi video khác. `scripts/dl-video.mjs` chỉ dự phòng cho clip ngắn: cắt video dài còn 1–8 phút (thử 2026-11-20).
+Tải lỗi thì cập nhật `yt-dlp` rồi thử lại. Vẫn lỗi (đăng nhập, CAPTCHA, chặn tải) thì báo và đổi video khác.
+
+Quan sát 2026-12-10: `yt-dlp` 2026.12.06 bị Bilibili trả 403 khi tải luồng hình ở mọi độ phân giải, liệt kê kênh trả lỗi 352. Cách tải đang dùng: Claude in Chrome trên trình duyệt đã đăng nhập Bilibili (chưa đăng nhập chỉ có 480p). Mở trang video ở **một tab mới cho mỗi video**, đọc luồng 1080p H.264 (`id` 80, `avc1`) trong `window.__playinfo__.data.dash.video`, tải theo từng khúc 16 MB bằng `fetch` kèm `Range` trong chính trang, ghép thành Blob rồi lưu vào Downloads với tên tag. Chrome chỉ cho mỗi trang tự lưu một file; lưu file thứ hai từ cùng một trang sẽ bị chặn không báo. Tải tối đa 2 video cùng lúc (mỗi Blob giữ 0,3–0,6 GB RAM). Thời lượng và lượng chữ của video xem trước bằng ảnh xem trước của Bilibili (`api.bilibili.com/x/player/videoshot?bvid=`, 100 khung mỗi ảnh), không cần tải video. So dung lượng file với `public/footage/ingested.json` để không nạp lại nguồn đã dùng. `scripts/dl-video.mjs` chỉ dự phòng cho clip ngắn: cắt video dài còn 1–8 phút (thử 2026-11-20).
 
 Quy trình mỗi clip:
 1. Chọn từ danh sách nguồn ở `channel/nguon-footage.md` trước, thiếu mới tìm theo từ khóa ở trên; mở xem lướt vài điểm để chắc cận cảnh tay, không logo giữa khung, không mặt, đúng chủ đề tập. Ghi link, tiêu đề, thời lượng.
