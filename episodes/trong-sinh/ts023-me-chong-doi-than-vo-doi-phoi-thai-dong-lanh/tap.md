@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: ts023, stories/trong-sinh/ts023-me-chong-doi-than-vo-doi-phoi-thai-dong-lanh.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -43,3 +43,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Trọng sinh, chồng quỳ xin 1 quả thận cho mẹ, tôi đáp: Được, sang tên hết đi! → Chồng quỳ xin 1 quả thận cứu mẹ chồng, sống lại tôi đáp: Được, sang tên hết đi (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: văn án ch.1 mới (giữ chữ quỳ, kiệt sức rồi mất, móc cái phôi bị lén đem cho người đàn bà khác); đổi tuyến mang thai hộ thành nhân tình nhận phôi và căn hộ đứng tên cô ta (ch.2, 3, 5, 6, 7, 8); tách tài sản khỏi quả thận: điều kiện là phép thử, thứ ký là thỏa thuận tài sản khi ly hôn (ch.3, 4, 6, 8); bỏ chi tiết y tế (nhiễm trùng, lạc nội mạc tử cung, kháng nguyên); chương 6 đổi tên "Ký hay là ra tòa", cú treo mới; chia TikTok 1 phần
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/ts023.*, chuẩn hóa vào public/ts023/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

@@ -1,7 +1,7 @@
 # ts019: Tôi cứu con của bạn thân trên tàu hỏa, rồi bị vu là ấn gãy xương sườn giết đứa bé, bị ném ra khỏi cửa sổ toa
 
 - **Truyện nguồn**: ts019, stories/trong-sinh/ts019-cuu-con-ban-than-tren-tau-bi-vu-giet.md
-- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa đăng
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok đã lên lịch
 - **Cập nhật**: 2026-11-27
 
 ## Quyết định
@@ -39,3 +39,4 @@
 - 2026-11-27: gen giọng, footage `cake` từ clip 02, ảnh bìa; render xong YouTube (23:06), 3 phần TikTok + bìa, thumb; đã xem lướt khung đầu, giữa, cuối.
 - 2026-11-27: đã đăng YouTube (lên lịch); TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-11: TikTok đã lên lịch (lịch ở sheet quản lý video). Xóa `out/tiktok-*.mp4` khỏi máy.

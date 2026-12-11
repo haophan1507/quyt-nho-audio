@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc034, stories/tinh-cam/tc034-vo-nghien-yeu-doi-so-sach-ba-nam-nha-chong.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -49,3 +49,5 @@
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
 - 2026-12-10: đổi tiêu đề: Kỷ niệm 3 năm cưới, mẹ chồng đòi 28 vạn cho em chồng, tôi đáp: Cho con một đêm → Mẹ chồng đòi 28 vạn cho em chồng, tôi lật sổ: 20 vạn đưa chồng vào túi cô ta (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: văn án ch01 nói thẳng hai mươi vạn đưa chồng chảy vào tài khoản em chồng; sửa số liệu (khoản hai mươi vạn là khoản một ở trang đầu ở ch02, ch04; ba túi thành hai túi ở ch01; khoản bốn vạn lấp lỗ công ty dời sang tháng thứ mười ở ch02; sổ không lấy ra hai lần ở ch04; vốn điều lệ thống nhất hai mươi vạn ở ch03); cú treo cuối ch04 và câu mở tự đứng được đầu ch05; "sale" thành "nhân viên bán hàng" ở ch08; 8.003 chữ; chia TikTok 2 phần (ch1–4, ch5–8). Audio cũ không còn khớp chữ, cần gen lại ch01, ch02, ch03, ch04, ch05, ch08.
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc034.*, chuẩn hóa vào public/tc034/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

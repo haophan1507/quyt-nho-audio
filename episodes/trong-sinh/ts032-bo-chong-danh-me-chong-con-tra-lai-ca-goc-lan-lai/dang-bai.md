@@ -16,7 +16,7 @@ Trọng sinh lúc bố chồng tát mẹ chồng, bắt chồng tôi tập đán
 
 Phó Minh Nguyệt, hai mươi bảy tuổi, sống lại đúng lúc bố chồng tát mẹ chồng rồi bắt Hồ Kiến đánh vợ để thực tập. Kiếp trước, cô chịu đòn chín năm trong căn nhà ấy, mất con, mất bố mẹ, rồi một đêm bỏ chạy ra đường. Kiếp này, cô né cú tát, giấu camera, đưa mẹ chồng đi khám thương tích và chờ xem ông Hải phản ứng ra sao.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

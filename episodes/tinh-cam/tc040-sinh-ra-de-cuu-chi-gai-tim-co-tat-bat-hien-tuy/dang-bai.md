@@ -16,7 +16,7 @@ Bác sĩ báo tôi bệnh tim chỉ còn 3 tháng, mẹ lại đòi tôi hiến 
 
 Trầm Niệm hai mươi lăm tuổi, biên tập viên Hải Thành, ngất giữa văn phòng, bác sĩ báo lỗ thông tim bẩm sinh, không mổ chỉ còn ba tháng. Cùng lúc, chị gái Trầm Vi tái phát bạch cầu, mẹ đòi cô hiến tủy và tát cô giữa sảnh khi cô nói mình bệnh tim. Nằm viện một mình, Niệm nhận phiếu khám năm chín tuổi có chữ ký mẹ, rồi bị chị livestream tố giả bệnh.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

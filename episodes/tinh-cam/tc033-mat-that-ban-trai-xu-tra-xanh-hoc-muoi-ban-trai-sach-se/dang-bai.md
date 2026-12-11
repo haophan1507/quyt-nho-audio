@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam | Quýt Nhỏ Audio XXXX
+Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam | Quýt Nhỏ Audio 0057
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là 
 
 Quản Nhạn, hai mươi hai tuổi, sinh viên năm cuối, sau lưng điều hành kênh kiến thức năm triệu người theo dõi. Đi chơi mật thất với bạn trai Vưu Hạo, cô bị học muội Tuyết Tuyết xô ngã, rồi bị cô ta đăng bài bóng gió khiến mạng chửi cô là kẻ chen ngang. Khi Hạo phát trực tiếp vạch mặt Tuyết Tuyết, cô nhận lời ăn khuya với chính người vừa hại mình.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

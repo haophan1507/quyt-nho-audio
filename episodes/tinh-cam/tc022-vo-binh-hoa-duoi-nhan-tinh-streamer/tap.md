@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc022, stories/tinh-cam/tc022-vo-binh-hoa-duoi-nhan-tinh-streamer.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -44,3 +44,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Chồng ngoại tình nữ streamer, nạp 500 vạn mới được gặp, tôi giật luôn top 1 → Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy anh xuống hạng 2 (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: ch01 câu mở khớp tiêu đề, sửa Dì Trịnh thành Dì Lương; ch07, ch08 bỏ cảnh cố ý trì hoãn cấp cứu, giữ im lặng mơ hồ; chia TikTok 1 phần.
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc022.*, chuẩn hóa vào public/tc022/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

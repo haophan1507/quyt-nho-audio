@@ -134,7 +134,7 @@ Công thức cho mọi tập (chuẩn từ 2026-11-24). Ghi vào `dang-bai.md` t
 
 <Tóm tắt 3–5 câu, tổng ~250–350 ký tự, câu ngắn: bối cảnh, nhân vật, biến cố mở đầu và 1–2 nút thắt; dừng trước cao trào, không tiết lộ kết>
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 
@@ -172,11 +172,24 @@ Caption chỉ có hai dòng trên (2026-12-03); truyện đăng một video thì
 
 ## 5. Lịch
 
-**Lịch YouTube đang áp dụng** (từ 2026-11-30): mỗi ngày 2 tập, **11:30 và 19:30** giờ Việt Nam.
+**Lịch YouTube đang áp dụng** (từ 2026-12-12): mỗi ngày 1 tập, **19:30** giờ Việt Nam. Trước đó (2026-11-30 đến 2026-12-11): 2 tập, 11:30 và 19:30.
 
 Kênh nhỏ cùng thể loại đăng gần mỗi ngày, kênh lớn 2–5 ngày một tập (2026-11-19). TikTok: mỗi ngày một phần. Chọn nhịp giữ được ≥ 12 tuần. Chỉnh khung giờ theo giờ người xem hoạt động nhiều nhất (giờ Việt Nam) trong analytics.
 
 ## 6. Khai báo AI và nội dung hàng loạt (YouTube)
+
+**Các lựa chọn khi tải lên YouTube Studio** (áp dụng từ 2026-12-11):
+
+| Mục trong Studio | Chọn |
+|---|---|
+| Danh sách phát | Danh sách phát theo thể loại của tập (tình cảm hoặc trọng sinh) |
+| Dành cho trẻ em | Không, nội dung không dành cho trẻ em |
+| Sử dụng AI (nội dung được chỉnh sửa hoặc tạo bằng AI) | **Có** (giọng kể tạo bằng AI) |
+| Quảng cáo trả phí (nội dung được trả tiền để quảng cáo) | Không tick |
+| Địa điểm nổi bật | Bỏ tick |
+| Màn hình kết thúc | Mẫu 1 video + 1 danh sách phát + 1 nút đăng ký; danh sách phát cùng thể loại |
+| Chế độ hiển thị | Lên lịch: video để riêng tư tới giờ đăng (mục 5) |
+
 
 - **Phải khai báo** ("AI use" trong Studio) khi cảnh trông thật mà chưa từng xảy ra, làm người thật nói hoặc làm điều họ không làm, sửa cảnh quay sự kiện hoặc địa điểm thật. **Không cần** khi dùng AI viết kịch bản, tiêu đề, bìa, phụ đề, hoặc nhân bản giọng của chính mình để lồng tiếng. Khai báo không làm giảm phạm vi hiển thị hay quyền kiếm tiền.
 - Quy tắc kiếm tiền yêu cầu nội dung không sản xuất hàng loạt, giống nhau, theo khuôn mẫu; người duyệt xem cả tiêu đề, bìa, mô tả. Việc thực tế: mô tả riêng mỗi video, đổi footage và cách mở giữa các tập, kịch bản viết lại bằng lời kể riêng (`van-phong.md`). Giọng AI không bị cấm riêng. Chính sách đổi thường xuyên: kiểm tra lại trước khi đăng tập đầu (support.google.com/youtube/answer/1311392, /14328491).
@@ -186,7 +199,7 @@ Kênh nhỏ cùng thể loại đăng gần mỗi ngày, kênh lớn 2–5 ngày
 - [ ] Tiêu đề dạng `<hook> | Quýt Nhỏ Audio <số>`, xung đột trong ~45 ký tự đầu, khớp chương 1–2.
 - [ ] Bìa qua checklist mục 2, chữ trùng hook tiêu đề (cả bìa YouTube lẫn bìa các phần TikTok), nhãn "Audio Full".
 - [ ] Mô tả riêng cho tập, không kèm mốc chương, 3–5 hashtag cuối.
-- [ ] Mục "AI use" trong Studio đúng với nội dung.
+- [ ] Các lựa chọn trong bảng mục 6: danh sách phát, Sử dụng AI "Có", không tick quảng cáo trả phí, bỏ tick địa điểm nổi bật, màn hình kết thúc 1 video + 1 danh sách phát + 1 đăng ký.
 - [ ] Lịch đăng video TikTok và ghim bình luận dẫn về YouTube.
 
 ## 8. Đo và sửa

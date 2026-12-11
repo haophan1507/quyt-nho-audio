@@ -16,7 +16,7 @@ Sảy thai xong, tôi đứng ngoài cửa nghe chồng nói: Con cô ta tự kh
 
 Ngôn Sơ hai mươi tám tuổi, nhà thiết kế, làm vợ chủ tịch Khưu Trạch ba năm theo hôn ước miệng của hai ông nội. Ngày cô nằm viện, chồng cô ở sân bay ôm Thiều Uyển, còn cô nghe câu anh nói với ông nội rằng con cô tự không giữ được. Cô đặt tờ đơn ly hôn đã ký sẵn lên bàn trà nhà cũ, dọn ra căn hộ bốn mươi lăm mét vuông, còn anh nhất quyết không ký.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi lên sóng nói độc thân | Quýt Nhỏ Audio XXXX
+Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi lên sóng nói độc thân | Quýt Nhỏ Audio 0060
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@
 
 Hồ Thư Ý, ba mươi tuổi, nhà thiết kế nội thất có tiếng, năm năm làm vợ giấu kín của ảnh đế Vạn Trạch Khải. Một đêm sốt cao, cô thấy anh tuyên bố độc thân trên truyền hình, rồi biết mình mang thai bốn tuần và chỉ nhận lại chữ đã xem. Đêm cô mất con và gọi cầu cứu, người bắt máy lại là Đan Ngọc Hy, nữ minh tinh đang được ghép đôi với chồng cô.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

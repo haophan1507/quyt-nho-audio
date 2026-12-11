@@ -1,6 +1,6 @@
 {
   "title": "Chồng bắt tôi không sinh con để nuôi con nhân tình, sống lại tôi vẫn gật đầu",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,45 +8,68 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Chữ ký cuối cùng"
+      "title": "Chữ ký cuối cùng",
+      "startSec": 0
     },
     {
-      "title": "Bàn mổ giả"
+      "title": "Bàn mổ giả",
+      "startSec": 138.34
     },
     {
-      "title": "Hai chiếc chăn nhỏ trong mưa"
+      "title": "Hai chiếc chăn nhỏ trong mưa",
+      "startSec": 301.87
     },
     {
-      "title": "Hai đứa trẻ, hai cái tên"
+      "title": "Hai đứa trẻ, hai cái tên",
+      "startSec": 481.48
     },
     {
-      "title": "Nuôi sói bằng sữa"
+      "title": "Nuôi sói bằng sữa",
+      "startSec": 653.54
     },
     {
-      "title": "Đêm trước tiệc mừng"
+      "title": "Đêm trước tiệc mừng",
+      "startSec": 834.99
     },
     {
-      "title": "Cảm ơn cô đã chăm sóc chồng con tôi"
+      "title": "Cảm ơn cô đã chăm sóc chồng con tôi",
+      "startSec": 1021.91
     },
     {
-      "title": "Hai cái tên giống hệt"
+      "title": "Hai cái tên giống hệt",
+      "startSec": 1218.37
     },
     {
-      "title": "Bảng sao kê chín mươi triệu tệ"
+      "title": "Bảng sao kê chín mươi triệu tệ",
+      "startSec": 1425.88
     }
   ],
   "parts": [
-    {"chapters": [1, 5]},
-    {"chapters": [6, 9]}
+    {
+      "chapters": [
+        1,
+        5
+      ]
+    },
+    {
+      "chapters": [
+        6,
+        9
+      ]
+    }
   ],
   "thumbText": "Chồng bắt tôi không sinh con để *nuôi con nhân tình*, sống lại tôi vẫn gật đầu",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts022/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 8,
+  "audioSrc": "ts022/audio.mp3",
+  "thumbFace": "41% 18%",
+  "thumbZoom": 1.04
 }

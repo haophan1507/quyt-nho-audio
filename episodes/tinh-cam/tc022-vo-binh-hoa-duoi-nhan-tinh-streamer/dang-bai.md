@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy anh xuống hạng 2 | Quýt Nhỏ Audio XXXX
+Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy anh xuống hạng 2 | Quýt Nhỏ Audio 0043
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy 
 
 Tề Diệu An hai mươi sáu tuổi, cựu diễn viên vô danh, làm bình hoa cho Khang Vĩnh Hưng hơn mình mười hai tuổi. Một sợi tóc nâu trên cổ áo dẫn cô tới Hề Tuyết Nhi, nữ streamer mà chồng nạp năm trăm vạn tệ để gặp một lần. Diệu An không ly hôn: cô xin thẻ hai nghìn vạn, mở tài khoản phụ đẩy chồng xuống hạng hai, thuê trai karaoke đóng người tình.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -1,6 +1,6 @@
 {
   "title": "Mẹ chồng đòi 28 vạn cho em chồng, tôi lật sổ: 20 vạn đưa chồng vào túi cô ta",
-  "footageTag": "",
+  "footageTag": "gom",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -18,31 +18,31 @@
     },
     {
       "title": "Cuốn sổ bìa xanh",
-      "startSec": 178.39
+      "startSec": 183.27
     },
     {
       "title": "Công ty không còn tồn tại",
-      "startSec": 359.58
+      "startSec": 366.26
     },
     {
       "title": "Họp họ, tôi chỉ đọc số",
-      "startSec": 543.22
+      "startSec": 550.74
     },
     {
       "title": "Hai mươi vạn đi đâu",
-      "startSec": 745.63
+      "startSec": 759.7
     },
     {
       "title": "Lần quỳ thứ ba",
-      "startSec": 921.97
+      "startSec": 948.97
     },
     {
       "title": "Bữa cơm cuối, bát mì nhà mẹ",
-      "startSec": 1099.4
+      "startSec": 1126.41
     },
     {
       "title": "Chúc họ hạnh phúc",
-      "startSec": 1274.83
+      "startSec": 1301.83
     }
   ],
   "parts": [
@@ -64,5 +64,8 @@
   "thumbFocus": "50% 30%",
   "thumbBg": "tc034/thumb-bg.jpg",
   "introSec": 0,
-  "audioSrc": "tc034/audio.mp3"
+  "audioSrc": "tc034/audio.mp3",
+  "footageOffset": 2,
+  "thumbFace": "48% 25%",
+  "thumbZoom": 1
 }

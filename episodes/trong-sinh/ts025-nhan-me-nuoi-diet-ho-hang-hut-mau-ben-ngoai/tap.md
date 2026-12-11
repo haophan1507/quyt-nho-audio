@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: ts025, stories/trong-sinh/ts025-nhan-me-nuoi-diet-ho-hang-hut-mau-ben-ngoai.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-12-10
 
 ## Quyết định
@@ -44,3 +44,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Trọng sinh trước thi đại học, bà ngoại xúi mẹ nuôi bỏ tôi, tôi quay lại ôm mẹ → Bà ngoại xúi mẹ nuôi bỏ tôi đêm trước thi đại học, sống lại tôi bước vào ôm mẹ (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 khớp tiêu đề (mẹ nuôi xé giấy báo, sống lại đêm trước thi, bước vào ôm mẹ; sửa chữ "bà" dễ hiểu nhầm là bà ngoại), ch.1 tôi ôm chầm lấy mẹ khi bước vào; ch.3 sửa "Mười mấy năm sau" thành "Đến tận lúc chết"; viết lại cú treo cuối ch.2, ch.4, ch.5, ch.6; câu tên kênh giữ ở cuối ch.1 theo van-phong.md; cập nhật outline, mô tả YouTube, sửa twist cũ ở tap.md; chia TikTok 1 phần (ch.1–8, ~25,4 phút).
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/ts025.*, chuẩn hóa vào public/ts025/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

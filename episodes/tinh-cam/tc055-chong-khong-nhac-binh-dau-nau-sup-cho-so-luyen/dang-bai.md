@@ -16,7 +16,7 @@ Chồng hầm súp 2 tiếng cho tình đầu, tối đó tôi tìm luật sư s
 
 Khâu Hiểu Âm hai mươi chín tuổi, từng là kế toán trưởng ở Hải Thành, nghỉ việc ba năm để làm vợ. Chiều ấy về sớm, cô thấy chồng mình hầm súp hai tiếng cho Ông Bích Ngưng, mối tình đầu vừa từ Pháp về, vì dạ dày cô ta yếu. Đêm ấy, cô nhờ luật sư soạn đơn ly hôn với Lạc Thiệu Phàm và mở cuốn sổ cái ghi bảng quyết toán ba năm hôn nhân.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

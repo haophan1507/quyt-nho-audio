@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc027, stories/tinh-cam/tc027-co-dau-bi-ban-ve-lang-tra-thu.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Bị bán về làng giá 1 vạn tệ, chồng chết vì ăn dưa muối, cả làng khen tôi ngoan → Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng khen tôi ngoan (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: làm nhẹ motif mua bán người ch.1–9 (bỏ trói, đánh, máu, chữ bán/mua/buôn người; chỉ giữ một lần "lừa bán" trong lời khai ch.8), bỏ tả nước dãi ở ch.2, sửa twist ch.9 (máy ghi âm gắn dưới mái hiên, sáng hôm sau mới nghe), câu mở ch.6 tự đứng cho phần 2, sửa mô tả YouTube; chia TikTok 2 phần (ch.1–5, ch.6–9)
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc027.*, chuẩn hóa vào public/tc027/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

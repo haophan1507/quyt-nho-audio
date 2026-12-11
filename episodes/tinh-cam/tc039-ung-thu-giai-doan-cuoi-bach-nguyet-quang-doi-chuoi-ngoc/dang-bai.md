@@ -16,7 +16,7 @@ Ung thư giai đoạn cuối, chồng đòi ly hôn, bạch nguyệt quang đòi
 
 Hoàng Nghi ba mươi tuổi, đồng sáng lập hãng trang sức ở Tô Châu, vừa biết mình ung thư dạ dày giai đoạn cuối. Đúng tuần ấy, chồng cô là Vũ Thừa dắt bạch nguyệt quang Đồng Vi về, đặt đơn ly hôn và đòi luôn chuỗi ngọc hơn trăm triệu. Cô chỉ đáp: muốn ly hôn thì chuỗi ngọc phải thuộc về cô, rồi lặng lẽ nhờ luật sư soạn di chúc.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

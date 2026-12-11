@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Mỗi lần bạn thân cướp bạn trai, tôi lại nhận 10 triệu tệ, lần này tôi nhường | Quýt Nhỏ Audio XXXX
+Mỗi lần bạn thân cướp bạn trai, tôi lại nhận 10 triệu tệ, lần này tôi nhường | Quýt Nhỏ Audio 0053
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Mỗi lần bạn thân cướp bạn trai, tôi lại nhận 10 triệu tệ, l
 
 Cung Tuyết Nghi, hai mươi hai tuổi, sinh viên năm cuối ở Tế Nam, có cô bạn thân Thái Mịch chuyên cướp bạn trai của mình. Lần nào bị cướp, tài khoản cô cũng có thêm mười triệu tệ từ một số lạ, kèm lời nhắn cứ sống như bình thường. Ngày lễ tình nhân, bạn trai mới Hạng Dật lái Maserati đến đón, và Mịch lại bắt đầu giở đúng chiêu cũ.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

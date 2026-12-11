@@ -1,6 +1,6 @@
 {
   "title": "Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch nguyệt quang",
-  "footageTag": "",
+  "footageTag": "gom",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,36 +8,45 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Đã nhận"
+      "title": "Đã nhận",
+      "startSec": 0
     },
     {
-      "title": "Lần đầu anh say"
+      "title": "Lần đầu anh say",
+      "startSec": 141.51
     },
     {
-      "title": "Người đến trước tôi"
+      "title": "Người đến trước tôi",
+      "startSec": 290.75
     },
     {
-      "title": "Chứng từ quá hạn"
+      "title": "Chứng từ quá hạn",
+      "startSec": 448.11
     },
     {
-      "title": "Anh bỏ đi một mình"
+      "title": "Anh bỏ đi một mình",
+      "startSec": 598.32
     },
     {
-      "title": "Cái hồ anh hứa ba lần"
+      "title": "Cái hồ anh hứa ba lần",
+      "startSec": 740.09
     },
     {
-      "title": "Việc cần làm với Nghi"
+      "title": "Việc cần làm với Nghi",
+      "startSec": 881.38
     },
     {
-      "title": "Số dư bằng không"
+      "title": "Số dư bằng không",
+      "startSec": 1026.8
     },
     {
-      "title": "Cột ghi chú: giữ hộ"
+      "title": "Cột ghi chú: giữ hộ",
+      "startSec": 1193.85
     }
   ],
   "parts": [
@@ -51,6 +60,10 @@
   "thumbText": "Chồng nói đi công tác không gặp ai, tôi thấy *tin nhắn của bạch nguyệt quang*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc024/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 0,
+  "audioSrc": "tc024/audio.mp3",
+  "thumbFace": "54% 31%",
+  "thumbZoom": 0.86
 }

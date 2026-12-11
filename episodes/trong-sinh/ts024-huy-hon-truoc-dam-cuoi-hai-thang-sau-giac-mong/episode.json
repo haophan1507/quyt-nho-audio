@@ -1,6 +1,6 @@
 {
   "title": "Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi hủy hôn",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,41 +8,58 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Mở mắt hai tháng trước đám cưới"
+      "title": "Mở mắt hai tháng trước đám cưới",
+      "startSec": 0
     },
     {
-      "title": "Cả nhà họ Nhiễm ngồi trên ghế sô pha nhà tôi"
+      "title": "Cả nhà họ Nhiễm ngồi trên ghế sô pha nhà tôi",
+      "startSec": 142.36
     },
     {
-      "title": "Tiệc hai mươi năm Nhiễm thị"
+      "title": "Tiệc hai mươi năm Nhiễm thị",
+      "startSec": 324.35
     },
     {
-      "title": "Đám cưới có màn hình lớn"
+      "title": "Đám cưới có màn hình lớn",
+      "startSec": 509.09
     },
     {
-      "title": "Cú hất tay trước cửa tòa nhà"
+      "title": "Cú hất tay trước cửa tòa nhà",
+      "startSec": 667.42
     },
     {
-      "title": "Khoản vay không về"
+      "title": "Khoản vay không về",
+      "startSec": 833.41
     },
     {
-      "title": "Nhà họ Quản không nuôi chó cắn chủ"
+      "title": "Nhà họ Quản không nuôi chó cắn chủ",
+      "startSec": 1009.08
     },
     {
-      "title": "Người họ Ngô và ly sữa của mẹ"
+      "title": "Người họ Ngô và ly sữa của mẹ",
+      "startSec": 1191.55
     }
   ],
   "parts": [
-    {"chapters": [1, 8]}
+    {
+      "chapters": [
+        1,
+        8
+      ]
+    }
   ],
   "thumbText": "Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi *hủy hôn*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts024/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 10,
+  "audioSrc": "ts024/audio.mp3",
+  "thumbFace": "45% 20%",
+  "thumbZoom": 1.23
 }

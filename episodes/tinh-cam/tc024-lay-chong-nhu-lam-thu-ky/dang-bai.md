@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch nguyệt quang | Quýt Nhỏ Audio XXXX
+Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch nguyệt quang | Quýt Nhỏ Audio 0045
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Chồng nói đi công tác không gặp ai, tôi thấy tin nhắn của bạch
 
 Phong Nghi hai mươi chín tuổi, kế toán, lấy Thẩm Duật, phó tổng trẻ nhất tập đoàn Vạn Thái. Mỗi tháng anh chuyển mười vạn tệ, cô ghi sổ là tiền giữ hộ, còn thời gian thì dành hết cho công việc. Rồi chồng đi Tây An, người yêu cũ sáu năm kết bạn và nhắn vẫn còn yêu, kèm ảnh khoản chuyển tiền cũ; Nghi bay ra gặp cô ta.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

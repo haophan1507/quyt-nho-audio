@@ -16,7 +16,7 @@ Trọng sinh về phiên tòa ly hôn, quan tòa hỏi theo bố hay mẹ, tôi 
 
 Cù Hạnh, mười sáu tuổi, học lớp mười ở Thiên Tân, bố là công nhân cơ khí, mẹ làm ở công ty bảo hiểm. Kiếp trước cô chọn mẹ, nhường phòng cho Hình Sương Sương, bị nhóm Vệ Nguyên Hưng chặn đánh đến khi không qua khỏi. Trở về đúng phiên tòa, cô nói chọn bố, và bố lần đầu nộp bằng chứng mẹ đã chuyển chín vạn tám nghìn tệ cho ông Hình.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

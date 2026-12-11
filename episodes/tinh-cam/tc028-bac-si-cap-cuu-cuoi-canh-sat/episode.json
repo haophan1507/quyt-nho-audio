@@ -1,6 +1,6 @@
 {
   "title": "Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cửa bắt tôi về đồn",
-  "footageTag": "",
+  "footageTag": "tomau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,44 +8,62 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cưới bốn mươi lăm ngày chưa nắm tay"
+      "title": "Cưới bốn mươi lăm ngày chưa nắm tay",
+      "startSec": 0
     },
     {
-      "title": "Váy đỏ và cánh cửa bị đạp"
+      "title": "Váy đỏ và cánh cửa bị đạp",
+      "startSec": 157.2
     },
     {
-      "title": "Phòng thẩm vấn và chiếc áo khoác"
+      "title": "Phòng thẩm vấn và chiếc áo khoác",
+      "startSec": 317.55
     },
     {
-      "title": "Bát mì nát và nụ hôn dang dở"
+      "title": "Bát mì nát và nụ hôn dang dở",
+      "startSec": 457.46
     },
     {
-      "title": "Cháu nuôi xách canh gà"
+      "title": "Cháu nuôi xách canh gà",
+      "startSec": 614.7
     },
     {
-      "title": "Đèn phòng mổ sáng đến sáng"
+      "title": "Đèn phòng mổ sáng đến sáng",
+      "startSec": 760.67
     },
     {
-      "title": "Cứu người trước, bắt người sau"
+      "title": "Cứu người trước, bắt người sau",
+      "startSec": 906.9
     },
     {
-      "title": "Hai ngày nghỉ phép"
+      "title": "Hai ngày nghỉ phép",
+      "startSec": 1054.85
     },
     {
-      "title": "Hai vạch đỏ và dòng tin nhắn mới"
+      "title": "Hai vạch đỏ và dòng tin nhắn mới",
+      "startSec": 1223.9
     }
   ],
   "parts": [
-    {"chapters": [1, 9]}
+    {
+      "chapters": [
+        1,
+        9
+      ]
+    }
   ],
   "thumbText": "Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát *đạp cửa bắt tôi* về đồn",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc028/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 1,
+  "audioSrc": "tc028/audio.mp3",
+  "thumbFace": "50% 29%",
+  "thumbZoom": 0.64
 }

@@ -1,7 +1,7 @@
 # ts018: Ly hôn xong bị nhà chồng bôi nhọ, tôi photo hai trăm bản biên bản của tòa phát cho cả khu
 
 - **Truyện nguồn**: ts018, stories/trong-sinh/ts018-photo-quyet-dinh-ly-hon-phat-ca-khu.md
-- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa đăng
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok đã lên lịch
 - **Cập nhật**: 2026-11-27
 
 ## Quyết định
@@ -39,3 +39,4 @@
 - 2026-11-27: gen giọng, footage `cake` từ clip 07, ảnh bìa; render xong YouTube (30:16), 3 phần TikTok + bìa, thumb; đã xem lướt khung đầu, giữa, cuối.
 - 2026-11-27: đã đăng YouTube (lên lịch); TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (15:32), ch.6–10 (14:45); caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-11: TikTok đã lên lịch (lịch ở sheet quản lý video). Xóa `out/tiktok-*.mp4` khỏi máy.

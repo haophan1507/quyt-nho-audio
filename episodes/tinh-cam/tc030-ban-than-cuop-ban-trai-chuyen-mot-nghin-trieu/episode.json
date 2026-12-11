@@ -1,6 +1,6 @@
 {
   "title": "Mỗi lần bạn thân cướp bạn trai, tôi lại nhận 10 triệu tệ, lần này tôi nhường",
-  "footageTag": "",
+  "footageTag": "gom",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -18,31 +18,31 @@
     },
     {
       "title": "Chiêu cũ của Thái Mịch",
-      "startSec": 184.12
+      "startSec": 186.02
     },
     {
       "title": "Ba lần bị cướp, ba khoản tiền",
-      "startSec": 372.85
+      "startSec": 374.74
     },
     {
       "title": "Quỹ Thanh Tâm của ông nội",
-      "startSec": 548.92
+      "startSec": 524.11
     },
     {
       "title": "Bữa pháp một nghìn tệ",
-      "startSec": 727.52
+      "startSec": 705.27
     },
     {
       "title": "Chín giờ, phòng họp Hạng thị",
-      "startSec": 913.02
+      "startSec": 900.46
     },
     {
       "title": "Điều kiện của Cung tổng",
-      "startSec": 1100.59
+      "startSec": 1089.59
     },
     {
       "title": "Người ở lại khi tôi chẳng có gì",
-      "startSec": 1285.91
+      "startSec": 1279.25
     }
   ],
   "parts": [
@@ -64,5 +64,8 @@
   "thumbFocus": "50% 30%",
   "thumbBg": "tc030/thumb-bg.jpg",
   "introSec": 0,
-  "audioSrc": "tc030/audio.mp3"
+  "audioSrc": "tc030/audio.mp3",
+  "footageOffset": 1,
+  "thumbFace": "50% 37%",
+  "thumbZoom": 0.67
 }

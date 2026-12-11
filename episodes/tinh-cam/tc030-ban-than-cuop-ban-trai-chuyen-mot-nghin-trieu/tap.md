@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc030, stories/tinh-cam/tc030-ban-than-cuop-ban-trai-chuyen-mot-nghin-trieu.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -47,3 +47,5 @@
 - 2026-11-30: gen giọng đủ mọi chương (minimax speech-2.8-hd, speed 1, tempo 1,2), dry-run khớp chữ hiện tại; chưa nghe thử chương 1.
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
 - 2026-12-10: áp dụng review mức Cao: bỏ motif tự tử/tự hại (ch.1, ch.3 Mịch quỳ tự tát thay vì dọa chết, ch.7–8 bỏ dọa nhảy cửa sổ), sửa logic (ch.4 gửi hồ sơ kèm ảnh, ch.6 ông Hạng nhận ra qua ảnh và con dấu Ngân Quang, ch.7 bằng chứng là tin nhắn nói xấu, bạn thân từ năm tám tuổi, ch.4 sớm ba năm), cắt gọn hồi tưởng ch.3, câu mở ch.5 tự đứng cho phần 2; chia TikTok 2 phần (ch.1–4, ch.5–8); out/chapters.txt là mốc cũ, cần build-audio lại sau khi gen giọng
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc030.*, chuẩn hóa vào public/tc030/thumb-bg.jpg (làm mờ chữ Trung trên tòa nhà); đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

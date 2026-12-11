@@ -1,7 +1,7 @@
 # ts017: Hôn phu mất tích ngay trước đám cưới để đón người cũ về nước; trọng sinh, tôi gõ cửa nhà đối thủ: Anh Cung, anh có hứng liên hôn không?
 
 - **Truyện nguồn**: ts017, stories/trong-sinh/ts017-vi-hon-the-mat-tich-truoc-dam-cuoi.md
-- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa đăng
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok đã lên lịch
 - **Cập nhật**: 2026-11-27
 
 ## Quyết định
@@ -39,3 +39,4 @@
 - 2026-11-27: gen giọng, footage `cake` từ clip 04, ảnh bìa; render xong YouTube (33:54), 3 phần TikTok + bìa, thumb; đã xem lướt khung đầu, giữa, cuối.
 - 2026-11-27: đã đăng YouTube (lên lịch); TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–5 (16:56), ch.6–10 (16:59); caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-11: TikTok đã lên lịch (lịch ở sheet quản lý video). Xóa `out/tiktok-*.mp4` khỏi máy.

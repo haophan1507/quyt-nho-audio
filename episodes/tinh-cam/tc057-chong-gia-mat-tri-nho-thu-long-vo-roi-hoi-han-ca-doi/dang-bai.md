@@ -16,7 +16,7 @@ Chồng tỉnh dậy sau tai nạn, hỏi tôi: Cô là ai? Rồi bật cười 
 
 Tạ Khinh Tễ, hai mươi chín tuổi, đã yêu Hàn Quyết mười hai năm và làm vợ anh ba năm. Một tai nạn khiến anh quên sáu năm, chỉ nhớ mối tình đầu Quyền Thục Ca và đòi ly hôn ngay khi xuất viện. Cô đồng ý, chỉ xin ba tháng anh không từ chối điều gì, rồi đêm kỷ niệm nghe được một câu sau cánh cửa nhà hàng.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc033, stories/tinh-cam/tc033-mat-that-ban-trai-xu-tra-xanh-hoc-muoi-ban-trai-sach-se.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -45,3 +45,5 @@
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
 - 2026-12-10: đổi tiêu đề: Trà xanh níu tay áo bạn trai tôi, anh hất ra rồi kéo tôi: Vợ ơi, có trà xanh → Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: văn án ch01 theo tiêu đề mới, bỏ đọc lý lịch; ch05 thêm cú treo báo trước bà Trần; ch06 câu mở tự đứng cho phần 2; làm nhẹ motif: ch04 bỏ ghì miệng, bóp cằm, "người rách nát"; ch08–ch10 "chất cấm" thay "ma túy", bỏ "hít", bỏ "ổ buôn thuốc"; ch10 phó tổng thành người tình đồng mưu, bỏ cảnh đẩy vào phòng; chia TikTok 2 phần (ch.1–5, ch.6–10). Chữ 9.062 thành 9.152. Cần gen lại giọng ch01, ch04, ch05, ch06, ch08, ch09, ch10.
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc033.*, chuẩn hóa vào public/tc033/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

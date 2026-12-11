@@ -16,7 +16,7 @@ Trọng sinh, bạn trai tiến sĩ giới thiệu tiểu sư muội, tôi nói 
 
 Bình Chi Lan, hai mươi bốn tuổi, học viên thạc sĩ, ba năm làm hết dữ liệu và luận văn cho bạn trai tiến sĩ Cam Viễn. Đêm cô chết vì xuất huyết dạ dày, một bạn cùng lab gửi ảnh Cam Viễn ngủ cạnh tiểu sư muội Hoắc Uyển. Sống lại đúng buổi giới thiệu, cô nói chia tay trước cả phòng và gửi nhật ký công việc cho thầy Thịnh.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

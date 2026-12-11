@@ -16,7 +16,7 @@ Vừa sinh mổ, bố chồng xô tôi ngã chết trong bếp; trọng sinh, t�
 
 Vi Nguyệt, hai mươi sáu tuổi, làm dâu nhà họ Lữ đã một năm, sống dưới cái bóng của ông bố chồng quen ra lệnh. Kiếp trước, cô chết trong bếp ngay sau ca sinh mổ vì bị ông xô ngã, còn chồng chỉ nói bố già rồi em đừng chấp. Lần này, cô tỉnh dậy trước ngày mang thai, xin đi khám tiền sản và tự trả tiền mổ nang buồng trứng, dù ông Lữ nổi giận.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

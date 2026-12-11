@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc031, stories/tinh-cam/tc031-hoi-nan-nhan-cua-nhung-nguoi-vo-ban-than-bach-nguyet-quang.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -48,3 +48,5 @@
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
 - 2026-12-10: đổi tiêu đề: Chồng giả nghèo nhắn tăng ca, bạch nguyệt quang của anh cũng là của 3 bạn thân → Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: ch01 viết lại văn án (tăng ca lần ba, thuê thám tử, lịch hẹn cả ba bạn thân), dời câu lý lịch, thêm câu treo cuối; ch04 thêm cú treo cuối phần 1; ch05 thêm câu mở tự đứng cho phần 2; chia TikTok 2 phần (ch.1–4, ch.5–8; 8145 chữ ≈ 28.1 phút ở 290 chữ/phút)
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc031.*, chuẩn hóa vào public/tc031/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

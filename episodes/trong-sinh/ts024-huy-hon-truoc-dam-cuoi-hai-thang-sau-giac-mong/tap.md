@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: ts024, stories/trong-sinh/ts024-huy-hon-truoc-dam-cuoi-hai-thang-sau-giac-mong.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -43,3 +43,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Trọng sinh 2 tháng trước cưới, hôn phu từng đầu độc tôi, lần này tôi hủy hôn → Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi hủy hôn (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 nghiêng về chồng phản bội vì nhân tình, bỏ "thuốc ngủ" khỏi câu đầu; ch.5 bỏ vệt máu, đổi tên chương thành "Cú hất tay trước cửa tòa nhà"; ch.8 Như không chết, bám được tay vịn, đứa bé không sao, bà Nhiễm bị khởi tố tội cố ý gây thương tích; cập nhật outline, mô tả YouTube; chia TikTok 1 phần (7.396 chữ, ~25,5 phút)
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/ts024.*, chuẩn hóa vào public/ts024/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

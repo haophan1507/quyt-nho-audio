@@ -16,7 +16,7 @@ Mẹ bạn gái anh họ đòi 880 nghìn tệ sính lễ, tôi nhìn tay mình:
 
 Quý Vân Chi, hai mươi hai tuổi, ở nhà anh họ Tôn Viễn từ nhỏ như em ruột. Kiếp trước, anh Viễn vay đủ tiền sính lễ cho Bì Thanh Nguyệt, bác trai chậm mổ mà mất, còn cô bị Cát Lân đẩy xuống hồ. Sống lại đúng buổi chiều bà Bì Bích Trâm đòi tám trăm tám mươi nghìn tệ, cô xin anh một tuần và gài máy ghi âm vào áo bà.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

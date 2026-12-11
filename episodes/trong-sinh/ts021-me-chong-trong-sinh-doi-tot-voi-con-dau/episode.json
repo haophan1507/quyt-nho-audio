@@ -1,6 +1,6 @@
 {
   "title": "Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi",
-  "footageTag": "",
+  "footageTag": "bi",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,41 +8,58 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Mở mắt ngày cưới của con trai"
+      "title": "Mở mắt ngày cưới của con trai",
+      "startSec": 0
     },
     {
-      "title": "Phòng thay đồ của cô dâu"
+      "title": "Phòng thay đồ của cô dâu",
+      "startSec": 135.72
     },
     {
-      "title": "Năm nghìn tệ và hóa đơn đã trả"
+      "title": "Năm nghìn tệ và hóa đơn đã trả",
+      "startSec": 303.45
     },
     {
-      "title": "Cháu đích tôn"
+      "title": "Cháu đích tôn",
+      "startSec": 452.15
     },
     {
-      "title": "Chiếc vòng vàng"
+      "title": "Chiếc vòng vàng",
+      "startSec": 615.56
     },
     {
-      "title": "Chiêu giả ốm"
+      "title": "Chiêu giả ốm",
+      "startSec": 818.95
     },
     {
-      "title": "Tháng ở cữ"
+      "title": "Tháng ở cữ",
+      "startSec": 1027.61
     },
     {
-      "title": "Lần này nhắm mắt thanh thản"
+      "title": "Lần này nhắm mắt thanh thản",
+      "startSec": 1206.32
     }
   ],
   "parts": [
-    {"chapters": [1, 8]}
+    {
+      "chapters": [
+        1,
+        8
+      ]
+    }
   ],
   "thumbText": "Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, *cúi đầu xin lỗi*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts021/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 2,
+  "audioSrc": "ts021/audio.mp3",
+  "thumbFace": "27% 23%",
+  "thumbZoom": 1
 }

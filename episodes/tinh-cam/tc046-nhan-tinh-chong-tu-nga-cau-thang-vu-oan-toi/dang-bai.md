@@ -16,7 +16,7 @@ Tiểu tam tự ngã cầu thang, chồng mắng tôi độc ác, tôi cười: 
 
 Nhiếp Cẩm Vi, nhà thiết kế trang sức, đồng sáng lập Lam Triện với chồng Chiêm Gia Huy, sống lại một năm trước ngày chết vì khối u. Kiếp trước cô ra đi tay trắng, bị hai người chặn đường xin việc rồi chết trong phòng trọ. Ngày Tương Yên tự ngã xuống cầu thang rồi vu cho cô, Gia Huy xô cô vào bàn bế người tình đi, còn cô giữ video bốn phút.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

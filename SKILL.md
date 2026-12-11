@@ -65,6 +65,7 @@ node scripts/build-audio.mjs tc005                    # 7: ghép chương, ghi m
 node scripts/prep-thumb.mjs tc005 raw/anh.jpg [--name=thumb-bg-2]   # 7: ảnh nhân vật cho bìa -> public/tc005/
 npx remotion studio src/index.ts                     # 7: xem trước
 node scripts/render-episode.mjs tc005 [--only=youtube|tiktok|clips|cover|thumb] [--parts=1,3] [--engine=ffmpeg|remotion] [--out=dir]   # youtube ngang, tiktok dọc + bìa phần (clips: không bìa), thumb; mặc định ffmpeg (~5 lần thời gian thực), remotion khi bật phụ đề
+node scripts/upload-links.mjs [tc005 ...]              # sau render: hardlink vào upload/youtube, upload/tiktok với tên "<mã> - Phần n-N - <tên truyện>"
 node scripts/status.mjs [tc005]                       # bước hiện tại của tập + kiểm tra audio/tiêu đề/bìa (không tham số: mọi tập)
 node scripts/stories.mjs [--todo|--doing|--done] [--genre=tc]   # kho truyện: chưa/đang/đã làm, tính từ file thật
 node scripts/make-petals.mjs                         # tạo lại lớp cánh hoa rơi (public/brand/petals-*.webm), chỉ khi đổi hiệu ứng

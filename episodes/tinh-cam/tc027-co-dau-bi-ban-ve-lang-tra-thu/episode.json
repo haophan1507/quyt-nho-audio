@@ -1,6 +1,6 @@
 {
   "title": "Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng khen tôi ngoan",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,36 +8,45 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Đám tang nhà họ Cam"
+      "title": "Đám tang nhà họ Cam",
+      "startSec": 0
     },
     {
-      "title": "Người tôi nuôi cơm hai năm"
+      "title": "Người tôi nuôi cơm hai năm",
+      "startSec": 137.24
     },
     {
-      "title": "Hũ dưa muối hỏng"
+      "title": "Hũ dưa muối hỏng",
+      "startSec": 296.33
     },
     {
-      "title": "Chiếc khăn tay ngoài giếng"
+      "title": "Chiếc khăn tay ngoài giếng",
+      "startSec": 453.19
     },
     {
-      "title": "Cái đê khâu dưới gầm giường"
+      "title": "Cái đê khâu dưới gầm giường",
+      "startSec": 608.37
     },
     {
-      "title": "Mười mấy mẫu ruộng"
+      "title": "Mười mấy mẫu ruộng",
+      "startSec": 766.07
     },
     {
-      "title": "Chiếc điện thoại ở bệnh viện huyện"
+      "title": "Chiếc điện thoại ở bệnh viện huyện",
+      "startSec": 947.13
     },
     {
-      "title": "Anh biết tôi từ tháng thứ ba"
+      "title": "Anh biết tôi từ tháng thứ ba",
+      "startSec": 1084.65
     },
     {
-      "title": "Máy ghi âm trên bàn"
+      "title": "Máy ghi âm trên bàn",
+      "startSec": 1263.58
     }
   ],
   "parts": [
@@ -57,6 +66,10 @@
   "thumbText": "Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng *khen tôi ngoan*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc027/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 3,
+  "audioSrc": "tc027/audio.mp3",
+  "thumbFace": "54% 28%",
+  "thumbZoom": 0.88
 }

@@ -1,6 +1,6 @@
 {
   "title": "Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ sẵn cùng 11 anh yêu của cô ta",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,39 +8,49 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cô bạn xin link chiếc váy"
+      "title": "Cô bạn xin link chiếc váy",
+      "startSec": 0
     },
     {
-      "title": "Vị khách dưới mưa"
+      "title": "Vị khách dưới mưa",
+      "startSec": 149.64
     },
     {
-      "title": "Cuộc điện thoại nửa đêm"
+      "title": "Cuộc điện thoại nửa đêm",
+      "startSec": 346.52
     },
     {
-      "title": "Chai rượu hai vạn sáu"
+      "title": "Chai rượu hai vạn sáu",
+      "startSec": 508.66
     },
     {
-      "title": "Chiếc túi hơn hai mươi vạn"
+      "title": "Chiếc túi hơn hai mươi vạn",
+      "startSec": 686.97
     },
     {
-      "title": "Em gái hụt trong tiệc sinh nhật"
+      "title": "Em gái hụt trong tiệc sinh nhật",
+      "startSec": 866.84
     },
     {
-      "title": "Cô con gái thất lạc"
+      "title": "Cô con gái thất lạc",
+      "startSec": 1049.43
     },
     {
-      "title": "Tin đồn và chiếc camera"
+      "title": "Tin đồn và chiếc camera",
+      "startSec": 1235.43
     },
     {
-      "title": "Phòng một nghìn hai trăm lẻ tám"
+      "title": "Phòng một nghìn hai trăm lẻ tám",
+      "startSec": 1406.99
     },
     {
-      "title": "Con dao và hai tháng"
+      "title": "Con dao và hai tháng",
+      "startSec": 1556.75
     }
   ],
   "parts": [
@@ -60,6 +70,10 @@
   "thumbText": "Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ sẵn cùng *11 anh yêu của cô ta*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc023/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 1,
+  "audioSrc": "tc023/audio.mp3",
+  "thumbFace": "52% 34%",
+  "thumbZoom": 0.6
 }

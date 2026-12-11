@@ -16,7 +16,7 @@ Trọng sinh, bố mẹ đòi suất tuyển thẳng của tôi cho chị, tôi 
 
 Tần Nhiên, mười bảy tuổi, sống lại đúng lúc bố mẹ đòi cô nhường suất tuyển thẳng cho chị gái Tần Dao. Kiếp trước, cô mất một năm học, mất dự án nghiên cứu đầu tiên, mất cả người mình yêu. Kiếp này, cô nhận hai nghìn tệ, tự ôn thi đỗ cùng trường, vào nhóm giáo sư Lưu và ghi lại từng con số trước khi chị xin vào.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

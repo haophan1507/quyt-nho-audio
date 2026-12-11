@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng cũ 2 năm quỵt tiền nuôi con, tôi kiện, anh ta gào: Cô bị thần kinh à? | Quýt Nhỏ Audio XXXX
+Chồng cũ 2 năm quỵt tiền nuôi con, tôi kiện, anh ta gào: Cô bị thần kinh à? | Quýt Nhỏ Audio 0048
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Chồng cũ 2 năm quỵt tiền nuôi con, tôi kiện, anh ta gào: Cô bị t
 
 Nhan Tịnh ba mươi bốn tuổi, quản lý đơn hàng ở xưởng in bao bì rượu Thanh Đảo, đã ly hôn Lôi Cẩn hai năm. Một chiều thứ bảy, trong bữa tiệc, gã đồng nghiệp say của anh ta ép Mãn Mãn chưa đầy bốn tuổi uống rượu, còn anh ta đứng im để người ta chửi cô thần kinh. Cô nộp đơn đòi bảy vạn hai nghìn tệ tiền nuôi con, rồi mẹ ruột xách túi đồ chơi đến thuyết khách.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc028, stories/tinh-cam/tc028-bac-si-cap-cuu-cuoi-canh-sat.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -44,3 +44,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Cưới chớp nhoáng 45 ngày chưa nắm tay, đêm tân hôn chồng cảnh sát đi bắt người → Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cửa bắt tôi về đồn (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 (hai câu tin nhắn, chồng đạp cửa bắt tôi về đồn khớp tiêu đề mới, chốt bằng cảnh cháu nuôi kề kéo mổ vào cổ và chồng xông vào); chia TikTok 1 phần (ch.1–9, ~25 phút, theo chuẩn 2026-12-03).
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc028.*, chuẩn hóa vào public/tc028/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

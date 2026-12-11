@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: ts015, stories/trong-sinh/ts015-bo-me-thuong-gia-de-con-gai-lam-ban-dap.md
-- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa đăng
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok đã lên lịch
 - **Cập nhật**: 2026-11-25
 
 ## Quyết định
@@ -45,3 +45,4 @@
 - 2026-11-26: render xong bản ngang (21:49) và 3 phần TikTok; đã xem khung đầu, giữa, cuối; chưa nghe thử, chưa đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 1 video trọn truyện; caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-11: TikTok đã lên lịch (lịch ở sheet quản lý video). Xóa `out/tiktok-*.mp4` khỏi máy.

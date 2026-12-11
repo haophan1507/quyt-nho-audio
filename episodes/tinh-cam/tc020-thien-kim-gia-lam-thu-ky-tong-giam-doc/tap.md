@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc020, stories/tinh-cam/tc020-thien-kim-gia-lam-thu-ky-tong-giam-doc.md
-- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa đăng
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok đã lên lịch
 - **Cập nhật**: 2026-11-26
 
 ## Quyết định
@@ -45,3 +45,4 @@
 - 2026-11-24: render xong YouTube, 3 phần TikTok, bìa phần và thumb; đã xem khung đầu, cuối; chờ đăng.
 - 2026-11-26: đã đăng YouTube; TikTok chưa đăng. Xóa `out/youtube.mp4` khỏi máy (đã chuyển vào Thùng rác).
 - 2026-12-03: TikTok đổi sang đăng trọn truyện: 2 phần: ch.1–4 (12:36), ch.5–8 (14:46); caption mới trong dang-bai.md; video TikTok chưa render lại.
+- 2026-12-11: TikTok đã lên lịch (lịch ở sheet quản lý video). Xóa `out/tiktok-*.mp4` khỏi máy.

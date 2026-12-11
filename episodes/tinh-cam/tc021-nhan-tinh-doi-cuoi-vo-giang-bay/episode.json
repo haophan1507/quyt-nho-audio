@@ -1,6 +1,6 @@
 {
   "title": "Tiểu tam bụng bầu đòi cưới, chồng hét ly hôn, tôi lén nhắn: Sắp thu lưới rồi",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,36 +8,45 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cú tát buổi sáng"
+      "title": "Cú tát buổi sáng",
+      "startSec": 0
     },
     {
-      "title": "Chiếc ví cưới và vết son trong xe"
+      "title": "Chiếc ví cưới và vết son trong xe",
+      "startSec": 172.48
     },
     {
-      "title": "Tiệc rượu nhà bà Tưởng"
+      "title": "Tiệc rượu nhà bà Tưởng",
+      "startSec": 320.82
     },
     {
-      "title": "Ông bố cựu quân nhân"
+      "title": "Ông bố cựu quân nhân",
+      "startSec": 481.8
     },
     {
-      "title": "Tờ giấy trong két sắt"
+      "title": "Tờ giấy trong két sắt",
+      "startSec": 652.72
     },
     {
-      "title": "Lời thề trong phòng khách"
+      "title": "Lời thề trong phòng khách",
+      "startSec": 793.33
     },
     {
-      "title": "Phiên tòa không có hồi sau"
+      "title": "Phiên tòa không có hồi sau",
+      "startSec": 927.15
     },
     {
-      "title": "Chiếc phong bì của Kiệt"
+      "title": "Chiếc phong bì của Kiệt",
+      "startSec": 1083.79
     },
     {
-      "title": "Góc nhìn của Liêu Chấn"
+      "title": "Góc nhìn của Liêu Chấn",
+      "startSec": 1223.21
     }
   ],
   "parts": [
@@ -51,6 +60,10 @@
   "thumbText": "Tiểu tam bụng bầu đòi cưới, chồng hét ly hôn, tôi lén nhắn: *Sắp thu lưới rồi*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc021/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 0,
+  "audioSrc": "tc021/audio.mp3",
+  "thumbFace": "53% 31%",
+  "thumbZoom": 0.61
 }

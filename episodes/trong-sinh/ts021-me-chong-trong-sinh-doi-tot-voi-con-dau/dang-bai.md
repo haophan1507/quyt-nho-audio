@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi | Quýt Nhỏ Audio XXXX
+Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi | Quýt Nhỏ Audio 0042
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại
 
 Kiếp trước, Tần Diệu Bích nghe lời chị gái, đòi con dâu đưa tiền sính lễ ra trả tiền tiệc ngay trong ngày cưới, bị con dâu mỉa trước mặt cả họ, rồi chết một mình trong bệnh viện huyện, con trai không vào thăm lần nào. Mở mắt ra, bà trở về đúng sáng hôm cưới, lúc con dâu Vi Hoài Vân đang đòi hủy hôn. Lần này bà gạt lời chị gái Tần Chi Loan, quát con gái Minh Uyên, xin lỗi cô dâu, và học lại từ đầu cách làm một người mẹ chồng tử tế: từ phong bao dâng trà, chiếc vòng vàng con dâu tặng, chiêu giả ốm chị gái bày, đến tháng ở cữ của con dâu.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc026, stories/tinh-cam/tc026-kien-chong-cu-tien-nuoi-con.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -44,3 +44,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Chồng cũ 2 năm không đưa tiền nuôi con, còn chửi tôi thần kinh: Hẹn anh ở tòa → Chồng cũ 2 năm quỵt tiền nuôi con, tôi kiện, anh ta gào: Cô bị thần kinh à? (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: làm nhẹ motif trẻ em ch.1–2 (gã say ép bé uống rượu thay vì nắm tay, bỏ câu ngầm ý xâm hại, bỏ cảnh đặt em bé trăm ngày vào tay người say, thay bằng tôi nắm cổ tay dí ly rượu vào miệng Bùi Tráng; câu mở ch.2 mới), sửa logic và lỗi chữ (ch.4 tiệc trăm ngày; ch.6 bạn gái bác sĩ thay vì cưới vợ, bỏ chi tiết ném đũa, nhanh nhẹn, tóc tai, bỏ câu phá lời kể; ch.7 sao kê luật sư xin tòa trích lục; ch.8 lời dẫn lặp, khoản tự chuyển thêm ngoài tiền trích lương), sửa mô tả YouTube; chia TikTok 1 phần (ch.1–8, ~25 phút)
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc026.*, chuẩn hóa vào public/tc026/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

@@ -1,6 +1,6 @@
 {
   "title": "Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -18,31 +18,31 @@
     },
     {
       "title": "Liên minh nạn nhân",
-      "startSec": 188.4
+      "startSec": 201.85
     },
     {
       "title": "Quán rượu có cậu trai ấm áp",
-      "startSec": 369.23
+      "startSec": 382.67
     },
     {
       "title": "Lịch trình của một bạch nguyệt quang",
-      "startSec": 556.19
+      "startSec": 569.63
     },
     {
       "title": "Bốn người đàn ông, một cô gái bị thương",
-      "startSec": 733.33
+      "startSec": 750.96
     },
     {
       "title": "Đơn ly hôn và cả nhà tôi",
-      "startSec": 918.7
+      "startSec": 945.76
     },
     {
       "title": "Tấm ảnh của chồng cũ",
-      "startSec": 1109.34
+      "startSec": 1136.4
     },
     {
       "title": "Rèm kéo, ly nâng",
-      "startSec": 1288.79
+      "startSec": 1315.85
     }
   ],
   "parts": [
@@ -64,5 +64,8 @@
   "thumbFocus": "50% 30%",
   "thumbBg": "tc031/thumb-bg.jpg",
   "introSec": 0,
-  "audioSrc": "tc031/audio.mp3"
+  "audioSrc": "tc031/audio.mp3",
+  "footageOffset": 5,
+  "thumbFace": "49% 30%",
+  "thumbZoom": 0.83
 }

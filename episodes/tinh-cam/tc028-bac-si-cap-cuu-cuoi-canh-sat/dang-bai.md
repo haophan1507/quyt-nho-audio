@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cửa bắt tôi về đồn | Quýt Nhỏ Audio XXXX
+Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cửa bắt tôi về đồn | Quýt Nhỏ Audio 0051
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Cưới chớp nhoáng 45 ngày chưa nắm tay, chồng cảnh sát đạp cử
 
 Hoắc Niệm An hai mươi tám tuổi, bác sĩ khoa cấp cứu bệnh viện số Một Hải Thành, cưới đội trưởng hình sự Kiển Trì sau ba buổi gặp. Bốn mươi lăm ngày sau, hai người vẫn chưa nắm tay, mỗi ngày chỉ trao nhau hai câu: đi cứu người và đi bắt người. Một tối thứ bảy, cô mặc váy đỏ đi sinh nhật bạn thân, và người đạp cửa bắt cô về đồn lại chính là chồng.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc021, stories/tinh-cam/tc021-nhan-tinh-doi-cuoi-vo-giang-bay.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Tiểu tam có bầu đến nhà đòi cưới, tôi tát cô ta rồi nhắn tin: Sắp thu lưới rồi → Tiểu tam bụng bầu đòi cưới, chồng hét ly hôn, tôi lén nhắn: Sắp thu lưới rồi (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: ch01 văn án có cảnh chồng hét ly hôn; ch05, ch09 sửa logic Chấn biết mình vô sinh mà vẫn tin có con; chia TikTok 1 phần.
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc021.*, chuẩn hóa vào public/tc021/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

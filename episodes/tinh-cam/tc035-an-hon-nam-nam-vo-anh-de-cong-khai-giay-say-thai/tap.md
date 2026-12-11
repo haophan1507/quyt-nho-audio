@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc035, stories/tinh-cam/tc035-an-hon-nam-nam-vo-anh-de-cong-khai-giay-say-thai.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Ẩn hôn 5 năm, tôi sốt 39 độ 8, chồng ảnh đế lên sóng nói: Tôi đang độc thân → Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi lên sóng nói độc thân (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 theo tiêu đề mới (có thai, đã xem, độc thân) và đổi ba tờ giấy thành giấy kết hôn, phiếu báo có thai, bệnh án ngày mất con (ch.1, ch.5); làm nhẹ motif mất con, bỏ tả máu và chữ "sảy thai" (ch.2, 3, 4, 5, 6, 8, 9; câu trong bản ghi âm đổi thành "Mất con thì liên quan gì đến Trạch Khải?"); sửa logic: bản ghi âm chưa nộp ở lần kiện đầu (ch.6), lời thoại "anh không biết em có thai" (ch.8), "nửa tháng trước tôi mất con" (ch.5); thêm câu treo cuối ch.5 và câu mở tự đứng được ở ch.6; 8.186 chữ (wc -w); chia TikTok 2 phần: ch.1–5, ch.6–9
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc035.*, chuẩn hóa vào public/tc035/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

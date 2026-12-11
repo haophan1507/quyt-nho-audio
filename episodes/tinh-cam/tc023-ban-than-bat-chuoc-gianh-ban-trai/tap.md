@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc023, stories/tinh-cam/tc023-ban-than-bat-chuoc-gianh-ban-trai.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Bạn thân mặc váy 12 vạn của tôi, gọi mẹ tôi là mẹ, tôi gạt tay: Mẹ chỉ của tôi → Bạn thân dắt bạn trai tôi vào khách sạn, tôi chờ sẵn cùng 11 anh yêu của cô ta (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: ch01 văn án mở bằng cảnh khách sạn; ch06 câu mở tự đứng được cho phần 2; chia TikTok 2 phần (ch.1–5, ch.6–10).
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc023.*, chuẩn hóa vào public/tc023/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

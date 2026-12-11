@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc025, stories/tinh-cam/tc025-chong-hoan-hao-nhu-nguoi-gia.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -44,3 +44,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Chồng hoàn hảo như người giả, cưới 2 năm chưa ghen lần nào, tôi làm thí nghiệm → Chồng hoàn hảo 2 năm, tôi đòi ly hôn, anh bóp tay tôi: Nghĩ cũng đừng nghĩ (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: ch01 câu mở khớp tiêu đề; ch03, ch04 bỏ cảnh hôn cưỡng ép, thay bằng ôm ghì; chia TikTok 1 phần.
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc025.*, chuẩn hóa vào public/tc025/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

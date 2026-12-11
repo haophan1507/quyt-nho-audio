@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng khen tôi ngoan | Quýt Nhỏ Audio XXXX
+Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng khen tôi ngoan | Quýt Nhỏ Audio 0049
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Bạn trai lừa tôi về núi làm dâu, chồng chết vì dưa muối, làng
 
 Lữ Du hai mươi hai tuổi, sinh viên năm cuối an toàn thực phẩm, bị chính bạn trai, đàn anh Biện Thanh, lừa về thôn Cam Gia Truân làm dâu. Cô thành vợ của Đại Bảo, người đàn ông ba mươi tuổi có trí khôn như đứa trẻ lên năm, và bị giữ chân suốt một năm. Khi hũ dưa muối hỏng vì mưa dài, cô nói ba lần mà không ai nghe, rồi một bác sĩ trạm xá gọi đúng họ của cô.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

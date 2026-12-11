@@ -1,6 +1,6 @@
 {
   "title": "Tôi cứu con của bạn thân trên tàu hỏa, rồi bị vu là ấn gãy xương sườn giết đứa bé, bị ném ra khỏi cửa sổ toa",
-  "footageTag": "mau",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -61,7 +61,7 @@
   "thumbFocus": "50% 30%",
   "thumbBg": "ts019/thumb-bg.jpg",
   "introSec": 3.99,
-  "footageOffset": 8,
+  "footageOffset": 9,
   "thumbFace": "41% 39%",
   "thumbZoom": 0.66,
   "coverZoom": 0.76,

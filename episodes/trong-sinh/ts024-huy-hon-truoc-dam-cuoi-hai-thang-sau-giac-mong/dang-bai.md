@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi hủy hôn | Quýt Nhỏ Audio XXXX
+Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước cưới, tôi hủy hôn | Quýt Nhỏ Audio 0054
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Chồng vì cô gái khác mà hại chết tôi, sống lại 2 tháng trước
 
 Quản Thiên Tầm, hai mươi sáu tuổi, kỹ sư Quản thị ở Hải Thành, sống lại hai tháng trước đám cưới với Nhiễm Thế Hoành, thanh mai mười sáu năm. Kiếp trước hắn cưới cô vì tiền nhưng trong lòng chỉ có cô gái từng cứu mình, rồi trút hết oán hận lên vợ, hại cả nhà cô và nuốt trọn Quản thị. Kiếp này cô rút vốn khỏi Nhiễm thị, tuyên bố hủy hôn ngay giữa tiệc kỷ niệm hai mươi năm, để hắn và nhân tình tự trả giá.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

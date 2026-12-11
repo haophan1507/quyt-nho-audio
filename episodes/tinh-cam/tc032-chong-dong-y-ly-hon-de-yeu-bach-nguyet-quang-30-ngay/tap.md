@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc032, stories/tinh-cam/tc032-chong-dong-y-ly-hon-de-yeu-bach-nguyet-quang-30-ngay.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -45,3 +45,5 @@
 - 2026-11-30: đã nghe thử chương 1, duyệt giọng.
 - 2026-12-10: đổi tiêu đề: Bạch nguyệt quang hỏi: Ly hôn rồi yêu em nhé? Chồng tôi đồng ý không do dự → Bạch nguyệt quang xin mượn chồng tôi, tối đó anh gật đầu ly hôn trước 20 người (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: ch01 viết lại văn án (tin nhắn xin mượn chồng, hai mươi người), sửa đoạn cuối cho khỏi lặp, Mộng Điệp xưng em; ch06 thêm cú treo cuối phần 1; ch07 thêm câu mở tự đứng cho phần 2; chia TikTok 2 phần (ch.1–6, ch.7–11; 9963 chữ ≈ 34.4 phút ở 290 chữ/phút)
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc032.*, chuẩn hóa vào public/tc032/thumb-bg.jpg (làm mờ biển tên quán góc phải); đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

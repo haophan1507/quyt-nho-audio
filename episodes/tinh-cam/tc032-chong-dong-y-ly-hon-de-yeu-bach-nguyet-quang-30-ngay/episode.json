@@ -1,6 +1,6 @@
 {
   "title": "Bạch nguyệt quang xin mượn chồng tôi, tối đó anh gật đầu ly hôn trước 20 người",
-  "footageTag": "",
+  "footageTag": "bi",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -18,43 +18,43 @@
     },
     {
       "title": "Chị cho em mượn chồng chị nhé",
-      "startSec": 148.87
+      "startSec": 151.89
     },
     {
       "title": "Phụ nữ ly hôn là mất giá",
-      "startSec": 302.98
+      "startSec": 306
     },
     {
       "title": "Ba mươi ngày diễn vai vợ si tình",
-      "startSec": 464.19
+      "startSec": 467.21
     },
     {
       "title": "Người đàn ông trong bếp",
-      "startSec": 616.45
+      "startSec": 619.47
     },
     {
       "title": "Trốn trong tủ quần áo",
-      "startSec": 755.7
+      "startSec": 758.71
     },
     {
       "title": "Món hàng cũ anh ta xin mua lại",
-      "startSec": 922.33
+      "startSec": 930.65
     },
     {
       "title": "Nhặt đồ phế thải",
-      "startSec": 1118.75
+      "startSec": 1139.03
     },
     {
       "title": "Đi nhầm phòng tiệc",
-      "startSec": 1293.42
+      "startSec": 1313.69
     },
     {
       "title": "Hàng trả lại tôi không nhận",
-      "startSec": 1491.15
+      "startSec": 1511.43
     },
     {
       "title": "Cầu hôn lần thứ ba",
-      "startSec": 1648.2
+      "startSec": 1668.48
     }
   ],
   "parts": [
@@ -76,5 +76,8 @@
   "thumbFocus": "50% 30%",
   "thumbBg": "tc032/thumb-bg.jpg",
   "introSec": 0,
-  "audioSrc": "tc032/audio.mp3"
+  "audioSrc": "tc032/audio.mp3",
+  "footageOffset": 1,
+  "thumbFace": "52% 30%",
+  "thumbZoom": 0.6
 }

@@ -1,6 +1,6 @@
 {
   "title": "Chồng hoàn hảo 2 năm, tôi đòi ly hôn, anh bóp tay tôi: Nghĩ cũng đừng nghĩ",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cốc nước ấm"
+      "title": "Cốc nước ấm",
+      "startSec": 0
     },
     {
-      "title": "Chiếc ghế bành màu cam"
+      "title": "Chiếc ghế bành màu cam",
+      "startSec": 138.69
     },
     {
-      "title": "Ly hôn, nghĩ cũng đừng nghĩ"
+      "title": "Ly hôn, nghĩ cũng đừng nghĩ",
+      "startSec": 297.68
     },
     {
-      "title": "Cả gia tài đặt lên bàn"
+      "title": "Cả gia tài đặt lên bàn",
+      "startSec": 460.08
     },
     {
-      "title": "Lời của mẹ chồng"
+      "title": "Lời của mẹ chồng",
+      "startSec": 648.15
     },
     {
-      "title": "Người đóng vai học trưởng"
+      "title": "Người đóng vai học trưởng",
+      "startSec": 796.47
     },
     {
-      "title": "Hai mươi bảy tấm ảnh chưa cắt"
+      "title": "Hai mươi bảy tấm ảnh chưa cắt",
+      "startSec": 979.94
     },
     {
-      "title": "Anh đang bù lại hai năm"
+      "title": "Anh đang bù lại hai năm",
+      "startSec": 1172.41
     }
   ],
   "parts": [
@@ -48,6 +56,10 @@
   "thumbText": "Chồng hoàn hảo 2 năm, tôi đòi ly hôn, anh bóp tay tôi: *Nghĩ cũng đừng nghĩ*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc025/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 2,
+  "audioSrc": "tc025/audio.mp3",
+  "thumbFace": "45% 31%",
+  "thumbZoom": 0.7
 }

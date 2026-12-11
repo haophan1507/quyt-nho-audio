@@ -5,7 +5,7 @@
 <!-- Thay XXXX bằng số tập lúc đăng. -->
 
 ```
-Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh | Quýt Nhỏ Audio XXXX
+Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả 3 bạn thân anh | Quýt Nhỏ Audio 0055
 ```
 
 ## Mô tả YouTube
@@ -16,7 +16,7 @@ Chồng nhắn tăng ca, tôi thuê thám tử: bạch nguyệt quang hẹn cả
 
 Biện Tư Cầm, hai mươi tám tuổi, thợ thẩm định giá, cưới Nghê Kính Đình sau buổi xem mắt thứ mười tám. Cô biết chồng giả nghèo từ chiếc đồng hồ ba trăm vạn tệ, nhưng vẫn im lặng cho đến khi anh nhắn tăng ca lần thứ ba. Thám tử đem về ảnh Dung Nhã Chi tựa vào vai anh ta, kèm lịch hẹn kín cả bốn ông bạn thân, nên cô nhắn cho ba bà vợ kia.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

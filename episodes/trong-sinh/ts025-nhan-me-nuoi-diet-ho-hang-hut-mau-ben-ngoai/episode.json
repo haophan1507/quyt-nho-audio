@@ -1,6 +1,6 @@
 {
   "title": "Bà ngoại xúi mẹ nuôi bỏ tôi đêm trước thi đại học, sống lại tôi bước vào ôm mẹ",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,41 +8,58 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Cánh cửa chống trộm"
+      "title": "Cánh cửa chống trộm",
+      "startSec": 0
     },
     {
-      "title": "Phiếu dự thi biến mất"
+      "title": "Phiếu dự thi biến mất",
+      "startSec": 143.95
     },
     {
-      "title": "Chiếc túi rác đen"
+      "title": "Chiếc túi rác đen",
+      "startSec": 322.5
     },
     {
-      "title": "Học lại một năm"
+      "title": "Học lại một năm",
+      "startSec": 480.34
     },
     {
-      "title": "Sáu trăm sáu mươi ba điểm"
+      "title": "Sáu trăm sáu mươi ba điểm",
+      "startSec": 695.49
     },
     {
-      "title": "Tám mươi tám vạn tệ sính lễ"
+      "title": "Tám mươi tám vạn tệ sính lễ",
+      "startSec": 882.95
     },
     {
-      "title": "Bàn cờ của cậu Khiêm"
+      "title": "Bàn cờ của cậu Khiêm",
+      "startSec": 1077.38
     },
     {
-      "title": "Bát mì và hai đôi đũa"
+      "title": "Bát mì và hai đôi đũa",
+      "startSec": 1210.55
     }
   ],
   "parts": [
-    {"chapters": [1, 8]}
+    {
+      "chapters": [
+        1,
+        8
+      ]
+    }
   ],
   "thumbText": "Bà ngoại xúi mẹ nuôi bỏ tôi đêm trước thi đại học, sống lại tôi *bước vào ôm mẹ*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts025/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 11,
+  "audioSrc": "ts025/audio.mp3",
+  "thumbFace": "45% 40%",
+  "thumbZoom": 1.05
 }

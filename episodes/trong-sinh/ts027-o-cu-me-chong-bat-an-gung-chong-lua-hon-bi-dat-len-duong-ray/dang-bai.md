@@ -16,7 +16,7 @@ Trọng sinh lúc ở cữ, mẹ chồng bắt ăn toàn gừng, chồng dịu d
 
 Thôi Tịnh Nguyệt, hai mươi tám tuổi, chủ một công ty thương mại nhỏ, đang ở cữ trong căn nhà của chính mình. Kiếp trước, cô ăn hết những bữa cơm toàn gừng, bị gán trầm cảm, ký giấy ủy quyền, mất công ty rồi bị dựng thành vụ tự tử. Mở mắt về đúng tháng ở cữ, cô từ chối khay gừng, thuê chị Mã Yến chăm sóc và bắt đầu đọc kỹ từng tờ giấy chồng đưa.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

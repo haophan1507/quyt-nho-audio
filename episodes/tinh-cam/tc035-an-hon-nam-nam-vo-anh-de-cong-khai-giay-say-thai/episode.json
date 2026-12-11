@@ -1,6 +1,6 @@
 {
   "title": "Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi lên sóng nói độc thân",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,45 +8,68 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Ba mươi chín độ tám"
+      "title": "Ba mươi chín độ tám",
+      "startSec": 0
     },
     {
-      "title": "Hạt gạo trong bụng"
+      "title": "Hạt gạo trong bụng",
+      "startSec": 181.41
     },
     {
-      "title": "Ba mươi bảy giây"
+      "title": "Ba mươi bảy giây",
+      "startSec": 344.36
     },
     {
-      "title": "Ba giờ chiều ở sảnh công ty"
+      "title": "Ba giờ chiều ở sảnh công ty",
+      "startSec": 499.53
     },
     {
-      "title": "Phút chung kết"
+      "title": "Phút chung kết",
+      "startSec": 668.01
     },
     {
-      "title": "Một đêm tuột dốc"
+      "title": "Một đêm tuột dốc",
+      "startSec": 835.4
     },
     {
-      "title": "Chiếc bàn ở Milan"
+      "title": "Chiếc bàn ở Milan",
+      "startSec": 1020.07
     },
     {
-      "title": "Tờ bản án niêm yết"
+      "title": "Tờ bản án niêm yết",
+      "startSec": 1192.88
     },
     {
-      "title": "Một người xa lạ bên bờ sông"
+      "title": "Một người xa lạ bên bờ sông",
+      "startSec": 1364.54
     }
   ],
   "parts": [
-    {"chapters": [1, 5]},
-    {"chapters": [6, 9]}
+    {
+      "chapters": [
+        1,
+        5
+      ]
+    },
+    {
+      "chapters": [
+        6,
+        9
+      ]
+    }
   ],
   "thumbText": "Ẩn hôn 5 năm, tôi có thai, chồng ảnh đế chỉ đã xem rồi *lên sóng nói độc thân*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc035/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 7,
+  "audioSrc": "tc035/audio.mp3",
+  "thumbFace": "54% 30%",
+  "thumbZoom": 0.92
 }

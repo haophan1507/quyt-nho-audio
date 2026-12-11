@@ -1,6 +1,6 @@
 {
   "title": "Trà xanh xô tôi ngã trong phòng ma, đêm đó cả mạng chửi tôi là tiểu tam",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -18,39 +18,39 @@
     },
     {
       "title": "Bộ tóc giả và cú xô sau lưng",
-      "startSec": 157.5
+      "startSec": 152.63
     },
     {
       "title": "Buổi phát trực tiếp hai mươi vạn người",
-      "startSec": 331.25
+      "startSec": 326.38
     },
     {
       "title": "Ly nước ở quán nướng",
-      "startSec": 518.47
+      "startSec": 513.6
     },
     {
       "title": "Mối tình đầu thành mẹ kế",
-      "startSec": 707.28
+      "startSec": 701.4
     },
     {
       "title": "Bà Trần xách tai",
-      "startSec": 856.85
+      "startSec": 861.02
     },
     {
       "title": "Ván cờ bốn năm",
-      "startSec": 1014.18
+      "startSec": 1023.35
     },
     {
       "title": "Nốt ruồi và lời đe dọa",
-      "startSec": 1140.8
+      "startSec": 1149.97
     },
     {
       "title": "Bão mạng",
-      "startSec": 1293.65
+      "startSec": 1302.01
     },
     {
       "title": "Khách sạn nhà tôi",
-      "startSec": 1451.7
+      "startSec": 1460.87
     }
   ],
   "parts": [
@@ -72,5 +72,8 @@
   "thumbFocus": "50% 30%",
   "thumbBg": "tc033/thumb-bg.jpg",
   "introSec": 0,
-  "audioSrc": "tc033/audio.mp3"
+  "audioSrc": "tc033/audio.mp3",
+  "footageOffset": 6,
+  "thumbFace": "57% 27%",
+  "thumbZoom": 0.76
 }

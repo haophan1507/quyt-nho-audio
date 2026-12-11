@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: ts022, stories/trong-sinh/ts022-song-khong-con-chong-nhan-nuoi-con-rieng.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -42,3 +42,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Trọng sinh, chồng bắt tôi cắt tử cung để sống không con, tôi mỉm cười: Được. → Chồng bắt tôi không sinh con để nuôi con nhân tình, sống lại tôi vẫn gật đầu (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: đổi cắt tử cung thành thắt ống dẫn trứng, chỉ gọi tên một lần ở ch.1, chỗ khác nói gián tiếp (ch.1, 2, 8); đổi rút ống thở thành ký giấy xin ngừng cứu chữa (ch.1, 3); viết lại văn án ch.1 theo tiêu đề mới, bỏ câu "Rồi tôi mở mắt", rút đoạn lặp; thêm ba câu mở tự đứng được ở đầu ch.6; mô tả YouTube bỏ cắt tử cung và đẩy xuống lầu; 8.506 thành 8.641 chữ; chia TikTok 2 phần
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/ts022.*, chuẩn hóa vào public/ts022/thumb-bg.jpg (làm mờ chữ tranh treo tường góc trái); đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

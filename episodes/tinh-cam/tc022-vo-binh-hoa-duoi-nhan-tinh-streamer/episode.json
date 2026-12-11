@@ -1,6 +1,6 @@
 {
   "title": "Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, đẩy anh xuống hạng 2",
-  "footageTag": "",
+  "footageTag": "tomau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,33 +8,41 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Bữa tối kỷ niệm bị bỏ quên"
+      "title": "Bữa tối kỷ niệm bị bỏ quên",
+      "startSec": 0
     },
     {
-      "title": "Hai nghìn vạn tệ và một tài khoản phụ"
+      "title": "Hai nghìn vạn tệ và một tài khoản phụ",
+      "startSec": 160.29
     },
     {
-      "title": "Cậu nhân viên karaoke giá hai vạn tệ một tuần"
+      "title": "Cậu nhân viên karaoke giá hai vạn tệ một tuần",
+      "startSec": 340.46
     },
     {
-      "title": "Bà già vàng vọt"
+      "title": "Bà già vàng vọt",
+      "startSec": 503.32
     },
     {
-      "title": "Đoạn ghi âm người xem như chó"
+      "title": "Đoạn ghi âm người xem như chó",
+      "startSec": 653.23
     },
     {
-      "title": "Cái tát giữa sảnh khách sạn"
+      "title": "Cái tát giữa sảnh khách sạn",
+      "startSec": 806.28
     },
     {
-      "title": "Phong sát, và một năm sau"
+      "title": "Phong sát, và một năm sau",
+      "startSec": 959.96
     },
     {
-      "title": "Bát canh ngọt cuối cùng"
+      "title": "Bát canh ngọt cuối cùng",
+      "startSec": 1135.97
     }
   ],
   "parts": [
@@ -48,6 +56,10 @@
   "thumbText": "Chồng ngoại tình nữ streamer, tôi lấy chính tiền anh nạp, *đẩy anh xuống hạng 2*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "tc022/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 0,
+  "audioSrc": "tc022/audio.mp3",
+  "thumbFace": "50% 18%",
+  "thumbZoom": 1.03
 }

@@ -16,7 +16,7 @@ Kỷ niệm 3 năm cưới, chồng lên hot search với bạch nguyệt quang,
 
 Lý Chiêu Hòa, ngoài mặt là bà nội trợ nhà họ Dung, thật ra là chủ tịch ẩn danh Thừa Quang Tư Bản. Kỷ niệm cưới, chồng cô lên hot search cùng mối tình đầu Thư Nhược Vi; cô ký đơn ly hôn, hẹn ba mươi ngày nữa ra cục dân chính. Trước khi đi, cô để lại bản bàn giao ba mươi việc mình làm thay anh, điều khoản thứ chín nhắc bảo lãnh ba trăm triệu tệ.
 
-🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 11 giờ 30 và 19 giờ 30 mỗi ngày và bật chuông thông báo để không bỏ lỡ tập nào nhé.
+🔔 Đăng ký Quýt Nhỏ Audio để nghe truyện mới lúc 19 giờ 30 mỗi tối và bật chuông thông báo để không bỏ lỡ tập nào nhé.
 
 🚫 Truyện do Quýt Nhỏ Audio tổng hợp và sáng tác, vui lòng không sao chép dưới mọi hình thức.
 

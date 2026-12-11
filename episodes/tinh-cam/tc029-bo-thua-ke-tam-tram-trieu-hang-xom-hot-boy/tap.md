@@ -4,7 +4,7 @@
      Ô trống = chưa quyết. Ghi "gợi ý: ..." khi đã đề xuất nhưng chưa chốt. -->
 
 - **Truyện nguồn**: tc029, stories/tinh-cam/tc029-bo-thua-ke-tam-tram-trieu-hang-xom-hot-boy.md
-- **Bước hiện tại**: 5
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-21
 
 ## Quyết định
@@ -42,3 +42,5 @@
 - 2026-11-27: viết lại mở đầu ch.1 theo chuẩn mới (văn án, câu tên kênh, cảnh hành động); chưa duyệt, chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Bố tôi thừa kế 800 triệu tệ, vừa dọn vào biệt thự, tôi bị gọi là biến thái → Bị nam thần hàng xóm tố là biến thái, đúng lúc bố tôi thừa kế 800 triệu tệ (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 (câu đầu nói nam thần hàng xóm đăng tôi là biến thái, khớp tiêu đề mới; bỏ lời hứa trả thù; gieo kẻ bám đuôi thật ở giường đối diện; gọi "cậu" theo bảng tên), câu mở ch.5 tự đứng cho phần 2; chia TikTok 2 phần (ch.1–4, ch.5–8)
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/tc029.*, chuẩn hóa vào public/tc029/thumb-bg.jpg (làm mờ áp phích chữ Trung trên tường); đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.

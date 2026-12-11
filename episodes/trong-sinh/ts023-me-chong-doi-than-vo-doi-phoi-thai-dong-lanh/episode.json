@@ -1,6 +1,6 @@
 {
   "title": "Chồng quỳ xin 1 quả thận cứu mẹ chồng, sống lại tôi đáp: Được, sang tên hết đi",
-  "footageTag": "",
+  "footageTag": "chi-mau",
   "dim": 0.15,
   "captionsSrc": "",
   "voice": {
@@ -8,41 +8,58 @@
     "model": "speech-2.8-hd",
     "voiceId": "",
     "language": "Vietnamese",
-    "speed": 1.0,
+    "speed": 1,
     "tempo": 1.2
   },
   "chapters": [
     {
-      "title": "Chồng quỳ xin tôi một quả thận"
+      "title": "Chồng quỳ xin tôi một quả thận",
+      "startSec": 0
     },
     {
-      "title": "Tám mươi vạn tệ và cái phôi trong tủ đông"
+      "title": "Tám mươi vạn tệ và cái phôi trong tủ đông",
+      "startSec": 135.94
     },
     {
-      "title": "Luật sư Giả và ba điều khoản"
+      "title": "Luật sư Giả và ba điều khoản",
+      "startSec": 361.3
     },
     {
-      "title": "Điều kiện của tôi: sang tên hết"
+      "title": "Điều kiện của tôi: sang tên hết",
+      "startSec": 532.32
     },
     {
-      "title": "Cuộc gọi bật loa ngoài"
+      "title": "Cuộc gọi bật loa ngoài",
+      "startSec": 700.91
     },
     {
-      "title": "Ký hay là ra tòa"
+      "title": "Ký hay là ra tòa",
+      "startSec": 862.66
     },
     {
-      "title": "Hội đồng đạo đức"
+      "title": "Hội đồng đạo đức",
+      "startSec": 1031.86
     },
     {
-      "title": "Phôi đứng tên mình tôi"
+      "title": "Phôi đứng tên mình tôi",
+      "startSec": 1196.73
     }
   ],
   "parts": [
-    {"chapters": [1, 8]}
+    {
+      "chapters": [
+        1,
+        8
+      ]
+    }
   ],
   "thumbText": "Chồng quỳ xin 1 quả thận cứu mẹ chồng, sống lại tôi đáp: Được, *sang tên hết đi*",
   "thumbTag": "Audio Full",
   "thumbFocus": "50% 30%",
-  "thumbBg": null,
-  "introSec": 0
+  "thumbBg": "ts023/thumb-bg.jpg",
+  "introSec": 0,
+  "footageOffset": 9,
+  "audioSrc": "ts023/audio.mp3",
+  "thumbFace": "53% 35%",
+  "thumbZoom": 0.71
 }

@@ -1,7 +1,7 @@
 # ts021: Kiếp trước tôi là mẹ chồng cay nghiệt, chết một mình trong bệnh viện; trọng sinh về ngày cưới của con trai, tôi quyết đối tốt với con dâu
 
 - **Truyện nguồn**: ts021, stories/trong-sinh/ts021-me-chong-trong-sinh-doi-tot-voi-con-dau.md
-- **Bước hiện tại**: 5 (giọng đọc)
+- **Bước hiện tại**: xong 7, đã đăng YouTube, TikTok chưa render
 - **Cập nhật**: 2026-11-23
 
 ## Quyết định
@@ -41,3 +41,5 @@
 - 2026-11-27: soát phần viết bù (dời đoạn chèn sai chỗ, bỏ đoạn trùng, câu thừa); chưa nghe thử.
 - 2026-12-10: đổi tiêu đề: Mẹ chồng trọng sinh về ngày cưới con trai, con gái báo: Con dâu đòi hủy hôn! → Con dâu đòi hủy hôn ngay ngày cưới, tôi là mẹ chồng sống lại, cúi đầu xin lỗi (theo số liệu kênh)
 - 2026-12-10: áp dụng review mức Cao: viết lại văn án ch.1 (nói rõ bị con dâu mỉa trước cả họ, mở mắt đúng sáng hôm cưới, bỏ lời hứa trả thù lệch mạch truyện), thêm cú treo cuối ch.4 (món quà đầu tiên kiếp trước bị con gái lấy mất), rút ý trùng ở ch.5; chia TikTok 1 phần (7.383 chữ ≈ 25,5 phút).
+- 2026-12-11: ảnh bìa do người dùng tự tải (Pinterest), lưu raw/ts021.*, chuẩn hóa vào public/ts021/thumb-bg.jpg; đã render out/thumb.png
+- 2026-12-11: đã đăng YouTube; TikTok chưa render (đã có bìa phần). Xóa `out/youtube.mp4` khỏi máy.
